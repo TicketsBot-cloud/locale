@@ -11,11 +11,11 @@
 	"commands.claim.already_claimed": "This ticket has already been claimed by %s",
 	"commands.claim.success": "Bydd dy docyn yn cael ei drin gan %s",
 	"commands.invite": "[Cliciwch yma](<%s>)",
-	"commands.kb.article_not_found": "That article could not be found.",
-	"commands.kb.back": "Back",
-	"commands.kb.create_ticket": "Create Ticket",
-	"commands.kb.feedback_helpful": "This Helped",
-	"commands.kb.feedback_thanks": "Thanks for your feedback!",
+	"commands.kb.article_not_found": "Does dim modd dod o hyd i'r erthygl honno.",
+	"commands.kb.back": "Yn ôl",
+	"commands.kb.create_ticket": "Creu Tocyn",
+	"commands.kb.feedback_helpful": "Roedd hyn o gymorth",
+	"commands.kb.feedback_thanks": "Diolch am eich adborth!",
 	"commands.kb.feedback_thanks_body": "Your feedback has been recorded.",
 	"commands.kb.more_articles": "%d more articles not shown",
 	"commands.kb.no_articles_found": "No articles found.",
@@ -63,7 +63,7 @@
 	"help.addsupport": "Yn ychwanegu rôl fel cynrychiolydd cymorth",
 	"help.admin": "Rheoli'r bot",
 	"help.admin.blacklist": "Rhestru gweinydd at y rhes ddu i atal defnydd or bot",
-	"help.admin.debug.server": "Debug a server",
+	"help.admin.debug.server": "Dadfygio gweinydd",
 	"help.admin.generate_premium": "Creu allweddi premiwm",
 	"help.admin.unblacklist": "Yn tynnu gweinydd o'r rhestr ddu",
 	"help.blacklist": "Yn toglo os yw defnyddwyr yn cael rhyngweithio hefo yr bot",
@@ -103,8 +103,8 @@
 	"help.gdpr.export.personal": "Export the personal data we hold about you",
 	"open.success": "Tocyn newydd wedi'i agor: %s",
 	"open.outside_support_hours": {
-		"title": "This panel is currently closed",
-		"message": "Please try again during our support hours."
+		"title": "Mae'r panel hwn ar gau ar hyn o bryd",
+		"message": "Ceisiwch eto yn ystod ein horiau cymorth."
 	},
 	"setup.auto.category.failure": "Does gen i ddim y caniatâd `Manage Channels`",
 	"setup.auto.category.success": "Categori tocynnau wedi'i greu",
@@ -130,8 +130,8 @@
 	"close.reason_too_long": "Ni all y rheswm fod yn hirach na 255 llythyren",
 	"commands.close_request.success": "Cafodd y cais cau ei anfon yn llwyddiannus",
 	"commands.close_request.close_at": "Automatically closes at",
-	"commands.close_request.intro": "<@%d> has requested to close this ticket.",
-	"commands.close_request.prompt": "Please accept or deny using the buttons below.",
+	"commands.close_request.intro": "Mae <@%d> wedi gofyn am gau'r tocyn hwn.",
+	"commands.close_request.prompt": "Defnyddiwch y botymau isod i dderbyn neu wrthod y cais.",
 	"commands.close_request.no_permission": "Dim ond y defnyddiwr wnaeth agor y tocyn sy'n gallu ymateb i'r cais cau",
 	"commands.close_request.denied": "Gwrthododd <@%d> y cais cau",
 	"generic.error": "Gwall",
@@ -157,7 +157,7 @@
 	"generic.title.blacklisted": "Ar y Rhestr Ddu",
 	"generic.title.blacklist": "Rhestr Ddu",
 	"generic.error.blacklisted": "Rwyt ti ar y rhestr ddu yn y gweinydd hwn",
-	"generic.error.guild_blacklisted": "This server is blacklisted from using this bot",
+	"generic.error.guild_blacklisted": "Mae'r gweinydd hwn wedi'i rwystro rhag defnyddio'r bot hwn",
 	"generic.error.user_blacklisted": "You are blacklisted from using this bot",
 	"commands.blacklist.add.success": "Mae <@%d> wedi'i roi ar y rhestru ddu",
 	"commands.blacklist.remove.success": "Mae <@%d> wedi'i dynnu oddi ar y rhestru ddu",
@@ -185,10 +185,10 @@
 	"generic.title.claimed": "Tocyn Hawliwyd",
 	"generic.title.unclaimed": "Tocyn Heb Ei Hawlio",
 	"generic.title.add": "Ychwanegu",
-	"commands.add.success": "<@%s> has been added to <#%d>",
-	"commands.add.role_thread": "Due to Discord limitations, roles cannot be added to thread tickets",
-	"commands.remove.success": "<@%s> has been removed from <#%d>",
-	"commands.remove.role_thread": "Due to Discord limitations, roles cannot be removed from thread tickets",
+	"commands.add.success": "Mae <@%s> wedi'i ychwanegu at <#%d>",
+	"commands.add.role_thread": "Oherwydd cyfyngiadau Discord, ni ellir ychwanegu rolau at docynnau sydd mewn edefyn",
+	"commands.remove.success": "Mae <@%s> wedi'i dynnu o <#%d>",
+	"commands.remove.role_thread": "Oherwydd cyfyngiadau Discord, ni ellir tynnu rolau o docynnau sydd mewn edefyn",
 	"open.ratelimited": "Mae tocynnau'n cael ei hagor rhy gyflym ar y gweinydd hwn",
 	"open.feature_unavailable": "Ticket creation is temporarily unavailable. Please try again shortly.",
 	"open.panel_cooldown": "You are on cooldown for this panel. Please try again %s.",
@@ -222,7 +222,7 @@
 			"disabled": "Mae'r gorchymyn `%s` wedi'i analluogi yn y gweinydd hwn: defnyddio banel tocynnau i agor tocyn",
 			"threads": {
 				"cant_see_parent_channel": "Methu ychwanegu <@%d> at y tocyn: Sicrhewch fod ganddyn nhw ganiatâd i weld sianel rhiant yr edefyn (<#%d>)",
-				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
+				"cant_message_in_threads": "Nid oes gennych y caniatâd `Send Messages in Threads` yn <#%d>. Mae angen y caniatâd hwn i agor tocyn. Gofynnwch i weinyddwr y gweinydd roi’r caniatâd hwn i chi drwy’ch rolau neu drwy osodiadau caniatâd y sianel, yna ceisiwch eto."
 			}
 		},
 		"switch_panel": {
@@ -231,7 +231,7 @@
 			"non_thread_to_thread": "You cannot switch to a panel that uses threads from a non-thread ticket",
 			"claimer_no_access_title": "Panel Switch Blocked",
 			"claimer_no_access": "The ticket claimer (<@%d>) does not have access to the selected panel.",
-			"auto_unclaimed": "The ticket has been switched to the `%s` panel by <@%d>.\n\nThe ticket has been automatically unclaimed, as <@%d> does not have access to the new panel."
+			"auto_unclaimed": "Mae'r tocyn bellach ar y panel `%s`. Fe'i symudwyd gan <@%d>.\n\nMae'r tocyn wedi'i ryddhau'n awtomatig gan nad oes gan <@%d> fynediad at y panel newydd."
 		},
 		"blacklist": {
 			"staff": "Methu rhoi aelodau staff ar y rhestr ddu",
@@ -361,13 +361,13 @@
 			}
 		},
 		"edit": {
-			"title": "Edit Ticket Settings",
-			"description": "Below you can edit various settings for this ticket.",
+			"title": "Golygu gosodiadau'r tocyn",
+			"description": "Gallwch olygu gwahanol osodiadau'r tocyn hwn isod.",
 			"labels": {
 				"title": "Edit Labels",
 				"description": "Edit the labels assigned to this ticket",
 				"update_modal": {
-					"title": "Update Ticket Labels",
+					"title": "Diweddaru labeli'r tocyn",
 					"select_menu_title": "Labels",
 					"success": "Ticket labels have been successfully updated to: %s"
 				},
@@ -392,7 +392,7 @@
 		"on_call": "Yn dynodi dy fod ar alwad, i gael dy ychwanegu a tagio mewn pob tocyn newydd",
 		"reopen": "Yn ail-agor tocyn oedd wedi cael ei gau o'r blaen",
 		"notes": "Yn creu edefyn ar gyfer trafodaeth breifat rhwng cynrychiolwyr cymorth",
-		"edit": "Edits settings for the current ticket"
+		"edit": "Golygu gosodiadau'r tocyn presennol"
 	},
 	"setup": {
 		"auto": {
@@ -689,14 +689,14 @@
 		"invalid_channel_type": "The channel type is invalid for this operation.\n\nPlease ask a server administrator to visit the [dashboard](%s) and assign a valid channel to the ticket panel.",
 		"invalid_category": "The channel category is invalid, it must have been deleted.\n\nPlease ask a server administrator to visit the [dashboard](%s) and assign a valid category to the ticket panel.",
 		"invalid_id": "An invalid ID was provided in the bot configuration.\n\nPlease ask a server administrator to visit the [dashboard](%s) and verify all category, channel, and role IDs are correct.",
-		"invalid_characters": "The input contains invalid characters.\n\nPlease use only letters, numbers, hyphens, and underscores.",
-		"invalid_choice": "An invalid option was provided.\n\nPlease ask a server administrator to visit the [dashboard](%s) and verify all settings are correct.",
+		"invalid_characters": "Mae'r mewnbwn yn cynnwys nodau anniylys.\n\nDefnyddiwch lythrennau, rhifau, cysylltnodau a thanlinellau yn unig.",
+		"invalid_choice": "Nid yw'r opsiwn a roddwyd yn ddilys.\n\nGofynnwch i weinyddwr y gweinydd fynd i'r [dangosfwrdd](%s) a gwirio bod yr holl osodiadau'n gywir.",
 		"invalid_form": "Ni ellir cwblhau’r gweithred oherwydd mewnbwn annilys.",
-		"thread_locked": "Your ticket could not be opened because the ticket thread is locked.\n\nPlease ask a server administrator to unlock the ticket thread.",
+		"thread_locked": "Ni fu modd agor eich tocyn am fod edefyn y tocyn wedi’i gloi.\n\nGofynnwch i weinyddwr y gweinydd ddatgloi edefyn y tocyn.",
 		"max_active_threads": "Your ticket could not be opened because the maximum number of active threads has been reached in this channel.\n\nPlease ask a server administrator to close some tickets or threads.",
 		"timed_out": "Cafodd y gweithred amser allan, rhowch gynnig arall.",
 		"rate_limited": "You're being rate limited. Please try again %s.",
-		"rate_limited_global": "Discord is experiencing high load (global rate limit). Please try again %s.",
+		"rate_limited_global": "Mae Discord yn brysur iawn ar hyn o bryd (terfyn ceisiadau cyffredinol). Ceisiwch eto %s.",
 		"general": "Digwyddodd gwall wrth berfformio’r gweithred hon.",
 		"error_id": "ID Wall"
 	}
