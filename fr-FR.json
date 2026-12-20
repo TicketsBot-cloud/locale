@@ -97,10 +97,10 @@
 	"help.viewstaff": "Liste les membres et les rôles de l'équipe d'assistance",
 	"help.vote": "Vous donne un lien pour voter et obtenir gratuitement la version premium",
 	"help.gdpr": "Gérer vos demandes de données RGPD",
-	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
-	"help.gdpr.export": "Export the data we hold about you or your servers",
-	"help.gdpr.export.server": "Export the data we hold for a server you own",
-	"help.gdpr.export.personal": "Export the personal data we hold about you",
+	"help.gdpr.delete": "Supprimer les transcriptions de vos serveurs ou anonymiser vos messages",
+	"help.gdpr.export": "Exporter les données que nous détenons sur vous ou sur vos serveurs",
+	"help.gdpr.export.server": "Exporter les données que nous détenons sur un serveur dont vous êtes propriétaire",
+	"help.gdpr.export.personal": "Exporter les données personnelles que nous détenons sur vous",
 	"open.success": "Ouverture d'un nouveau ticket : %s",
 	"open.outside_support_hours": {
 		"title": "Ce panneau est actuellement fermé",
@@ -431,19 +431,19 @@
 		"section": {
 			"transcript": "### **Options de suppression de transcription**\n-# _Supprimer les transcriptions des serveurs que vous possédez_",
 			"message": "### **Options d'anonymisation des messages**\n-# _Anonymisez vos messages des transcriptions dans les serveurs sélectionnés_",
-			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
+			"export_guild": "### **Export des données de serveur**\n-# _Exporter les données que nous détenons sur les serveurs que vous possédez (article 15 du RGPD, droit d'accès)_",
+			"export_user": "### **Export des données personnelles**\n-# _Exporter les données que nous détenons à votre sujet (article 15 du RGPD, droit d'accès)_"
 		},
 		"warning": "### **Informations importantes**\n* La suppression est **permanente** et ne peut pas être annulée\n* Vous ne pouvez supprimer que les transcriptions des serveurs que **vous** possédés\n* Seulement **vos** messages peuvent être anonymisés dans les transcriptions\n* La demande peut prendre jusqu'à **30 jours** pour être complétée\n* Votre demande sera traitée dans une **file d'attente**",
-		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
+		"export_info": "### **Informations importantes**\n* **Toutes les données** couvre toutes les catégories, y compris l'ensemble des transcriptions\n* **Données spécifiques** vous permet de choisir les catégories, et éventuellement des tickets spécifiques\n* Dans un export personnel, les transcriptions ne contiennent que vos propres messages\n* Votre demande sera traitée dans une **file d'attente**\n* Vous pouvez demander un export de chaque type toutes les **24 heures**\n* Une fois l'export prêt, vous pourrez le télécharger depuis le tableau de bord pendant **30 jours**",
 		"resources": "### **Ressources**\n[Qu'est-ce que le RGPD?](%s)\n[Droit à l'effacement](%s)\n[Droit d'accès](%s)",
 		"button": {
 			"all_transcripts": "Toutes les transcriptions des serveurs",
 			"specific_transcripts": "Transcriptions spécifiques",
 			"all_messages": "Tous vos messages dans les serveurs",
 			"specific_messages": "Vos messages dans des tickets spécifiques",
-			"export_all": "All data",
-			"export_specific": "Specific data"
+			"export_all": "Toutes les données",
+			"export_specific": "Données spécifiques"
 		},
 		"language_option": "Langue",
 		"modal": {
@@ -451,15 +451,15 @@
 			"specific_transcripts": "Supprimer les transcriptions spécifiques",
 			"all_messages": "Anonymiser vos messages dans des serveurs",
 			"specific_messages": "Anonymiser vos messages dans des tickets spécifiques",
-			"export_guild": "Export All Server Data",
+			"export_guild": "Exporter toutes les données du serveur",
 			"export_guild_specific": "Export Specific Server Data",
-			"export_user_specific": "Export Specific Personal Data",
+			"export_user_specific": "Exporter des données personnelles spécifiques",
 			"select_server": "Sélectionnez un serveur",
 			"select_servers": "Sélectionnez un ou plusieurs serveur(s)",
 			"server_id": {
 				"label": "Identifiant du serveur",
 				"placeholder": "Saisir l'identifiant du serveur",
-				"export_description": "Optional. Pick a server only when you enter ticket IDs."
+				"export_description": "Optionnel. Ne sélectionnez un serveur que si vous saisissez des identifiants de ticket."
 			},
 			"server_ids": {
 				"label": "Identifiants des serveurs",
@@ -471,14 +471,14 @@
 				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
 			},
 			"categories": {
-				"label": "Data to export",
-				"placeholder": "Select one or more categories"
+				"label": "Données à exporter",
+				"placeholder": "Sélectionnez une ou plusieurs catégories"
 			}
 		},
 		"category": {
 			"guild": {
 				"settings": {
-					"name": "Settings",
+					"name": "Paramètres",
 					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
 				},
 				"panels": {

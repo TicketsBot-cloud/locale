@@ -684,8 +684,8 @@
 			"body": "Neilltuwch y caniatâdau hyn i’r bot, neu yn lle hynny, rhoi’r caniatâd `Gweinyddwr` a rhowch gynnig arall.\n\nEwch i’n [dogfennau](%s) am esboniad pam fod pob caniatâd yn angenrheidiol."
 		},
 		"missing_access": "I am missing the permissions required to perform this action.\n\nPlease assign the necessary permissions to the bot, or alternatively, the `Administrator` permission and try again.\nPlease visit our [docs](%s) for an explanation of why each permission is required.",
-		"invalid_length": "One or more fields are too short or too long.\n\nPlease ask a server administrator to visit the [dashboard](%s) and verify all inputs and ensure all fields meet the required length constraints.",
-		"required_field": "A required field is missing or empty.\n\nPlease ask a server administrator to visit the [dashboard](%s) and verify all required fields are filled out.",
+		"invalid_length": "Mae un neu fwy o'r meysydd yn rhy fyr neu'n rhy hir.\n\nGofynnwch i weinyddwr y gweinydd fynd i'r [dangosfwrdd](%s), gwirio'r holl fewnbynnau a sicrhau bod hyd pob maes o fewn y terfynau gofynnol.",
+		"required_field": "Mae maes gofynnol ar goll neu'n wag.\n\nGofynnwch i weinyddwr y gweinydd fynd i'r [dangosfwrdd](%s) a gwirio bod pob maes gofynnol wedi'i lenwi.",
 		"invalid_channel_type": "The channel type is invalid for this operation.\n\nPlease ask a server administrator to visit the [dashboard](%s) and assign a valid channel to the ticket panel.",
 		"invalid_category": "The channel category is invalid, it must have been deleted.\n\nPlease ask a server administrator to visit the [dashboard](%s) and assign a valid category to the ticket panel.",
 		"invalid_id": "An invalid ID was provided in the bot configuration.\n\nPlease ask a server administrator to visit the [dashboard](%s) and verify all category, channel, and role IDs are correct.",
