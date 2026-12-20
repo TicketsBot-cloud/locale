@@ -97,9 +97,9 @@
 	"help.viewstaff": "Listet die Support-Teammitglieder und Rollen auf",
 	"help.vote": "Zeigt Dir einen Link, um für eine gratis, begrenzte Premium-Version abzustimmen",
 	"help.gdpr": "Verwalte Deine DSGVO-Datenanfragen",
-	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
-	"help.gdpr.export": "Export the data we hold about you or your servers",
-	"help.gdpr.export.server": "Export the data we hold for a server you own",
+	"help.gdpr.delete": "Lösche Transkripte von deinen Servern oder anonymisiere deine Nachrichten",
+	"help.gdpr.export": "Exportiere die Daten, die wir über dich oder deine Server halten",
+	"help.gdpr.export.server": "Exportiere die Daten, die wir für einen Deiner Server speichern",
 	"help.gdpr.export.personal": "Export the personal data we hold about you",
 	"open.success": "Neues Ticket geöffnet: %s",
 	"open.outside_support_hours": {
@@ -442,8 +442,8 @@
 			"specific_transcripts": "Bestimmte Transkripte",
 			"all_messages": "Alle Deine Nachrichten auf Servern",
 			"specific_messages": "Deine Nachrichten in bestimmten Tickets",
-			"export_all": "All data",
-			"export_specific": "Specific data"
+			"export_all": "Alle Daten",
+			"export_specific": "Spezifische Daten"
 		},
 		"language_option": "Sprache",
 		"modal": {
@@ -453,7 +453,7 @@
 			"specific_messages": "Anonymisiere Deine Nachrichten in bestimmten Tickets",
 			"export_guild": "Export All Server Data",
 			"export_guild_specific": "Export Specific Server Data",
-			"export_user_specific": "Export Specific Personal Data",
+			"export_user_specific": "Spezifische persönliche Daten exportieren",
 			"select_server": "Wähle einen Server aus",
 			"select_servers": "Wähle einen oder mehrere Server aus",
 			"server_id": {
@@ -468,53 +468,53 @@
 			"ticket_ids": {
 				"label": "Ticket-IDs",
 				"placeholder": "Gib die Ticket-IDs durch Kommas getrennt ein (z.B. 123, 456, 789)",
-				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+				"export_description": "Optional. Benötigt die Transkript-Kategorie. Leer lassen für alle Transkripte."
 			},
 			"categories": {
-				"label": "Data to export",
-				"placeholder": "Select one or more categories"
+				"label": "Zu exportierende Daten",
+				"placeholder": "Wähle eine oder mehrere Kategorien aus"
 			}
 		},
 		"category": {
 			"guild": {
 				"settings": {
-					"name": "Settings",
+					"name": "Einstellungen",
 					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
 				},
 				"panels": {
 					"name": "Panels",
-					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+					"description": "Panels mit ihren Willkommensnachrichten, Erwähnungen, Teams, Zugriffsregeln und Schließungsgründen"
 				},
 				"support_hours": {
 					"name": "Support hours",
-					"description": "Support hours set on your panels"
+					"description": "Support-Zeiten auf Deinen Panels festgelegt"
 				},
 				"multi_panels": {
-					"name": "Multi-panels",
+					"name": "Multi-Panels",
 					"description": "Multi-panels and the panels they contain"
 				},
 				"forms": {
-					"name": "Forms",
+					"name": "Formulare",
 					"description": "Forms with their inputs and API settings (secret header values are withheld)"
 				},
 				"tags": {
 					"name": "Tags",
-					"description": "Tags and their content"
+					"description": "Tags und deren Inhalt"
 				},
 				"staff": {
 					"name": "Staff",
 					"description": "Support teams, staff permissions and on-call members"
 				},
 				"blacklist": {
-					"name": "Blacklist",
-					"description": "Users and roles blacklisted in the server"
+					"name": "Sperrliste",
+					"description": "Benutzer und Rollen, die im Server gesperrt sind"
 				},
 				"knowledge_base": {
-					"name": "Knowledge base",
-					"description": "Knowledge base settings, categories, articles and article feedback"
+					"name": "Wissensdatenbank",
+					"description": "Wissensdatenbank-Einstellungen, Kategorien, Artikel und Artikel-Feedback"
 				},
 				"integrations": {
-					"name": "Integrations",
+					"name": "Integrationen",
 					"description": "Integrations enabled in the server (secret values are withheld)"
 				},
 				"tickets": {
@@ -522,30 +522,30 @@
 					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Transcripts of closed tickets"
+					"name": "Transkripte",
+					"description": "Transkripte von geschlossenen Tickets"
 				},
 				"audit_log": {
 					"name": "Audit log",
 					"description": "The server's dashboard audit log"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings submitted from this server"
+					"name": "Galerie",
+					"description": "Von diesem Server eingereichte Galerie-Angebote"
 				}
 			},
 			"user": {
 				"settings": {
-					"name": "Settings",
-					"description": "Your notification preferences and email address"
+					"name": "Einstellungen",
+					"description": "Deine Benachrichtigungseinstellungen und E-Mail-Adresse"
 				},
 				"account": {
-					"name": "Account",
+					"name": "Benutzerkonto",
 					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
 				},
 				"notifications": {
-					"name": "Notifications",
-					"description": "Notifications sent to you on the dashboard"
+					"name": "Benachrichtigungen",
+					"description": "Benachrichtigungen, die dir im Dashboard gesendet wurden"
 				},
 				"tickets": {
 					"name": "Tickets",
