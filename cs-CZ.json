@@ -97,6 +97,10 @@
 	"help.viewstaff": "Zobrazí seznam staff a rolí",
 	"help.vote": "Dá vám odkaz k hlasování pro prémium zdarma",
 	"help.gdpr": "Spravujte svůj požadavek na GDPR data",
+	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
+	"help.gdpr.export": "Export the data we hold about you or your servers",
+	"help.gdpr.export.server": "Export the data we hold for a server you own",
+	"help.gdpr.export.personal": "Export the personal data we hold about you",
 	"open.success": "Otevřel nový ticket: %s",
 	"open.outside_support_hours": {
 		"title": "Tento panel je momentálně uzavřen",
@@ -426,15 +430,20 @@
 		"intro": "Vyberte typ požadavku GDPR, který chcete udělat:",
 		"section": {
 			"transcript": "### **Možnosti vymazání přepisu**\n-# _Vymažte přepis ze serverů, které vlastníte_",
-			"message": "### **Možnosti anonymizace zprávy**\n-# _Anonymizuje vaše zprávy z přepisů vybraných serverů_"
+			"message": "### **Možnosti anonymizace zprávy**\n-# _Anonymizuje vaše zprávy z přepisů vybraných serverů_",
+			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
+			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
 		},
 		"warning": "### **Důležité informace**\n* Smazání je **trvalé** a nemůže být vráceno\n* Můžeš odstranit pouze přepisy ze serverů, které **vlastníte**\n* Pouze **vaše** zprávy mohou být anonymizovány v přepisech\n* Požadavek může trvat až **30 dní**\n* Váš požadavek bude zpracován ve **frontě**",
+		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
 		"resources": "### **Zdroje**\n[Co je GDPR?](%s)\n[Právo na výmaz](%s)\n[Právo na přístup](%s)",
 		"button": {
 			"all_transcripts": "Všechny přepisy ze serverů",
 			"specific_transcripts": "Konkrétní přepis",
 			"all_messages": "Všechny vaše zprávy na serverech",
-			"specific_messages": "Vaše zprávy ve specifických ticketech"
+			"specific_messages": "Vaše zprávy ve specifických ticketech",
+			"export_all": "All data",
+			"export_specific": "Specific data"
 		},
 		"language_option": "Jazyk",
 		"modal": {
@@ -442,11 +451,15 @@
 			"specific_transcripts": "Odstranit konkrétní přepis",
 			"all_messages": "Anonymizujte svoje zprávy na serverech",
 			"specific_messages": "Anonymizujte svoje zprávy ve specifických ticketech",
+			"export_guild": "Export All Server Data",
+			"export_guild_specific": "Export Specific Server Data",
+			"export_user_specific": "Export Specific Personal Data",
 			"select_server": "Vyberte server",
 			"select_servers": "Vyberte jeden nebo více serverů",
 			"server_id": {
 				"label": "ID serveru",
-				"placeholder": "Zadejte ID serveru"
+				"placeholder": "Zadejte ID serveru",
+				"export_description": "Optional. Pick a server only when you enter ticket IDs."
 			},
 			"server_ids": {
 				"label": "ID serverů",
@@ -454,7 +467,138 @@
 			},
 			"ticket_ids": {
 				"label": "ID tiketů",
-				"placeholder": "Vložte ID tiketů oddělené čárkami (např. 123, 456, 789)"
+				"placeholder": "Vložte ID tiketů oddělené čárkami (např. 123, 456, 789)",
+				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+			},
+			"categories": {
+				"label": "Data to export",
+				"placeholder": "Select one or more categories"
+			}
+		},
+		"category": {
+			"guild": {
+				"settings": {
+					"name": "Settings",
+					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
+				},
+				"panels": {
+					"name": "Panels",
+					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+				},
+				"support_hours": {
+					"name": "Support hours",
+					"description": "Support hours set on your panels"
+				},
+				"multi_panels": {
+					"name": "Multi-panels",
+					"description": "Multi-panels and the panels they contain"
+				},
+				"forms": {
+					"name": "Forms",
+					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+				},
+				"tags": {
+					"name": "Tags",
+					"description": "Tags and their content"
+				},
+				"staff": {
+					"name": "Staff",
+					"description": "Support teams, staff permissions and on-call members"
+				},
+				"blacklist": {
+					"name": "Blacklist",
+					"description": "Users and roles blacklisted in the server"
+				},
+				"knowledge_base": {
+					"name": "Knowledge base",
+					"description": "Knowledge base settings, categories, articles and article feedback"
+				},
+				"integrations": {
+					"name": "Integrations",
+					"description": "Integrations enabled in the server (secret values are withheld)"
+				},
+				"tickets": {
+					"name": "Tickets",
+					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+				},
+				"transcripts": {
+					"name": "Transcripts",
+					"description": "Transcripts of closed tickets"
+				},
+				"audit_log": {
+					"name": "Audit log",
+					"description": "The server's dashboard audit log"
+				},
+				"gallery": {
+					"name": "Gallery",
+					"description": "Gallery listings submitted from this server"
+				}
+			},
+			"user": {
+				"settings": {
+					"name": "Settings",
+					"description": "Your notification preferences and email address"
+				},
+				"account": {
+					"name": "Account",
+					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
+				},
+				"notifications": {
+					"name": "Notifications",
+					"description": "Notifications sent to you on the dashboard"
+				},
+				"tickets": {
+					"name": "Tickets",
+					"description": "Records of tickets you opened or took part in, with their close reasons"
+				},
+				"staff_activity": {
+					"name": "Staff activity",
+					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+				},
+				"premium": {
+					"name": "Premium",
+					"description": "Your premium purchases, keys, entitlements and votes"
+				},
+				"affiliate": {
+					"name": "Affiliate",
+					"description": "Your affiliate code and referrals"
+				},
+				"whitelabel": {
+					"name": "Whitelabel",
+					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+				},
+				"integrations": {
+					"name": "Integrations",
+					"description": "Custom integrations you created (secret values are withheld)"
+				},
+				"gallery": {
+					"name": "Gallery",
+					"description": "Gallery listings you submitted"
+				},
+				"feedback": {
+					"name": "Feedback",
+					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+				},
+				"blacklists": {
+					"name": "Blacklists",
+					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+				},
+				"audit_log": {
+					"name": "Audit log",
+					"description": "Changes you made on the dashboard"
+				},
+				"gdpr_requests": {
+					"name": "GDPR requests",
+					"description": "Your previous GDPR requests and their status"
+				},
+				"discord_data": {
+					"name": "Discord data",
+					"description": "Your Discord profile and server member data from our cache"
+				},
+				"transcripts": {
+					"name": "Transcripts",
+					"description": "Your own messages in ticket transcripts"
+				}
 			}
 		},
 		"confirm": {
@@ -465,6 +609,13 @@
 			"all_messages": "**Typ požadavku:** Anonymizujte všechy vaše zprávy na vybraném serveru\n**Server:** %s",
 			"all_messages_multi": "**Typ požadavku:** Anonymizujte všechny vaše zprávy na vybraných serverech\n**Servery:**\n* %s",
 			"specific_messages": "**Typ požadavku:** Anonymizujte své zprávy v konkrétních tiketech\n**Server:** %s\n**ID tiketů:** %s",
+			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
+			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
+			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
+			"transcripts_all": "%s (all)",
+			"transcripts_specific": "%s (only tickets %s from %s)",
+			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
+			"export_button": "Export Data",
 			"warning": "\n\n⚠️ **Varování:** Tato akce je trvalá a nelze vrátit zpět.\n\nRozumíte a přijímáte, že tato akce je trvalá?",
 			"button": "Potvrdit - rozumím"
 		},
@@ -486,6 +637,12 @@
 			"all_messages": "**Typ požadavku:** Anonymizuje všechny vaše zprávy na serveru\n**Server:** %s\n**Anonymizované zprávy:** %d",
 			"all_messages_multi": "**Typ požadavku:** Anonymizujte všechny vaše zprávy na serverech\n**Server:**\n* %s\n**Anonymizované zprávy:** %d",
 			"specific_messages": "**Typ požadavku:** Anonymizujte své zprávy v konkrétních tiketech\n**Server:** %s\n**Anonymizované zprávy:** %d",
+			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
+			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
+			"export_user": "**Request Type:** Personal data export",
+			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
+			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
+			"download_button": "Download",
 			"error": "\n\n**⚠️ Chyba:** %s"
 		},
 		"followup": {
@@ -495,12 +652,19 @@
 		},
 		"error": {
 			"no_servers": "Žádný server nenalezen, kde jste vlastníkem a máte přepisy.",
+			"no_owned_servers": "No servers found where you are the owner.",
+			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
 			"invalid_server_id": "Poskytnuto neplatné ID serveru",
 			"invalid_ticket_ids": "Byly zadány neplatné ID tiketu. Zadejte prosím číselné ID tiketu oddělené čárkami (např. 123, 456, 789).",
-			"not_owner": "Musíte být vlastníkem serveru pro smazání přepisů.",
-			"server_not_found": "Server nenalezen.",
+			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
+			"ticket_ids_need_transcripts": "Ticket IDs can only be used when **Transcripts** is one of the selected categories.",
+			"server_and_ticket_ids": "Select a server and enter ticket IDs together, or leave both empty to export all of your transcripts.",
+			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
 			"queue_failed": "Nepodařilo se přidat do fronty GDPR požadavek. Prosím, zkuste to později.",
-			"worker_offline": "Služba zpracování GDPR je momentálně nedostupná. Zkuste to prosím později nebo kontaktujte podporu, jestliže problém přetrvává."
+			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
+			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
+			"worker_offline": "Služba zpracování GDPR je momentálně nedostupná. Zkuste to prosím později nebo kontaktujte podporu, jestliže problém přetrvává.",
+			"export_limited": "You can request one export of this type every 24 hours. You can request your next one %s (%s)."
 		}
 	},
 	"errors": {
