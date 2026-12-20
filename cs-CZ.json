@@ -442,8 +442,8 @@
 			"specific_transcripts": "Konkrétní přepis",
 			"all_messages": "Všechny vaše zprávy na serverech",
 			"specific_messages": "Vaše zprávy ve specifických ticketech",
-			"export_all": "All data",
-			"export_specific": "Specific data"
+			"export_all": "Všechna data",
+			"export_specific": "Specifická data"
 		},
 		"language_option": "Jazyk",
 		"modal": {
@@ -471,18 +471,18 @@
 				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
 			},
 			"categories": {
-				"label": "Data to export",
-				"placeholder": "Select one or more categories"
+				"label": "Data k exportu",
+				"placeholder": "Vyberte jednu nebo více kategorií"
 			}
 		},
 		"category": {
 			"guild": {
 				"settings": {
-					"name": "Settings",
+					"name": "Nastavení",
 					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
 				},
 				"panels": {
-					"name": "Panels",
+					"name": "Panely",
 					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
 				},
 				"support_hours": {
@@ -494,11 +494,11 @@
 					"description": "Multi-panels and the panels they contain"
 				},
 				"forms": {
-					"name": "Forms",
+					"name": "Formuláře",
 					"description": "Forms with their inputs and API settings (secret header values are withheld)"
 				},
 				"tags": {
-					"name": "Tags",
+					"name": "Štítky",
 					"description": "Tags and their content"
 				},
 				"staff": {
@@ -506,19 +506,19 @@
 					"description": "Support teams, staff permissions and on-call members"
 				},
 				"blacklist": {
-					"name": "Blacklist",
-					"description": "Users and roles blacklisted in the server"
+					"name": "Černá listina",
+					"description": "Uživatelé a role na černé listině na serveru"
 				},
 				"knowledge_base": {
-					"name": "Knowledge base",
+					"name": "Znalostní báze",
 					"description": "Knowledge base settings, categories, articles and article feedback"
 				},
 				"integrations": {
-					"name": "Integrations",
+					"name": "Integrace",
 					"description": "Integrations enabled in the server (secret values are withheld)"
 				},
 				"tickets": {
-					"name": "Tickets",
+					"name": "Tikety",
 					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
 				},
 				"transcripts": {
@@ -530,25 +530,25 @@
 					"description": "The server's dashboard audit log"
 				},
 				"gallery": {
-					"name": "Gallery",
+					"name": "Galerie",
 					"description": "Gallery listings submitted from this server"
 				}
 			},
 			"user": {
 				"settings": {
-					"name": "Settings",
+					"name": "Nastavení",
 					"description": "Your notification preferences and email address"
 				},
 				"account": {
-					"name": "Account",
+					"name": "Účet",
 					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
 				},
 				"notifications": {
-					"name": "Notifications",
+					"name": "Notifikace",
 					"description": "Notifications sent to you on the dashboard"
 				},
 				"tickets": {
-					"name": "Tickets",
+					"name": "Tikety",
 					"description": "Records of tickets you opened or took part in, with their close reasons"
 				},
 				"staff_activity": {
@@ -568,15 +568,15 @@
 					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
 				},
 				"integrations": {
-					"name": "Integrations",
+					"name": "Integrace",
 					"description": "Custom integrations you created (secret values are withheld)"
 				},
 				"gallery": {
-					"name": "Gallery",
+					"name": "Galerie",
 					"description": "Gallery listings you submitted"
 				},
 				"feedback": {
-					"name": "Feedback",
+					"name": "Zpětná vazba",
 					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
 				},
 				"blacklists": {
@@ -588,7 +588,7 @@
 					"description": "Changes you made on the dashboard"
 				},
 				"gdpr_requests": {
-					"name": "GDPR requests",
+					"name": "GDPR požadavky",
 					"description": "Your previous GDPR requests and their status"
 				},
 				"discord_data": {
@@ -596,7 +596,7 @@
 					"description": "Your Discord profile and server member data from our cache"
 				},
 				"transcripts": {
-					"name": "Transcripts",
+					"name": "Přepisy",
 					"description": "Your own messages in ticket transcripts"
 				}
 			}
