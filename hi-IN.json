@@ -97,6 +97,10 @@
 	"help.viewstaff": "स्टाफ सदस्यों और भूमिकाओं की सूची दिखाता है",
 	"help.vote": "आपको मुफ्त प्रीमियम के लिए वोट करने का लिंक देता है",
 	"help.gdpr": "आपके GDPR डेटा अनुरोधों को मैनेज करता है",
+	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
+	"help.gdpr.export": "Export the data we hold about you or your servers",
+	"help.gdpr.export.server": "Export the data we hold for a server you own",
+	"help.gdpr.export.personal": "Export the personal data we hold about you",
 	"open.success": "नया टिकट खोला गया: %s",
 	"open.outside_support_hours": {
 		"title": "यह पैनल अभी बंद है",
@@ -426,15 +430,20 @@
 		"intro": "उस GDPR अनुरोध के प्रकार को चुनें जिसे आप करना चाहते हैं:",
 		"section": {
 			"transcript": "### **ट्रांसक्रिप्ट हटाने के विकल्प**\n-# _उन सर्वरों से ट्रांसक्रिप्ट हटाएं जिनके आप मालिक हैं_",
-			"message": "### **संदेश अज्ञात करने के विकल्प**\n-# _चुनिंदा सर्वरों में ट्रांसक्रिप्ट से अपने संदेशों को अज्ञात करें_"
+			"message": "### **संदेश अज्ञात करने के विकल्प**\n-# _चुनिंदा सर्वरों में ट्रांसक्रिप्ट से अपने संदेशों को अज्ञात करें_",
+			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
+			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
 		},
 		"warning": "### **महत्वपूर्ण जानकारी**\n* हटाना **स्थायी** है और इसे वापस नहीं लिया जा सकता\n* आप केवल उन सर्वरों से ट्रांसक्रिप्ट हटा सकते हैं जिनके **आप** मालिक हैं\n* ट्रांसक्रिप्ट में केवल **आपके** संदेशों को अज्ञात किया जा सकता है\n* अनुरोध पूरा होने में **30 दिन** तक का समय लग सकता है\n* आपके अनुरोध पर एक **कतार** में कार्रवाई की जाएगी",
+		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
 		"resources": "### **संसाधन**\n[GDPR क्या है?](%s)\n[मिटाने का अधिकार (Right to Erasure)](%s)\n[पहुँच का अधिकार (Right of Access)](%s)",
 		"button": {
 			"all_transcripts": "सर्वरों से सभी ट्रांसक्रिप्ट",
 			"specific_transcripts": "विशिष्ट ट्रांसक्रिप्ट",
 			"all_messages": "सर्वरों में आपके सभी संदेश",
-			"specific_messages": "विशिष्ट टिकटों में आपके संदेश"
+			"specific_messages": "विशिष्ट टिकटों में आपके संदेश",
+			"export_all": "All data",
+			"export_specific": "Specific data"
 		},
 		"language_option": "भाषा",
 		"modal": {
@@ -442,11 +451,15 @@
 			"specific_transcripts": "विशिष्ट ट्रांसक्रिप्ट हटाएं",
 			"all_messages": "सर्वरों में अपने संदेशों को अज्ञात करें",
 			"specific_messages": "विशिष्ट टिकटों में अपने संदेशों को अज्ञात करें",
+			"export_guild": "Export All Server Data",
+			"export_guild_specific": "Export Specific Server Data",
+			"export_user_specific": "Export Specific Personal Data",
 			"select_server": "एक सर्वर चुनें",
 			"select_servers": "एक या अधिक सर्वर चुनें",
 			"server_id": {
 				"label": "सर्वर आईडी",
-				"placeholder": "सर्वर आईडी दर्ज करें"
+				"placeholder": "सर्वर आईडी दर्ज करें",
+				"export_description": "Optional. Pick a server only when you enter ticket IDs."
 			},
 			"server_ids": {
 				"label": "सर्वर आईडीज़",
@@ -454,7 +467,138 @@
 			},
 			"ticket_ids": {
 				"label": "टिकट आईडीज़",
-				"placeholder": "कॉमा (,) द्वारा अलग की गई टिकट आईडी दर्ज करें (जैसे, 123, 456, 789)"
+				"placeholder": "कॉमा (,) द्वारा अलग की गई टिकट आईडी दर्ज करें (जैसे, 123, 456, 789)",
+				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+			},
+			"categories": {
+				"label": "Data to export",
+				"placeholder": "Select one or more categories"
+			}
+		},
+		"category": {
+			"guild": {
+				"settings": {
+					"name": "Settings",
+					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
+				},
+				"panels": {
+					"name": "Panels",
+					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+				},
+				"support_hours": {
+					"name": "Support hours",
+					"description": "Support hours set on your panels"
+				},
+				"multi_panels": {
+					"name": "Multi-panels",
+					"description": "Multi-panels and the panels they contain"
+				},
+				"forms": {
+					"name": "Forms",
+					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+				},
+				"tags": {
+					"name": "Tags",
+					"description": "Tags and their content"
+				},
+				"staff": {
+					"name": "Staff",
+					"description": "Support teams, staff permissions and on-call members"
+				},
+				"blacklist": {
+					"name": "Blacklist",
+					"description": "Users and roles blacklisted in the server"
+				},
+				"knowledge_base": {
+					"name": "Knowledge base",
+					"description": "Knowledge base settings, categories, articles and article feedback"
+				},
+				"integrations": {
+					"name": "Integrations",
+					"description": "Integrations enabled in the server (secret values are withheld)"
+				},
+				"tickets": {
+					"name": "Tickets",
+					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+				},
+				"transcripts": {
+					"name": "Transcripts",
+					"description": "Transcripts of closed tickets"
+				},
+				"audit_log": {
+					"name": "Audit log",
+					"description": "The server's dashboard audit log"
+				},
+				"gallery": {
+					"name": "Gallery",
+					"description": "Gallery listings submitted from this server"
+				}
+			},
+			"user": {
+				"settings": {
+					"name": "Settings",
+					"description": "Your notification preferences and email address"
+				},
+				"account": {
+					"name": "Account",
+					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
+				},
+				"notifications": {
+					"name": "Notifications",
+					"description": "Notifications sent to you on the dashboard"
+				},
+				"tickets": {
+					"name": "Tickets",
+					"description": "Records of tickets you opened or took part in, with their close reasons"
+				},
+				"staff_activity": {
+					"name": "Staff activity",
+					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+				},
+				"premium": {
+					"name": "Premium",
+					"description": "Your premium purchases, keys, entitlements and votes"
+				},
+				"affiliate": {
+					"name": "Affiliate",
+					"description": "Your affiliate code and referrals"
+				},
+				"whitelabel": {
+					"name": "Whitelabel",
+					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+				},
+				"integrations": {
+					"name": "Integrations",
+					"description": "Custom integrations you created (secret values are withheld)"
+				},
+				"gallery": {
+					"name": "Gallery",
+					"description": "Gallery listings you submitted"
+				},
+				"feedback": {
+					"name": "Feedback",
+					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+				},
+				"blacklists": {
+					"name": "Blacklists",
+					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+				},
+				"audit_log": {
+					"name": "Audit log",
+					"description": "Changes you made on the dashboard"
+				},
+				"gdpr_requests": {
+					"name": "GDPR requests",
+					"description": "Your previous GDPR requests and their status"
+				},
+				"discord_data": {
+					"name": "Discord data",
+					"description": "Your Discord profile and server member data from our cache"
+				},
+				"transcripts": {
+					"name": "Transcripts",
+					"description": "Your own messages in ticket transcripts"
+				}
 			}
 		},
 		"confirm": {
@@ -465,6 +609,13 @@
 			"all_messages": "**अनुरोध का प्रकार:** चुनिंदा सर्वर में अपने सभी संदेशों को अज्ञात करे\n**सर्वर:** %s",
 			"all_messages_multi": "**अनुरोध का प्रकार:** चुनिंदा सर्वर में अपने सभी संदेशों को अज्ञात करे\n**सर्वर:** \n* %s",
 			"specific_messages": "**अनुरोध का प्रकार:** विशिष्ट टिकटों में अपने संदेशों को गुमनाम करें\n**सर्वर:** %s\n**टिकट आईडी:** %s",
+			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
+			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
+			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
+			"transcripts_all": "%s (all)",
+			"transcripts_specific": "%s (only tickets %s from %s)",
+			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
+			"export_button": "Export Data",
 			"warning": "\n\n⚠️ **चेतावनी:** यह क्रिया परमानेंट है और इसे वापस नहीं लिया जा सकता। \n\nक्या आप समझते हैं और स्वीकार करते हैं कि यह क्रिया परमानेंट है?",
 			"button": "कन्फर्म - मैं समझ गया/गयी हूँ"
 		},
@@ -486,6 +637,12 @@
 			"all_messages": "**अनुरोध का प्रकार:** सर्वर में अपने सभी संदेशों को अज्ञात करे\n**सर्वर:** %s\n**अज्ञात किए गए संदेश:** %d",
 			"all_messages_multi": "**अनुरोध का प्रकार:** सर्वर में अपने सभी संदेशों को अज्ञात करे\n**सर्वर:** \n* %s\n**अज्ञात किए गए संदेश:** %d",
 			"specific_messages": "**अनुरोध का प्रकार:** विशिष्ट टिकटों में अपने संदेशों को अज्ञात करें\n**सर्वर:** %s\n**अज्ञात किए गए संदेश:** %d",
+			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
+			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
+			"export_user": "**Request Type:** Personal data export",
+			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
+			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
+			"download_button": "Download",
 			"error": "\n\n**⚠️ एरर:** %s"
 		},
 		"followup": {
@@ -495,12 +652,19 @@
 		},
 		"error": {
 			"no_servers": "ऐसे कोई सर्वर नहीं मिले जहाँ आप मालिक हैं और आपके ट्रांसक्रिप्ट मौजूद हैं।",
+			"no_owned_servers": "No servers found where you are the owner.",
+			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
 			"invalid_server_id": "अमान्य सर्वर आईडी प्रदान की गई है।",
 			"invalid_ticket_ids": "अमान्य टिकट आईडी प्रदान की गई हैं। कृपया कॉमा (,) द्वारा अलग की गई संख्यात्मक टिकट आईडी दर्ज करें (जैसे, 123, 456, 789)।",
-			"not_owner": "ट्रांसक्रिप्ट हटाने के लिए आपका सर्वर का मालिक होना आवश्यक है।",
-			"server_not_found": "सर्वर नहीं मिला।",
+			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
+			"ticket_ids_need_transcripts": "Ticket IDs can only be used when **Transcripts** is one of the selected categories.",
+			"server_and_ticket_ids": "Select a server and enter ticket IDs together, or leave both empty to export all of your transcripts.",
+			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
 			"queue_failed": "GDPR अनुरोध को कतार में जोड़ने में विफल। कृपया कुछ समय बाद प्रयास करें।",
-			"worker_offline": "GDPR प्रोसेसिंग सेवा वर्तमान में उपलब्ध नहीं है। कृपया कुछ समय बाद प्रयास करें या यदि समस्या बनी रहती है तो सहायता टीम से संपर्क करें।"
+			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
+			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
+			"worker_offline": "GDPR प्रोसेसिंग सेवा वर्तमान में उपलब्ध नहीं है। कृपया कुछ समय बाद प्रयास करें या यदि समस्या बनी रहती है तो सहायता टीम से संपर्क करें।",
+			"export_limited": "You can request one export of this type every 24 hours. You can request your next one %s (%s)."
 		}
 	},
 	"errors": {
