@@ -468,7 +468,7 @@
 			"ticket_ids": {
 				"label": "Identifiant(s) de ticket",
 				"placeholder": "Saisissez les identifiants des tickets séparés par des virgules (p. ex. 123, 456, 789)",
-				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+				"export_description": "Optionnel. Nécessite la catégorie Transcriptions. Laisser vide pour toutes les transcriptions."
 			},
 			"categories": {
 				"label": "Données à exporter",
