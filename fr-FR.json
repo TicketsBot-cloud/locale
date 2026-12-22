@@ -452,7 +452,7 @@
 			"all_messages": "Anonymiser vos messages dans des serveurs",
 			"specific_messages": "Anonymiser vos messages dans des tickets spécifiques",
 			"export_guild": "Exporter toutes les données du serveur",
-			"export_guild_specific": "Export Specific Server Data",
+			"export_guild_specific": "Exporter certaines données d'un serveur",
 			"export_user_specific": "Exporter des données personnelles spécifiques",
 			"select_server": "Sélectionnez un serveur",
 			"select_servers": "Sélectionnez un ou plusieurs serveur(s)",
@@ -479,7 +479,7 @@
 			"guild": {
 				"settings": {
 					"name": "Paramètres",
-					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
+					"description": "Tickets, prise en charge, couleur et langue, dérogation accordée au staff et configuration guidée"
 				},
 				"panels": {
 					"name": "Panneaux",
@@ -491,7 +491,7 @@
 				},
 				"multi_panels": {
 					"name": "Multi-panneaux",
-					"description": "Multi-panels and the panels they contain"
+					"description": "Multi-panneaux et les panneaux qu'ils contiennent"
 				},
 				"forms": {
 					"name": "Formulaires",
@@ -503,7 +503,7 @@
 				},
 				"staff": {
 					"name": "Staff",
-					"description": "Support teams, staff permissions and on-call members"
+					"description": "Équipes d'assistance, permissions du staff et membres d'astreinte"
 				},
 				"blacklist": {
 					"name": "Liste noire",
@@ -519,7 +519,7 @@
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+					"description": "Participants, prises en charge, étiquettes, motifs de fermeture, évaluations, réponses aux enquêtes"
 				},
 				"transcripts": {
 					"name": "Transcriptions",
@@ -545,19 +545,19 @@
 				},
 				"notifications": {
 					"name": "Notifications",
-					"description": "Notifications sent to you on the dashboard"
+					"description": "Notifications reçues sur le tableau de bord"
 				},
 				"tickets": {
 					"name": "Tickets",
 					"description": "Tickets que vous avez ouverts ou auxquels vous avez participé, avec leurs motifs de fermeture"
 				},
 				"staff_activity": {
-					"name": "Staff activity",
-					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+					"name": "Activité du staff",
+					"description": "Vos rôles, équipes, prises en charge, demandes de clôture, temps de réponse et fermetures de tickets"
 				},
 				"premium": {
 					"name": "Premium",
-					"description": "Your premium purchases, keys, entitlements and votes"
+					"description": "Vos achats, clés et droits Premium, ainsi que vos votes"
 				},
 				"affiliate": {
 					"name": "Affiliation",
@@ -577,7 +577,7 @@
 				},
 				"feedback": {
 					"name": "Feedback",
-					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+					"description": "Vos évaluations de tickets, réponses aux enquêtes et retours sur la base de connaissances"
 				},
 				"blacklists": {
 					"name": "Listes noires",
@@ -612,8 +612,8 @@
 			"export_guild": "**Type de demande :** Exporter les données d'un serveur dont vous êtes propriétaire\n**Serveur :** %s\n**Données :**\n* %s",
 			"export_guild_multi": "**Type de demande :** Exporter les données de serveurs dont vous êtes propriétaire\n**Serveurs :**\n* %s\n**Données :**\n* %s",
 			"export_user": "**Type de demande :** Exporter vos données personnelles\n**Données :**\n* %s",
-			"transcripts_all": "%s (all)",
-			"transcripts_specific": "%s (only tickets %s from %s)",
+			"transcripts_all": "%s (toutes)",
+			"transcripts_specific": "%s (uniquement les tickets %s du serveur %s)",
 			"export_download": "\n\nUne fois votre export prêt, vous pourrez le télécharger depuis le tableau de bord pendant 30 jours.",
 			"export_button": "Exporter les données",
 			"warning": "\n\n⚠️ **Avertissement:** Cette action est permanente et ne peut pas être annulée.\n\nComprenez-vous et acceptez-vous que cette action est permanente ?",
@@ -641,7 +641,7 @@
 			"export_guild_multi": "**Type de demande :** Export des données de serveur\n**Serveurs :**\n* %s",
 			"export_user": "**Type de demande :** Export des données personnelles",
 			"export_ready": "\n\nVotre export est prêt. Vous pouvez le télécharger depuis le tableau de bord pendant 30 jours.",
-			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
+			"export_no_data": "\n\nAucune donnée n'a été trouvée pour cet export : aucun fichier n'a donc été créé. Cette demande ne compte pas dans votre limite d'un export toutes les 24 heures.",
 			"download_button": "Télécharger",
 			"error": "\n\n**⚠️ Erreur:** %s"
 		},
@@ -662,7 +662,7 @@
 			"not_owner_servers": "Vous devez être propriétaire de chacun des serveurs choisis. Serveurs dont vous n'êtes pas propriétaire : %s",
 			"queue_failed": "Impossible de mettre en file d'attente la demande de RGPD. Veuillez réessayer plus tard.",
 			"confirmation_expired": "Cette confirmation a expiré ou a déjà été utilisée. Veuillez relancer la commande.",
-			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
+			"bot_not_in_server": "Le bot n'est pas présent sur le(s) serveur(s) suivant(s), il est donc impossible de vérifier que vous en êtes propriétaire :\n* %s\n\nVeuillez ajouter le bot au serveur, puis réessayer.",
 			"worker_offline": "Le service de traitement du RGPD est actuellement indisponible. Veuillez réessayer plus tard ou contacter l'équipe d'assistance si ce problème persiste.",
 			"export_limited": "Vous pouvez demander un export de ce type toutes les 24 heures. Vous pourrez en demander un nouveau %s (%s)."
 		}
