@@ -560,7 +560,7 @@
 					"description": "Your premium purchases, keys, entitlements and votes"
 				},
 				"affiliate": {
-					"name": "Affiliate",
+					"name": "Provizní systém",
 					"description": "Your affiliate code and referrals"
 				},
 				"whitelabel": {
@@ -612,7 +612,7 @@
 			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
 			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
 			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
-			"transcripts_all": "%s (all)",
+			"transcripts_all": "%s (vše)",
 			"transcripts_specific": "%s (pouze tikety %s z %s)",
 			"export_download": "\n\nKdyž bude váš export připraven, můžete ho stáhnout z panelu po dobu 30 dní.",
 			"export_button": "Exportovat data",
