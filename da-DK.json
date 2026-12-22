@@ -97,10 +97,10 @@
 	"help.viewstaff": "Viser en liste over medarbejdere og roller",
 	"help.vote": "Giver dig et link til at stemme på gratis premium",
 	"help.gdpr": "Administrer dine GDPR-dataanmodninger",
-	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
-	"help.gdpr.export": "Export the data we hold about you or your servers",
-	"help.gdpr.export.server": "Export the data we hold for a server you own",
-	"help.gdpr.export.personal": "Export the personal data we hold about you",
+	"help.gdpr.delete": "Slet transcripts fra dine servere eller anonymiser dine beskeder",
+	"help.gdpr.export": "Eksporter de data, vi opbevarer om dig eller dine servere",
+	"help.gdpr.export.server": "Eksporter de data, vi opbevarer om en server, du ejer",
+	"help.gdpr.export.personal": "Eksporter de persondata, vi opbevarer om dig",
 	"open.success": "Åbnede en ny ticket: %s",
 	"open.outside_support_hours": {
 		"title": "Dette panel er i øjeblikket lukket",
@@ -431,8 +431,8 @@
 		"section": {
 			"transcript": "### **Muligheder for Sletning af Transcripts**\n-# _Slet transcripts fra servere, du ejer_",
 			"message": "### **Muligheder for Anonymisering af Beskeder**\n-# _Anonymiser dine beskeder fra transcripts på valgte servere_",
-			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
+			"export_guild": "### **Eksport af Serverdata**\n-# _Eksporter de data, vi opbevarer om servere, du ejer (GDPR artikel 15, Ret til Adgang)_",
+			"export_user": "### **Eksport af Persondata**\n-# _Eksporter de data, vi opbevarer om dig (GDPR artikel 15, Ret til Adgang)_"
 		},
 		"warning": "### **Vigtig Information**\n* Sletning er **permanent** og kan ikke fortrydes\n* Du kan kun slette transcripts fra servere **du** ejer\n* Kun **dine** beskeder kan anonymiseres i transcripts\n* Anmodningen kan tage op til **30 dage** at gennemføre\n* Din anmodning vil blive behandlet i en **kø**",
 		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
