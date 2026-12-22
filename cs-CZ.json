@@ -452,7 +452,7 @@
 			"all_messages": "Anonymizujte svoje zprávy na serverech",
 			"specific_messages": "Anonymizujte svoje zprávy ve specifických ticketech",
 			"export_guild": "Exportovat všechna data serveru",
-			"export_guild_specific": "Export Specific Server Data",
+			"export_guild_specific": "Exportovat specifická data serveru",
 			"export_user_specific": "Export Specific Personal Data",
 			"select_server": "Vyberte server",
 			"select_servers": "Vyberte jeden nebo více serverů",
@@ -468,7 +468,7 @@
 			"ticket_ids": {
 				"label": "ID tiketů",
 				"placeholder": "Vložte ID tiketů oddělené čárkami (např. 123, 456, 789)",
-				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+				"export_description": "Nepovinné. Vyžaduje kategorii přepisů. Ponechte prázdné pro všechny přepisy."
 			},
 			"categories": {
 				"label": "Data k exportu",
@@ -499,7 +499,7 @@
 				},
 				"tags": {
 					"name": "Štítky",
-					"description": "Tags and their content"
+					"description": "Štítky a jejich obsah"
 				},
 				"staff": {
 					"name": "Staff",
@@ -589,10 +589,10 @@
 				},
 				"gdpr_requests": {
 					"name": "GDPR požadavky",
-					"description": "Your previous GDPR requests and their status"
+					"description": "Vaše předchozí požadavky GDPR a jejich status"
 				},
 				"discord_data": {
-					"name": "Discord data",
+					"name": "Data Discordu",
 					"description": "Your Discord profile and server member data from our cache"
 				},
 				"transcripts": {
