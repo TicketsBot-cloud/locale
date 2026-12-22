@@ -483,65 +483,65 @@
 				},
 				"panels": {
 					"name": "Panneaux",
-					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+					"description": "Panneaux avec leurs messages d'accueil, mentions, équipes, règles d'accès et motifs de fermeture"
 				},
 				"support_hours": {
-					"name": "Support hours",
-					"description": "Support hours set on your panels"
+					"name": "Heures d'assistance",
+					"description": "Heures d'assistance définies sur vos panneaux"
 				},
 				"multi_panels": {
-					"name": "Multi-panels",
+					"name": "Multi-panneaux",
 					"description": "Multi-panels and the panels they contain"
 				},
 				"forms": {
-					"name": "Forms",
-					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+					"name": "Formulaires",
+					"description": "Formulaires avec leurs champs et paramètres d'API (sans les valeurs secrètes des en-têtes)"
 				},
 				"tags": {
 					"name": "Tags",
-					"description": "Tags and their content"
+					"description": "Tags et leur contenu"
 				},
 				"staff": {
 					"name": "Staff",
 					"description": "Support teams, staff permissions and on-call members"
 				},
 				"blacklist": {
-					"name": "Blacklist",
-					"description": "Users and roles blacklisted in the server"
+					"name": "Liste noire",
+					"description": "Utilisateurs et rôles sur la liste noire du serveur"
 				},
 				"knowledge_base": {
-					"name": "Knowledge base",
-					"description": "Knowledge base settings, categories, articles and article feedback"
+					"name": "Base de connaissances",
+					"description": "Paramètres, catégories et articles de la base de connaissances, et retours sur les articles"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Integrations enabled in the server (secret values are withheld)"
+					"name": "Intégrations",
+					"description": "Intégrations activées sur le serveur (sans les valeurs secrètes)"
 				},
 				"tickets": {
 					"name": "Tickets",
 					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Transcripts of closed tickets"
+					"name": "Transcriptions",
+					"description": "Transcriptions des tickets fermés"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "The server's dashboard audit log"
+					"name": "Journal d'audit",
+					"description": "Journal d'audit du tableau de bord du serveur"
 				},
 				"gallery": {
-					"name": "Gallery",
+					"name": "Galerie",
 					"description": "Gallery listings submitted from this server"
 				}
 			},
 			"user": {
 				"settings": {
-					"name": "Settings",
-					"description": "Your notification preferences and email address"
+					"name": "Paramètres",
+					"description": "Vos préférences de notification et votre adresse e-mail"
 				},
 				"account": {
-					"name": "Account",
-					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
+					"name": "Compte",
+					"description": "Compte du tableau de bord, liste de serveurs, éventuel rôle de staff du bot, fonctionnalités en test"
 				},
 				"notifications": {
 					"name": "Notifications",
@@ -549,7 +549,7 @@
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Records of tickets you opened or took part in, with their close reasons"
+					"description": "Tickets que vous avez ouverts ou auxquels vous avez participé, avec leurs motifs de fermeture"
 				},
 				"staff_activity": {
 					"name": "Staff activity",
@@ -560,16 +560,16 @@
 					"description": "Your premium purchases, keys, entitlements and votes"
 				},
 				"affiliate": {
-					"name": "Affiliate",
-					"description": "Your affiliate code and referrals"
+					"name": "Affiliation",
+					"description": "Votre code d'affiliation et vos parrainages"
 				},
 				"whitelabel": {
 					"name": "Whitelabel",
-					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+					"description": "Votre bot whitelabel, ses serveurs, statuts et erreurs (sans le token du bot)"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Custom integrations you created (secret values are withheld)"
+					"name": "Intégrations",
+					"description": "Intégrations personnalisées que vous avez créées (sans les valeurs secrètes)"
 				},
 				"gallery": {
 					"name": "Gallery",
@@ -580,24 +580,24 @@
 					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
 				},
 				"blacklists": {
-					"name": "Blacklists",
+					"name": "Listes noires",
 					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "Changes you made on the dashboard"
+					"name": "Journal d'audit",
+					"description": "Vos modifications sur le tableau de bord"
 				},
 				"gdpr_requests": {
-					"name": "GDPR requests",
-					"description": "Your previous GDPR requests and their status"
+					"name": "Demandes RGPD",
+					"description": "Vos précédentes demandes RGPD et leur statut"
 				},
 				"discord_data": {
-					"name": "Discord data",
-					"description": "Your Discord profile and server member data from our cache"
+					"name": "Données Discord",
+					"description": "Votre profil Discord et vos données de membre sur les serveurs, issus de notre cache"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Your own messages in ticket transcripts"
+					"name": "Transcriptions",
+					"description": "Vos propres messages dans les transcriptions de tickets"
 				}
 			}
 		},
@@ -609,13 +609,13 @@
 			"all_messages": "**Type de requête :** Anonymiser tous vos messages dans le serveur sélectionné\n**Serveur:** %s",
 			"all_messages_multi": "**Type de requête :** Anonymiser tous vos messages dans les serveurs sélectionnés\n**Serveurs:** %s",
 			"specific_messages": "**Type de requête :** Anonymiser vos messages dans des tickets spécifiques\n**Serveur:** %s\n**Identifiant(s) de ticket :** %s",
-			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
-			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
-			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
+			"export_guild": "**Type de demande :** Exporter les données d'un serveur dont vous êtes propriétaire\n**Serveur :** %s\n**Données :**\n* %s",
+			"export_guild_multi": "**Type de demande :** Exporter les données de serveurs dont vous êtes propriétaire\n**Serveurs :**\n* %s\n**Données :**\n* %s",
+			"export_user": "**Type de demande :** Exporter vos données personnelles\n**Données :**\n* %s",
 			"transcripts_all": "%s (all)",
 			"transcripts_specific": "%s (only tickets %s from %s)",
-			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
-			"export_button": "Export Data",
+			"export_download": "\n\nUne fois votre export prêt, vous pourrez le télécharger depuis le tableau de bord pendant 30 jours.",
+			"export_button": "Exporter les données",
 			"warning": "\n\n⚠️ **Avertissement:** Cette action est permanente et ne peut pas être annulée.\n\nComprenez-vous et acceptez-vous que cette action est permanente ?",
 			"button": "Confirmer - Je comprends"
 		},
@@ -637,12 +637,12 @@
 			"all_messages": "**Type de requête :** Anonymiser tous vos messages dans un serveur \n**Serveur :** %s\n**Messages anonymisés :** %d",
 			"all_messages_multi": "**Type de requête :** Anonymiser tous vos messages dans plusieurs serveurs \n**Serveurs :**\n* %s\n**Messages anonymisés :** %d",
 			"specific_messages": "**Type de requête :** Anonymiser tous vos messages dans des tickets spécifiques\n**Serveur :** %s\n**Messages anonymisés :** %d",
-			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
-			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
-			"export_user": "**Request Type:** Personal data export",
-			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
+			"export_guild": "**Type de demande :** Export des données de serveur\n**Serveur :** %s",
+			"export_guild_multi": "**Type de demande :** Export des données de serveur\n**Serveurs :**\n* %s",
+			"export_user": "**Type de demande :** Export des données personnelles",
+			"export_ready": "\n\nVotre export est prêt. Vous pouvez le télécharger depuis le tableau de bord pendant 30 jours.",
 			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
-			"download_button": "Download",
+			"download_button": "Télécharger",
 			"error": "\n\n**⚠️ Erreur:** %s"
 		},
 		"followup": {
@@ -652,19 +652,19 @@
 		},
 		"error": {
 			"no_servers": "Aucun serveur dont vous êtes le propriétaire et avez des transcriptions n'a été trouvé.",
-			"no_owned_servers": "No servers found where you are the owner.",
-			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
+			"no_owned_servers": "Aucun serveur dont vous êtes propriétaire n'a été trouvé.",
+			"no_message_servers": "Aucun serveur contenant vos messages dans des transcriptions de tickets n'a été trouvé.",
 			"invalid_server_id": "Identifiant de serveur invalide.",
 			"invalid_ticket_ids": "Les identifiants de ticket fournis sont invalides. Veuillez saisir des identifiants de ticket séparés par des virgules (p. ex. 123, 456, 789).",
-			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
-			"ticket_ids_need_transcripts": "Ticket IDs can only be used when **Transcripts** is one of the selected categories.",
-			"server_and_ticket_ids": "Select a server and enter ticket IDs together, or leave both empty to export all of your transcripts.",
-			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
+			"invalid_ticket_ids_list": "Les identifiants de ticket suivants ne peuvent pas être utilisés : %s\n\nSaisissez les identifiants de tickets fermés ayant une transcription sur le serveur sélectionné, séparés par des virgules (p. ex. 123, 456, 789). Pour un export personnel, seuls les tickets que vous avez ouverts ou auxquels vous avez participé peuvent être utilisés.",
+			"ticket_ids_need_transcripts": "Les identifiants de ticket ne peuvent être utilisés que si la catégorie **Transcriptions** est sélectionnée.",
+			"server_and_ticket_ids": "Renseignez à la fois un serveur et des identifiants de ticket, ou laissez ces deux champs vides pour exporter toutes vos transcriptions.",
+			"not_owner_servers": "Vous devez être propriétaire de chacun des serveurs choisis. Serveurs dont vous n'êtes pas propriétaire : %s",
 			"queue_failed": "Impossible de mettre en file d'attente la demande de RGPD. Veuillez réessayer plus tard.",
-			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
+			"confirmation_expired": "Cette confirmation a expiré ou a déjà été utilisée. Veuillez relancer la commande.",
 			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
 			"worker_offline": "Le service de traitement du RGPD est actuellement indisponible. Veuillez réessayer plus tard ou contacter l'équipe d'assistance si ce problème persiste.",
-			"export_limited": "You can request one export of this type every 24 hours. You can request your next one %s (%s)."
+			"export_limited": "Vous pouvez demander un export de ce type toutes les 24 heures. Vous pourrez en demander un nouveau %s (%s)."
 		}
 	},
 	"errors": {
