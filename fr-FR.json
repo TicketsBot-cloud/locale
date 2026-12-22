@@ -482,7 +482,7 @@
 					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
 				},
 				"panels": {
-					"name": "Panels",
+					"name": "Panneaux",
 					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
 				},
 				"support_hours": {
