@@ -8,7 +8,7 @@
 	"commands.addsupport.no_members": "Вам нужно указать пользователя или роль, которым хотите дать права агента поддержки.",
 	"commands.blacklist.no_members": "Вам нужно указать пользователя, которого хотите добавить или убрать из чёрного списка.",
 	"commands.blacklist.self": "Вы не можете заблокировать себя.",
-	"commands.claim.already_claimed": "This ticket has already been claimed by %s",
+	"commands.claim.already_claimed": "Обращение уже принято %s.",
 	"commands.claim.success": "Ваше обращение будет обработано %s.",
 	"commands.invite": "[Нажми сюда](<%s>)",
 	"commands.kb.article_not_found": "That article could not be found.",

@@ -432,7 +432,7 @@
 			"transcript": "### **Optionen zum Löschen von Transkripten**\n-# _Lösche Transkripte von Servern, die Dir gehören_",
 			"message": "### **Optionen zur Anonymisierung von Nachrichten**\n-# _Anonymisiere Deine Nachrichten in Transkripten ausgewählter Server_",
 			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
+			"export_user": "### **Persönliche Daten exportieren**\n-# _Daten exportieren, die wir über Dich halten (DSGVO Artikel 15, Auskunftsrecht der betroffenen Person)_"
 		},
 		"warning": "### **Wichtige Informationen**\n* Das Löschen ist **dauerhaft** und kann nicht rückgängig gemacht werden\n* Du kannst nur Transkripte von Servern löschen, die **Dir** gehören\n* Nur **Deine** Nachrichten können in Transkripten anonymisiert werden\n* Die Bearbeitung kann bis zu **30 Tage** dauern\n* Deine Anfrage wird in einer **Warteschlange** verarbeitet",
 		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
@@ -452,7 +452,7 @@
 			"all_messages": "Anonymisiere Deine Nachrichten auf Servern",
 			"specific_messages": "Anonymisiere Deine Nachrichten in bestimmten Tickets",
 			"export_guild": "Export All Server Data",
-			"export_guild_specific": "Export Specific Server Data",
+			"export_guild_specific": "Spezifische Server-Daten exportieren",
 			"export_user_specific": "Spezifische persönliche Daten exportieren",
 			"select_server": "Wähle einen Server aus",
 			"select_servers": "Wähle einen oder mehrere Server aus",
@@ -486,7 +486,7 @@
 					"description": "Panels mit ihren Willkommensnachrichten, Erwähnungen, Teams, Zugriffsregeln und Schließungsgründen"
 				},
 				"support_hours": {
-					"name": "Support hours",
+					"name": "Support-Zeiten",
 					"description": "Support-Zeiten auf Deinen Panels festgelegt"
 				},
 				"multi_panels": {
@@ -502,7 +502,7 @@
 					"description": "Tags und deren Inhalt"
 				},
 				"staff": {
-					"name": "Staff",
+					"name": "Support-Team",
 					"description": "Support teams, staff permissions and on-call members"
 				},
 				"blacklist": {
@@ -515,7 +515,7 @@
 				},
 				"integrations": {
 					"name": "Integrationen",
-					"description": "Integrations enabled in the server (secret values are withheld)"
+					"description": "Auf dem Server aktivierte Integrationen (geheime Werte sind zurückgehalten)"
 				},
 				"tickets": {
 					"name": "Tickets",
@@ -552,12 +552,12 @@
 					"description": "Records of tickets you opened or took part in, with their close reasons"
 				},
 				"staff_activity": {
-					"name": "Staff activity",
+					"name": "Mitarbeiteraktivität",
 					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
 				},
 				"premium": {
 					"name": "Premium",
-					"description": "Your premium purchases, keys, entitlements and votes"
+					"description": "Deine Premiumkäufe, Schlüssel, Ansprüche und Stimmen"
 				},
 				"affiliate": {
 					"name": "Affiliate",
@@ -565,39 +565,39 @@
 				},
 				"whitelabel": {
 					"name": "Whitelabel",
-					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+					"description": "Dein Whitelabel-Bot, seine Server, sein Status und Fehler (das Bot-Token ist zurückgehalten)"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Custom integrations you created (secret values are withheld)"
+					"name": "Integrationen",
+					"description": "Benutzerdefinierte Integrationen, die Du erstellt hast (geheime Werte sind zurückgehalten)"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings you submitted"
+					"name": "Galerie",
+					"description": "Galerielisten, die Du eingereicht hast"
 				},
 				"feedback": {
-					"name": "Feedback",
+					"name": "Rückmeldung",
 					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
 				},
 				"blacklists": {
 					"name": "Blacklists",
-					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+					"description": "Sperrlisten-Einträge über Dich oder Deine Server (Gründe sind zurückgehalten)"
 				},
 				"audit_log": {
 					"name": "Audit log",
-					"description": "Changes you made on the dashboard"
+					"description": "Änderungen, die Du auf dem Dashboard vorgenommen hast"
 				},
 				"gdpr_requests": {
-					"name": "GDPR requests",
-					"description": "Your previous GDPR requests and their status"
+					"name": "DSGVO-Anfragen",
+					"description": "Deine vorherigen DSGVO-Anfragen und deren Status"
 				},
 				"discord_data": {
 					"name": "Discord data",
-					"description": "Your Discord profile and server member data from our cache"
+					"description": "Dein Discord-Profil und Server-Mitgliedsdaten aus unserem Zwischenspeicher"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Your own messages in ticket transcripts"
+					"name": "Transkripte",
+					"description": "Deine eigenen Nachrichten in Ticket-Transkripten"
 				}
 			}
 		},
@@ -610,12 +610,12 @@
 			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten in den ausgewählten Servern anonymisieren\n**Server:**\n* %s",
 			"specific_messages": "**Anfragetyp:** Deine Nachrichten in bestimmten Tickets anonymisieren\n**Server:** %s\n**Ticket-IDs:** %s",
 			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
-			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
+			"export_guild_multi": "**Anfragetyp:** Exportiere Daten von Servern, die Du besitzt\n**Server:**\n* %s\n**Daten:**\n* %s",
 			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
-			"transcripts_all": "%s (all)",
-			"transcripts_specific": "%s (only tickets %s from %s)",
-			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
-			"export_button": "Export Data",
+			"transcripts_all": "%s (alle)",
+			"transcripts_specific": "%s (nur Tickets %s von %s)",
+			"export_download": "\n\nWenn Dein Export fertig ist, kannst Du ihn 30 Tage lang vom Dashboard herunterladen.",
+			"export_button": "Daten exportieren",
 			"warning": "\n\n⚠️ **Achtung:** Diese Aktion ist endgültig und kann nicht rückgängig gemacht werden.\n\nVerstehst Du und akzeptierst Du, dass sie endgültig ist?",
 			"button": "Bestätigen - Ich habe verstanden"
 		},
@@ -637,12 +637,12 @@
 			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten in einem Server anonymisieren\n**Server:** %s\n**Anonymisierte Nachrichten:** %d",
 			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten in Servern anonymisieren\n**Server:**\n* %s\n**Anonymisierte Nachrichten:** %d",
 			"specific_messages": "**Anfragetyp:** Deine Nachrichten in bestimmten Tickets anonymisieren\n**Server:** %s\n**Anonymisierte Nachrichten:** %d",
-			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
-			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
-			"export_user": "**Request Type:** Personal data export",
-			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
-			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
-			"download_button": "Download",
+			"export_guild": "**Anfragetyp:** Server-Datenexport\n**Server:** %s",
+			"export_guild_multi": "**Anfragetyp:** Server-Datenexport\n**Server:**\n* %s",
+			"export_user": "**Anfragetyp:** Export persönlicher Daten",
+			"export_ready": "\n\nDein Export ist fertig. Du kannst ihn 30 Tage lang vom Dashboard herunterladen.",
+			"export_no_data": "\n\nEs wurden keine Daten für diesen Export gefunden, sodass keine Datei erstellt wurde. Es zählt nicht zu Deinem 24-Stunden-Exportlimit.",
+			"download_button": "Herunterladen",
 			"error": "\n\n**⚠️ Fehler:** %s"
 		},
 		"followup": {
@@ -653,18 +653,18 @@
 		"error": {
 			"no_servers": "Keine Server gefunden, bei denen Du Serverinhaber bist und Transkripte vorhanden sind.",
 			"no_owned_servers": "No servers found where you are the owner.",
-			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
+			"no_message_servers": "Keine Server gefunden, wo Du Nachrichten in Ticket-Transkripten hast.",
 			"invalid_server_id": "Ungültige Server-ID angegeben.",
 			"invalid_ticket_ids": "Ungültige Ticket-IDs angegeben. Bitte gib numerische Ticket-IDs durch Kommas getrennt ein (z.B. 123, 456, 789).",
 			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
-			"ticket_ids_need_transcripts": "Ticket IDs can only be used when **Transcripts** is one of the selected categories.",
-			"server_and_ticket_ids": "Select a server and enter ticket IDs together, or leave both empty to export all of your transcripts.",
+			"ticket_ids_need_transcripts": "Ticket-IDs können nur verwendet werden, wenn **Transkripte** eine der ausgewählten Kategorien ist.",
+			"server_and_ticket_ids": "Wähle einen Server aus und gib die Ticket-IDs zusammen ein, oder lasse beide leer, um alle Deine Transkripte zu exportieren.",
 			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
 			"queue_failed": "DSGVO-Anfrage konnte nicht in die Warteschlange aufgenommen werden. Bitte versuche es später erneut.",
-			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
+			"confirmation_expired": "Diese Bestätigung ist abgelaufen oder wurde bereits verwendet. Bitte führe den Befehl erneut aus.",
 			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
 			"worker_offline": "Der DSGVO-Verarbeitungsdienst ist derzeit nicht verfügbar. Bitte versuche es später erneut oder kontaktiere den Support, falls das Problem weiterhin besteht.",
-			"export_limited": "You can request one export of this type every 24 hours. You can request your next one %s (%s)."
+			"export_limited": "Du kannst alle 24 Stunden einen Export dieses Typs anfordern. Du kannst Deinen nächsten %s (%s) anfordern."
 		}
 	},
 	"errors": {
