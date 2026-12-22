@@ -451,7 +451,7 @@
 			"specific_transcripts": "Odstranit konkrétní přepis",
 			"all_messages": "Anonymizujte svoje zprávy na serverech",
 			"specific_messages": "Anonymizujte svoje zprávy ve specifických ticketech",
-			"export_guild": "Export All Server Data",
+			"export_guild": "Exportovat všechna data serveru",
 			"export_guild_specific": "Export Specific Server Data",
 			"export_user_specific": "Export Specific Personal Data",
 			"select_server": "Vyberte server",
@@ -490,7 +490,7 @@
 					"description": "Support hours set on your panels"
 				},
 				"multi_panels": {
-					"name": "Multi-panels",
+					"name": "Multipanely",
 					"description": "Multi-panels and the panels they contain"
 				},
 				"forms": {
@@ -522,11 +522,11 @@
 					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
 				},
 				"transcripts": {
-					"name": "Transcripts",
+					"name": "Přepisy",
 					"description": "Transcripts of closed tickets"
 				},
 				"audit_log": {
-					"name": "Audit log",
+					"name": "Záznam auditu",
 					"description": "The server's dashboard audit log"
 				},
 				"gallery": {
@@ -552,7 +552,7 @@
 					"description": "Records of tickets you opened or took part in, with their close reasons"
 				},
 				"staff_activity": {
-					"name": "Staff activity",
+					"name": "Aktivita personálu",
 					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
 				},
 				"premium": {
@@ -613,9 +613,9 @@
 			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
 			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
 			"transcripts_all": "%s (all)",
-			"transcripts_specific": "%s (only tickets %s from %s)",
-			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
-			"export_button": "Export Data",
+			"transcripts_specific": "%s (pouze tikety %s z %s)",
+			"export_download": "\n\nKdyž bude váš export připraven, můžete ho stáhnout z panelu po dobu 30 dní.",
+			"export_button": "Exportovat data",
 			"warning": "\n\n⚠️ **Varování:** Tato akce je trvalá a nelze vrátit zpět.\n\nRozumíte a přijímáte, že tato akce je trvalá?",
 			"button": "Potvrdit - rozumím"
 		},
@@ -639,10 +639,10 @@
 			"specific_messages": "**Typ požadavku:** Anonymizujte své zprávy v konkrétních tiketech\n**Server:** %s\n**Anonymizované zprávy:** %d",
 			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
 			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
-			"export_user": "**Request Type:** Personal data export",
-			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
+			"export_user": "**Typ požadavku:** Export osobních dat",
+			"export_ready": "\n\nVáš export je připraven. Můžete jej stáhnout z panelu po dobu 30 dní.",
 			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
-			"download_button": "Download",
+			"download_button": "Stáhnout",
 			"error": "\n\n**⚠️ Chyba:** %s"
 		},
 		"followup": {
