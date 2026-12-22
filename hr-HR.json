@@ -361,13 +361,13 @@
 			}
 		},
 		"edit": {
-			"title": "Edit Ticket Settings",
+			"title": "Uredi postavke ticketa",
 			"description": "U nastavku možete urediti različite postavke ovog ticketa.",
 			"labels": {
 				"title": "Uredi oznake",
-				"description": "Edit the labels assigned to this ticket",
+				"description": "Uredite oznake dodijeljene ovom ticketu",
 				"update_modal": {
-					"title": "Update Ticket Labels",
+					"title": "Ažuriraj oznake ticketa",
 					"select_menu_title": "Oznake",
 					"success": "Oznake ticketa uspješno su ažurirane: %s"
 				},
@@ -441,7 +441,7 @@
 			"all_transcripts": "Svi transkripti sa servera",
 			"specific_transcripts": "Odabrani transkripti",
 			"all_messages": "Sve vaše poruke na serverima",
-			"specific_messages": "Your messages in specific tickets",
+			"specific_messages": "Vaše poruke u odabranim ticketima",
 			"export_all": "All data",
 			"export_specific": "Specific data"
 		},
@@ -467,7 +467,7 @@
 			},
 			"ticket_ids": {
 				"label": "ID-jevi ticketa",
-				"placeholder": "Enter ticket IDs separated by commas (e.g., 123, 456, 789)",
+				"placeholder": "Unesite ID-jeve ticketa odvojene zarezima (npr. 123, 456, 789)",
 				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
 			},
 			"categories": {
