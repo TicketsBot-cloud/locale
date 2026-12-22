@@ -435,15 +435,15 @@
 			"export_user": "### **Eksport af Persondata**\n-# _Eksporter de data, vi opbevarer om dig (GDPR artikel 15, Ret til Adgang)_"
 		},
 		"warning": "### **Vigtig Information**\n* Sletning er **permanent** og kan ikke fortrydes\n* Du kan kun slette transcripts fra servere **du** ejer\n* Kun **dine** beskeder kan anonymiseres i transcripts\n* Anmodningen kan tage op til **30 dage** at gennemføre\n* Din anmodning vil blive behandlet i en **kø**",
-		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
+		"export_info": "### **Vigtig Information**\n* **Alle data** dækker alle kategorier, inklusive alle transcripts\n* **Specifikke data** giver dig mulighed for at vælge kategorier og eventuelt specifikke tickets\n* Transcripts i en personlig eksport indeholder kun dine egne beskeder\n* Din anmodning vil blive behandlet i en **kø**\n* Du kan anmode om én eksport af hver type hver **24. time**\n* Når eksporten er klar, kan du downloade den fra dashboardet i **30 dage**",
 		"resources": "### **Ressourcer**\n[Hvad er GDPR?](%s)\n[Ret til Sletning](%s)\n[Ret til Adgang](%s)",
 		"button": {
 			"all_transcripts": "Alle transcripts fra servere",
 			"specific_transcripts": "Specifikke transcripts",
 			"all_messages": "Alle dine beskeder på servere",
 			"specific_messages": "Dine beskeder i specifikke tickets",
-			"export_all": "All data",
-			"export_specific": "Specific data"
+			"export_all": "Alle data",
+			"export_specific": "Specifikke data"
 		},
 		"language_option": "Sprog",
 		"modal": {
@@ -451,15 +451,15 @@
 			"specific_transcripts": "Slet Specifikke Transcripts",
 			"all_messages": "Anonymiser Dine Beskeder på Servere",
 			"specific_messages": "Anonymiser Dine Beskeder i Specifikke Tickets",
-			"export_guild": "Export All Server Data",
-			"export_guild_specific": "Export Specific Server Data",
-			"export_user_specific": "Export Specific Personal Data",
+			"export_guild": "Eksporter Alle Serverdata",
+			"export_guild_specific": "Eksporter Specifikke Serverdata",
+			"export_user_specific": "Eksporter Specifikke Persondata",
 			"select_server": "Vælg en server",
 			"select_servers": "Vælg en eller flere servere",
 			"server_id": {
 				"label": "Server ID",
 				"placeholder": "Indtast server ID'et",
-				"export_description": "Optional. Pick a server only when you enter ticket IDs."
+				"export_description": "Valgfrit. Udfyldes kun, hvis du også indtaster ticket ID'er."
 			},
 			"server_ids": {
 				"label": "Server ID'er",
@@ -468,136 +468,136 @@
 			"ticket_ids": {
 				"label": "Ticket ID'er",
 				"placeholder": "Indtast ticket ID'er adskilt med kommaer (f.eks. 123, 456, 789)",
-				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+				"export_description": "Valgfrit. Kræver kategorien Transcripts. Lad feltet være tomt for at få alle transcripts."
 			},
 			"categories": {
-				"label": "Data to export",
-				"placeholder": "Select one or more categories"
+				"label": "Data, der skal eksporteres",
+				"placeholder": "Vælg en eller flere kategorier"
 			}
 		},
 		"category": {
 			"guild": {
 				"settings": {
-					"name": "Settings",
-					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
+					"name": "Indstillinger",
+					"description": "Opsætning af tickets, krav på tickets, farver, sprog, botpersonalets adgang og dashboard-onboarding"
 				},
 				"panels": {
-					"name": "Panels",
-					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+					"name": "Paneler",
+					"description": "Paneler med deres velkomstbeskeder, @-omtaler, teams, adgangsregler og lukkeårsager"
 				},
 				"support_hours": {
-					"name": "Support hours",
-					"description": "Support hours set on your panels"
+					"name": "Supporttimer",
+					"description": "Supporttimer angivet på dine paneler"
 				},
 				"multi_panels": {
-					"name": "Multi-panels",
-					"description": "Multi-panels and the panels they contain"
+					"name": "Multi-paneler",
+					"description": "Multi-paneler og de paneler, de indeholder"
 				},
 				"forms": {
-					"name": "Forms",
-					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+					"name": "Formularer",
+					"description": "Formularer med deres felter og API-indstillinger (hemmelige header-værdier er udeladt)"
 				},
 				"tags": {
 					"name": "Tags",
-					"description": "Tags and their content"
+					"description": "Tags og deres indhold"
 				},
 				"staff": {
-					"name": "Staff",
-					"description": "Support teams, staff permissions and on-call members"
+					"name": "Personale",
+					"description": "Supportteams, personalets tilladelser og medlemmer på vagt"
 				},
 				"blacklist": {
 					"name": "Blacklist",
-					"description": "Users and roles blacklisted in the server"
+					"description": "Brugere og roller, der er blacklistet på serveren"
 				},
 				"knowledge_base": {
-					"name": "Knowledge base",
-					"description": "Knowledge base settings, categories, articles and article feedback"
+					"name": "Vidensbase",
+					"description": "Vidensbasens indstillinger, kategorier, artikler og feedback på artikler"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Integrations enabled in the server (secret values are withheld)"
+					"name": "Integrationer",
+					"description": "Integrationer, der er aktiveret på serveren (hemmelige værdier er udeladt)"
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+					"description": "Ticketdata med medlemmer, krav på tickets, etiketter, lukkeårsager, bedømmelser og spørgeskemasvar"
 				},
 				"transcripts": {
 					"name": "Transcripts",
-					"description": "Transcripts of closed tickets"
+					"description": "Transcripts af lukkede tickets"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "The server's dashboard audit log"
+					"name": "Revisionslog",
+					"description": "Serverens revisionslog fra dashboardet"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings submitted from this server"
+					"name": "Galleri",
+					"description": "Galleriopslag indsendt fra denne server"
 				}
 			},
 			"user": {
 				"settings": {
-					"name": "Settings",
-					"description": "Your notification preferences and email address"
+					"name": "Indstillinger",
+					"description": "Dine notifikationsindstillinger og din e-mailadresse"
 				},
 				"account": {
-					"name": "Account",
-					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
+					"name": "Konto",
+					"description": "Din dashboard-konto med serverliste, evt. rolle i botpersonalet og deltagelse i test af funktioner"
 				},
 				"notifications": {
-					"name": "Notifications",
-					"description": "Notifications sent to you on the dashboard"
+					"name": "Notifikationer",
+					"description": "Notifikationer sendt til dig på dashboardet"
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Records of tickets you opened or took part in, with their close reasons"
+					"description": "Data om tickets, du har åbnet eller deltaget i, med deres lukkeårsager"
 				},
 				"staff_activity": {
-					"name": "Staff activity",
-					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+					"name": "Personaleaktivitet",
+					"description": "Dine personaleroller, teams, krav på tickets, lukkeanmodninger, svartider og tickets, du har lukket"
 				},
 				"premium": {
 					"name": "Premium",
-					"description": "Your premium purchases, keys, entitlements and votes"
+					"description": "Dine premiumkøb, -nøgler og -rettigheder samt dine stemmer på botten"
 				},
 				"affiliate": {
 					"name": "Affiliate",
-					"description": "Your affiliate code and referrals"
+					"description": "Din affiliate-kode og dine henvisninger"
 				},
 				"whitelabel": {
 					"name": "Whitelabel",
-					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+					"description": "Din whitelabel-bot, dens servere, statusser og fejl (bot-tokenet er udeladt)"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Custom integrations you created (secret values are withheld)"
+					"name": "Integrationer",
+					"description": "Brugerdefinerede integrationer, du har oprettet (hemmelige værdier er udeladt)"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings you submitted"
+					"name": "Galleri",
+					"description": "Galleriopslag, du har indsendt"
 				},
 				"feedback": {
 					"name": "Feedback",
-					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+					"description": "Din feedback på vidensbasen samt bedømmelser og spørgeskemasvar på dine tickets"
 				},
 				"blacklists": {
 					"name": "Blacklists",
-					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+					"description": "Blacklist-poster om dig eller servere, du ejer (årsager er udeladt)"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "Changes you made on the dashboard"
+					"name": "Revisionslog",
+					"description": "Ændringer, du har foretaget på dashboardet"
 				},
 				"gdpr_requests": {
-					"name": "GDPR requests",
-					"description": "Your previous GDPR requests and their status"
+					"name": "GDPR-anmodninger",
+					"description": "Dine tidligere GDPR-anmodninger og deres status"
 				},
 				"discord_data": {
-					"name": "Discord data",
-					"description": "Your Discord profile and server member data from our cache"
+					"name": "Discord-data",
+					"description": "Din Discord-profil og dine servermedlemsdata fra vores cache"
 				},
 				"transcripts": {
 					"name": "Transcripts",
-					"description": "Your own messages in ticket transcripts"
+					"description": "Dine egne beskeder i ticket transcripts"
 				}
 			}
 		},
@@ -609,13 +609,13 @@
 			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på den valgte server\n**Server:** %s",
 			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på de valgte servere\n**Servere:**\n* %s",
 			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i specifikke tickets\n**Server:** %s\n**Ticket ID'er:** %s",
-			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
-			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
-			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
-			"transcripts_all": "%s (all)",
-			"transcripts_specific": "%s (only tickets %s from %s)",
-			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
-			"export_button": "Export Data",
+			"export_guild": "**Anmodningstype:** Eksporter data fra en server, du ejer\n**Server:** %s\n**Data:**\n* %s",
+			"export_guild_multi": "**Anmodningstype:** Eksporter data fra servere, du ejer\n**Servere:**\n* %s\n**Data:**\n* %s",
+			"export_user": "**Anmodningstype:** Eksporter dine persondata\n**Data:**\n* %s",
+			"transcripts_all": "%s (alle)",
+			"transcripts_specific": "%s (kun tickets %s fra %s)",
+			"export_download": "\n\nNår din eksport er klar, kan du downloade den fra dashboardet i 30 dage.",
+			"export_button": "Eksporter Data",
 			"warning": "\n\n⚠️ **Advarsel:** Denne handling er permanent og kan ikke fortrydes.\n\nForstår og accepterer du, at denne handling er permanent?",
 			"button": "Bekræft - Jeg forstår"
 		},
@@ -637,11 +637,11 @@
 			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på server\n**Server:** %s\n**Beskeder Anonymiseret:** %d",
 			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på servere\n**Servere:**\n* %s\n**Beskeder Anonymiseret:** %d",
 			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i specifikke tickets\n**Server:** %s\n**Beskeder Anonymiseret:** %d",
-			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
-			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
-			"export_user": "**Request Type:** Personal data export",
-			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
-			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
+			"export_guild": "**Anmodningstype:** Eksport af serverdata\n**Server:** %s",
+			"export_guild_multi": "**Anmodningstype:** Eksport af serverdata\n**Servere:**\n* %s",
+			"export_user": "**Anmodningstype:** Eksport af persondata",
+			"export_ready": "\n\nDin eksport er klar. Du kan downloade den fra dashboardet i 30 dage.",
+			"export_no_data": "\n\nDer blev ikke fundet nogen data til denne eksport, så der blev ikke oprettet nogen fil. Eksporten tæller ikke med i din 24-timers eksportgrænse.",
 			"download_button": "Download",
 			"error": "\n\n**⚠️ Fejl:** %s"
 		},
@@ -652,19 +652,19 @@
 		},
 		"error": {
 			"no_servers": "Ingen servere fundet, hvor du er ejeren og har transcripts.",
-			"no_owned_servers": "No servers found where you are the owner.",
-			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
+			"no_owned_servers": "Ingen servere fundet, hvor du er ejeren.",
+			"no_message_servers": "Ingen servere fundet, hvor du har beskeder i ticket transcripts.",
 			"invalid_server_id": "Ugyldigt server ID angivet.",
 			"invalid_ticket_ids": "Ugyldige ticket ID'er angivet. Indtast venligst numeriske ticket ID'er adskilt med kommaer (f.eks. 123, 456, 789).",
-			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
-			"ticket_ids_need_transcripts": "Ticket IDs can only be used when **Transcripts** is one of the selected categories.",
-			"server_and_ticket_ids": "Select a server and enter ticket IDs together, or leave both empty to export all of your transcripts.",
-			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
+			"invalid_ticket_ids_list": "Disse ticket ID'er kan ikke bruges: %s\n\nIndtast ID'erne på lukkede tickets, der har et transcript på den valgte server, adskilt med kommaer (f.eks. 123, 456, 789). Til en personlig eksport kan du kun bruge tickets, du har åbnet eller deltaget i.",
+			"ticket_ids_need_transcripts": "Ticket ID'er kan kun bruges, når **Transcripts** er en af de valgte kategorier.",
+			"server_and_ticket_ids": "Udfyld både server og ticket ID'er, eller lad begge felter være tomme for at eksportere alle dine transcripts.",
+			"not_owner_servers": "Du skal være ejer af alle de servere, du vælger. Du ejer ikke: %s",
 			"queue_failed": "Kunne ikke sætte GDPR-anmodning i kø. Prøv venligst igen senere.",
-			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
-			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
+			"confirmation_expired": "Denne bekræftelse er udløbet eller er allerede blevet brugt. Kør venligst kommandoen igen.",
+			"bot_not_in_server": "Botten er ikke på følgende server(e), så ejerskabet kan ikke bekræftes:\n* %s\n\nTilføj venligst botten til serveren, og prøv igen.",
 			"worker_offline": "GDPR-behandlingstjenesten er i øjeblikket utilgængelig. Prøv venligst igen senere eller kontakt support, hvis dette problem fortsætter.",
-			"export_limited": "You can request one export of this type every 24 hours. You can request your next one %s (%s)."
+			"export_limited": "Du kan anmode om én eksport af denne type hver 24. time. Du kan anmode om den næste %s (%s)."
 		}
 	},
 	"errors": {
