@@ -167,7 +167,7 @@
 	"generic.title.remove_support": "Fjern supportrettigheder",
 	"commands.addsupport.success": "%s har nu supportrettigheder",
 	"generic.title.language": "Sprog",
-	"commands.removesupport.success": "Supportrepræsentant blev fjernet: %s",
+	"commands.removesupport.success": "%s har ikke længere supportrettigheder",
 	"commands.addadmin.success": "%s er nu administrator",
 	"commands.removeadmin.success": "%s er ikke længere administrator",
 	"generic.title.setup": "Opsætning",
@@ -179,14 +179,14 @@
 	"generic.title.close_confirmation": "Bekræft lukning",
 	"close.confirmation": "Bekræft, at du vil lukke denne ticket",
 	"generic.title.close_request": "Anmodning om lukning",
-	"commands.close_request.accept": "Accepter & Luk",
-	"commands.close_request.deny": "Afvis & Behold Åben",
-	"commands.premium.success": "Premium er blevet aktiveret i **%d** dage",
+	"commands.close_request.accept": "Accepter og luk",
+	"commands.close_request.deny": "Afvis og hold åben",
+	"commands.premium.success": "Premium er aktiveret og gælder i **%d** dage",
 	"generic.title.claimed": "Ticket claimet",
 	"generic.title.unclaimed": "Ticket unclaimet",
 	"generic.title.add": "Tilføjet til ticket",
 	"commands.add.success": "<@%s> er blevet tilføjet til <#%d>",
-	"commands.add.role_thread": "På grund af Discord begrænsninger, kan roller ikke tilføjes til tråd tickets",
+	"commands.add.role_thread": "På grund af begrænsninger i Discord kan roller ikke tilføjes til tickets i tråde",
 	"commands.remove.success": "<@%s> er blevet fjernet fra <#%d>",
 	"commands.remove.role_thread": "På grund af begrænsninger i Discord kan roller ikke fjernes fra tickets i tråde",
 	"open.ratelimited": "Der bliver åbnet for mange tickets på kort tid på denne server",
@@ -198,56 +198,56 @@
 	"commands.open.missing_form_answer": "Du skal besvare spørgsmålet `%s`",
 	"close.no_permission": "Du har ikke tilladelse til at lukke denne ticket",
 	"": {
-		"generic.title.close_with_reason": "Luk Med Årsag",
+		"generic.title.close_with_reason": "Luk med årsag",
 		"generic.reason": "Årsag"
 	},
 	"close": {
 		"reason": {
-			"placeholder": "Årsag til lukning af denne ticket, fx \"Løst\"",
-			"not_predefined": "Vælg venligst en af de foruddefinerede lukkeårsager",
-			"missing": "Vælg en årsag eller indtast din egen",
-			"custom": "Brugerdefineret Årsag",
-			"custom_description": "Anvendes kun, hvis der ikke er valgt nogen årsager ovenfor"
+			"placeholder": "Årsag til at lukke ticketen, f.eks. \"Løst\"",
+			"not_predefined": "Vælg en af de foruddefinerede lukkeårsager",
+			"missing": "Vælg en årsag, eller skriv din egen",
+			"custom": "Egen årsag",
+			"custom_description": "Bruges kun, hvis du ikke har valgt en årsag ovenfor"
 		},
 		"success": "Ticketen blev lukket af <@%d>",
 		"rate": {
 			"not_allowed": {
-				"staff": "Du kan ikke bedømme denne ticket, fordi du er en supportrepræsentant i %s",
+				"staff": "Du kan ikke bedømme denne ticket, fordi du er supportmedarbejder på %s",
 				"empty": "Du kan ikke bedømme denne ticket, fordi du ikke har sendt nogen beskeder"
 			}
 		}
 	},
 	"commands": {
 		"open": {
-			"disabled": "Kommandoen `%s` er deaktiveret på denne server: Brug venligst et ticketpanel til at åbne en ticket",
+			"disabled": "Kommandoen `%s` er slået fra på denne server. Brug et ticketpanel til at åbne en ticket",
 			"threads": {
-				"cant_see_parent_channel": "Kunne ikke tilføje <@%d> til ticketen: Sørg for, at de har tilladelse til at se trådens overordnede kanal (<#%d>)",
-				"cant_message_in_threads": "Du har ikke rettigheden \"Send beskeder i tråde\" i <#%d>, hvilket er påkrævet for at åbne en sag. Bed en serveradministrator om at tildele denne rettighed via dine roller eller kanalens tilladelsesindstillinger, og prøv igen."
+				"cant_see_parent_channel": "Kunne ikke tilføje <@%d> til ticketen: Sørg for, at brugeren har tilladelse til at se trådens overordnede kanal (<#%d>)",
+				"cant_message_in_threads": "Du mangler tilladelsen `Send beskeder i tråde` i <#%d>, som kræves for at åbne en ticket. Bed en serveradministrator om at give dig den via dine roller eller kanalens tilladelser, og prøv igen."
 			}
 		},
 		"switch_panel": {
-			"invalid_panel": "Ugyldigt panel: Du skal vælge et fra listen",
-			"success": "Denne Ticket er blevet flyttet til panelet `%s af <@%d>",
-			"non_thread_to_thread": "Du kan ikke skifte til et panel som bruger tråde fra en ikke tråd ticket",
-			"claimer_no_access_title": "Panel Skift Blokeret",
-			"claimer_no_access": "Ticket fordringen (<@%d>) har ikke adgang til det valgte panel.",
-			"auto_unclaimed": "Ticketen er blevet skiftet til panelet `%s` af <@%d>.\n\nTicketen er blevet automatisk annulleret, da <@%d> ikke har adgang til det nye panel."
+			"invalid_panel": "Ugyldigt panel: Du skal vælge et på listen",
+			"success": "Denne ticket er blevet flyttet til panelet `%s` af <@%d>",
+			"non_thread_to_thread": "En ticket, der ikke er en tråd, kan ikke flyttes til et panel, der bruger tråde",
+			"claimer_no_access_title": "Kan ikke skifte panel",
+			"claimer_no_access": "Den, der har claimet ticketen (<@%d>), har ikke adgang til det valgte panel.",
+			"auto_unclaimed": "Ticketen er blevet flyttet til panelet `%s` af <@%d>.\n\nTicketen er automatisk blevet unclaimet, da <@%d> ikke har adgang til det nye panel."
 		},
 		"blacklist": {
-			"staff": "Personale kan ikke blive blacklisted",
+			"staff": "Personale kan ikke blacklistes",
 			"add_role": {
 				"success": "<@&%d> er blevet blacklistet",
-				"limit": "Du har nået grænsen for blacklisting af roller (%d)"
+				"limit": "Du har nået grænsen for, hvor mange roller der kan blacklistes (%d)"
 			},
 			"remove_role": {
-				"success": "<@&%d> er blevet unblacklisted"
+				"success": "<@&%d> er blevet fjernet fra blacklisten"
 			},
 			"add": {
-				"limit": "Du har nået grænsen for brugerens blacklist (%d): overvej at bruge en rolle i stedet for"
+				"limit": "Du har nået grænsen for, hvor mange brugere der kan blacklistes (%d). Overvej at blackliste en rolle i stedet"
 			}
 		},
 		"jump_to_top": {
-			"no_welcome_message": "Denne ticket har ikke en velkomstbesked",
+			"no_welcome_message": "Denne ticket har ingen velkomstbesked",
 			"content": "Klik på knappen nedenfor for at hoppe til toppen af ticketen"
 		},
 		"addsupport": {
