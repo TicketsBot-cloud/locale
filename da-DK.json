@@ -348,30 +348,30 @@
 		"viewstaff": {
 			"title": "Personale",
 			"admin": {
-				"users": "Administrator Brugere",
-				"roles": "Administrator Roller",
-				"no_users": "Ingen administrator brugere",
-				"no_roles": "Ingen administrator roller"
+				"users": "Administratorer (brugere)",
+				"roles": "Administratorroller",
+				"no_users": "Ingen brugere",
+				"no_roles": "Ingen administratorroller"
 			},
 			"support": {
-				"users": "Support Brugere",
-				"roles": "Support Roller",
-				"no_roles": "Ingen support roller",
-				"users_warning": "-# **Advarsel:** Brugere i supportteams er nu forældet. Migrer venligst til roller."
+				"users": "Supportmedarbejdere (brugere)",
+				"roles": "Supportroller",
+				"no_roles": "Ingen supportroller",
+				"users_warning": "-# **Advarsel:** Det er forældet at tilføje brugere direkte til supportteams. Skift til roller i stedet."
 			}
 		},
 		"edit": {
-			"title": "Rediger Ticket Indstillinger",
-			"description": "Herunder kan du redigere forskellige indstillinger for denne ticket.",
+			"title": "Rediger ticketindstillinger",
+			"description": "Her kan du ændre forskellige indstillinger for ticketen.",
 			"labels": {
-				"title": "Rediger Etiketter",
-				"description": "Rediger etiketter tildelt til denne ticket",
+				"title": "Rediger labels",
+				"description": "Vælg, hvilke labels ticketen skal have",
 				"update_modal": {
-					"title": "Opdater Ticket Etiketter",
-					"select_menu_title": "Etiketter",
-					"success": "Ticket etiketter er blevet opdateret til: %s"
+					"title": "Opdater ticketens labels",
+					"select_menu_title": "Labels",
+					"success": "Ticketens labels er blevet opdateret til: %s"
 				},
-				"none_configured": "Ingen etiketter er blevet konfigureret til denne server. Du kan oprette etiketter på [dashboard](%s)."
+				"none_configured": "Der er ikke oprettet nogen labels på denne server. Du kan oprette labels på [dashboardet](%s)."
 			}
 		}
 	},
