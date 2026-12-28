@@ -248,101 +248,101 @@
 		},
 		"jump_to_top": {
 			"no_welcome_message": "Denne ticket har ingen velkomstbesked",
-			"content": "Klik på knappen nedenfor for at hoppe til toppen af ticketen"
+			"content": "Klik på knappen nedenfor for at gå til toppen af ticketen"
 		},
 		"addsupport": {
-			"confirm": "Bekræft venligst, at du ønsker at tilføje %s til standard-supportteamet",
-			"everyone": "Du kan ikke tilføje rollen `@everyone` som staff"
+			"confirm": "Bekræft, at du vil tilføje %s til standardteamet for support",
+			"everyone": "Du kan ikke tilføje rollen `@everyone` som personale"
 		},
 		"addadmin": {
-			"confirm": "Bekræft venligst, at du vil tilføje %s som botadministrator"
+			"confirm": "Bekræft, at du vil gøre %s til administrator af botten"
 		},
 		"tags": {
 			"create": {
-				"limit": "Du har nået tag-grænsen (%d)"
+				"limit": "Du har nået grænsen for antal tags (%d)"
 			},
 			"get": {
-				"requires_premium": "Premium er påkrævet for at bruge brugerdefinerede kommandoer (tag aliaser)"
+				"requires_premium": "Brugerdefinerede kommandoer (aliasser for tags) kræver premium"
 			}
 		},
 		"language": {
-			"content": "De tilgængelige sprog og deres oversættelsesstatus er som følger:\n%s",
-			"success": "Serversproget er blevet ændret til **%s** (%s)",
+			"content": "Her er de tilgængelige sprog, og hvor langt oversættelserne er nået:\n%s",
+			"success": "Serverens sprog er blevet ændret til **%s** (%s)",
 			"select": "Vælg et sprog (%c-%c)"
 		},
 		"on_call": {
-			"channel_mode": "`%s` kan kun bruges i trådtilstand. Besøg vores [dokumenter](%s) for at finde ud af mere om tråde",
+			"channel_mode": "`%s` kan kun bruges i trådtilstand. Læs mere om tråde i vores [dokumentation](%s)",
 			"success": "Du er nu på vagt",
 			"remove_success": "Du er ikke længere på vagt"
 		},
 		"reopen": {
-			"not_found": "Ticket ikke fundet",
+			"not_found": "Ticketen blev ikke fundet",
 			"no_permission": "Du har ikke tilladelse til at genåbne denne ticket",
 			"already_open": "Denne ticket er allerede åben",
-			"not_thread": "Kun tråde kan genåbnes",
+			"not_thread": "Kun tickets i tråde kan genåbnes",
 			"thread_deleted": "Ticketen er blevet slettet permanent",
-			"success": "Ticket %d genåbnet: <#%d>",
+			"success": "Ticket %d er genåbnet: <#%d>",
 			"in_ticket": "Denne ticket er blevet genåbnet af <@%d>"
 		},
 		"premium": {
 			"key": "Nøgle",
 			"check_again": "Tjek igen",
-			"subscription_found": "Abonnement Fundet!",
-			"subscription_found_content": "For at kunne anvende dit abonnement på denne server, skal serverens ejer (<@%d>) tilføje dig som admin **bruger** (roller ignoreres) via kommandoen %s\\n\\n Du kan bekræfte, at du er blevet tilføjet som admin ved at køre %s.",
-			"activate_key": "Aktiver En Premium Nøgle",
+			"subscription_found": "Abonnement fundet!",
+			"subscription_found_content": "Før du kan bruge dit abonnement på denne server, skal serverejeren (<@%d>) tilføje dig som administrator med kommandoen %s. Du skal tilføjes som **bruger**, da roller ikke tæller med.\\n\\nKør %s for at kontrollere, at du er blevet tilføjet som administrator.",
+			"activate_key": "Aktiver en premiumnøgle",
 			"checking": "Tjekker premiumstatus...",
-			"please_wait": "Vent venligst...",
-			"success_after_check": "Premium er nu aktiveret på denne server!",
-			"link_patreon_account": "Forbind Patreon Konto",
-			"no_subscription": "Kunne ikke finde et aktivt Patreon-abonnement knyttet til din Discord-konto. Sørg for, at du [har linket dine Patreon- og Discord-konti](%s), og vent yderligere 10 minutter.",
-			"open_form": "Åbn Formular",
-			"open_form_description": "Tryk på knappen nedenfor for at genåbne formularen",
-			"use_key_anyway": "Brug Alligevel Premium Nøgle",
+			"please_wait": "Vent et øjeblik...",
+			"success_after_check": "Premium er nu aktivt på denne server!",
+			"link_patreon_account": "Forbind Patreon-konto",
+			"no_subscription": "Der blev ikke fundet et aktivt Patreon-abonnement, der er knyttet til din Discord-konto. Sørg for, at du [har forbundet dine Patreon- og Discord-konti](%s), og vent derefter 10 minutter.",
+			"open_form": "Åbn formular",
+			"open_form_description": "Klik på knappen nedenfor for at åbne formularen igen",
+			"use_key_anyway": "Brug premiumnøgle alligevel",
 			"already_purchased_title": "Har du allerede købt premium?",
-			"already_purchased_description": "Hvis du allerede har købt premium, skal du vælge en betalingsmetode fra rullemenuen for at komme i gang",
-			"giveaway_key": "Giveaway Nøgle",
+			"already_purchased_description": "Hvis du allerede har købt premium, skal du vælge betalingsmetoden på listen for at komme i gang",
+			"giveaway_key": "Giveawaynøgle",
 			"selector": {
-				"description": "Vælg, hvilken metode du brugte til at få premium",
+				"description": "Vælg, hvordan du fik premium",
 				"key": {
-					"description": "Vælg denne mulighed, hvis du har fået en giveaway nøgle"
+					"description": "Vælg denne mulighed, hvis du har fået en giveawaynøgle"
 				},
 				"patreon": {
-					"description": "Vælg denne mulighed, hvis du har foretaget et køb på vores Patreon"
+					"description": "Vælg denne mulighed, hvis du har købt premium på Patreon"
 				},
 				"discord": {
-					"description": "Vælg denne mulighed, hvis du har foretaget dit køb i Discord in-app butikken"
+					"description": "Vælg denne mulighed, hvis du har købt premium i Discords butik"
 				}
 			},
-			"about": "Premium giver dig adgang til flere paneler, statistikker, en brugerdefineret bot og meget mere! Besøg vores [hjemmeside](%s) for mere viden.",
-			"already_activated": "Gode nyheder! Premium er allerede aktiv i denne server.",
-			"already_activated_whitelabel": "Gode nyheder! Premium er allerede aktiv i denne server.\n\nFor hjælp til at komme i gang med whitelabel, læs [vores guide til opsætning af whitelabel](%s).",
+			"about": "Premium giver dig adgang til flere paneler, statistik, din egen bot og meget mere! Læs mere på vores [hjemmeside](%s).",
+			"already_activated": "Gode nyheder! Premium er allerede aktivt på denne server.",
+			"already_activated_whitelabel": "Gode nyheder! Premium er allerede aktivt på denne server.\n\nFå hjælp til at komme i gang med whitelabel i [vores opsætningsguide](%s).",
 			"discord": {
-				"no_subscription": "Premium kan købes i Discord direkte. Klik på knappen nedenfor denne meddelelse for at åbne siden for abonnementshåndtering.\n\nEfter købet er fuldført, vent venligst op til 5 minutter før abonnementet er registeret."
+				"no_subscription": "Premium kan købes direkte i Discord. Klik på knappen under denne besked for at åbne siden, hvor du administrerer abonnementer.\n\nNår du har købt premium, kan der gå op til 5 minutter, før abonnementet bliver registreret."
 			},
-			"subscription_found_content_modern": "Dit Patreon-abonnement er blevet fundet. Klik venligst på knappen \"Åbn Server Vælger\" nedenfor for at åbne dashboardet for at vælge, hvilke servere du ønsker at anvende dit premium abonnement på.",
-			"open_server_selector": "Åben Servervælger"
+			"subscription_found_content_modern": "Dit Patreon-abonnement er fundet. Klik på knappen \"Vælg servere\" nedenfor for at åbne dashboardet og vælge, hvilke servere dit premiumabonnement skal gælde for.",
+			"open_server_selector": "Vælg servere"
 		},
 		"notes": {
 			"added_to_existing": "Du er blevet tilføjet til den eksisterende notetråd: <#%d>",
 			"thread_name": "noter",
-			"created": "Der er blevet oprettet en notetråd til denne ticket: <#%d>",
-			"channel_mode_only": "Notetråde understøttes kun i kanaltilstand"
+			"created": "Der er oprettet en notetråd til denne ticket: <#%d>",
+			"channel_mode_only": "Notetråde kan kun bruges i kanaltilstand"
 		},
 		"rename": {
-			"ratelimited": "På grund af begrænsninger pålagt af Discord, kan tickets kun omdøbes to gange hvert 10. minut"
+			"ratelimited": "På grund af begrænsninger i Discord kan tickets kun omdøbes to gange hvert 10. minut"
 		},
 		"vote": {
-			"redeem_credits": "Indløs Kredit",
-			"no_credits": "Indløsning mislykkedes: Du har ingen stemmekredit!",
+			"redeem_credits": "Indløs credits",
+			"no_credits": "Indløsningen mislykkedes: Du har ingen credits!",
 			"redeem": {
 				"success": {
-					"plural": "Dine stemmekreditter er blevet indløst i **%d** for premium!",
-					"singular": "Dine stemmekreditter er blevet indløst i **%d** for premium!"
+					"plural": "Dine credits er blevet indløst til **%d** dages premium!",
+					"singular": "Din credit er blevet indløst til **%d** dags premium!"
 				}
 			},
 			"with_credits": {
-				"plural": "Du har **%d** stemmekreditter. Klik på knappen \"Indløs Kreditter\" nedenfor for at indløse dem for %d dage med premium på denne server.",
-				"singular": "Du har **%d** stemmekreditter. Klik på knappen \"Indløs Kreditter\" nedenfor for at indløse dem for %d dage med premium på denne server."
+				"plural": "Du har **%d** credits. Klik på knappen \"Indløs credits\" nedenfor for at indløse dem til %d dages premium på denne server.",
+				"singular": "Du har **%d** credit. Klik på knappen \"Indløs credits\" nedenfor for at indløse den til %d dags premium på denne server."
 			}
 		},
 		"viewstaff": {
@@ -377,98 +377,98 @@
 	},
 	"generic": {
 		"title": {
-			"panel_switched": "Ticked panel skiftet",
-			"jump_to_top": "Spring Til Toppen",
-			"reopened": "Ticket Genåbnet",
-			"ticket_closed": "Ticket Lukket"
+			"panel_switched": "Ticketpanel skiftet",
+			"jump_to_top": "Gå til toppen",
+			"reopened": "Ticket genåbnet",
+			"ticket_closed": "Ticket lukket"
 		},
 		"click_here": "Klik her",
 		"confirm": "Bekræft",
-		"website": "Vores Hjemmeside"
+		"website": "Vores hjemmeside"
 	},
 	"help": {
-		"switch_panel": "Skifter en ticket til et andet ticketpanel, skifter kanalens kategori, supportteams osv.",
-		"jump_to_top": "Giver dig en knap til at hoppe til toppen af denne ticket",
-		"on_call": "Markerer dig som \"På vagt\", så du bliver tilføjet og pinged i all nye tickets",
-		"reopen": "Genåbner en ticket, som tidligere var lukket",
-		"notes": "Opretter en tråd til privat diskussion mellem supportrepræsentanter",
-		"edit": "Redigerer indstillinger for den aktuelle ticket"
+		"switch_panel": "Flytter en ticket til et andet ticketpanel og ændrer kanalkategori, supportteams osv.",
+		"jump_to_top": "Giver dig en knap, der fører til toppen af ticketen",
+		"on_call": "Sætter dig på vagt, så du bliver tilføjet til og pinget i alle nye tickets",
+		"reopen": "Genåbner en ticket, der er blevet lukket",
+		"notes": "Opretter en privat tråd, hvor supportmedarbejderne kan tale sammen",
+		"edit": "Ændrer indstillinger for den aktuelle ticket"
 	},
 	"setup": {
 		"auto": {
-			"docs": "Vil du udforske mere? Vores [dokumentation](%s) kommer til at lære dig, hvordan du konfigurerer alle aspekter af botten!"
+			"docs": "Vil du vide mere? I vores [dokumentation](%s) kan du lære at konfigurere alle dele af botten!"
 		},
 		"threads": {
 			"no_notification_channel": "Du skal angive en kanal til ticketnotifikationer",
 			"notification_channel_type": "Kanalen til ticketnotifikationer skal være en tekstkanal",
-			"success": "Trådtilstand er blevet aktiveret",
-			"disabled": "Trådtilstand er blevet deaktiveret"
+			"success": "Trådtilstand er slået til",
+			"disabled": "Trådtilstand er slået fra"
 		}
 	},
 	"button": {
 		"join_thread": {
 			"closed_ticket": "Denne ticket er allerede blevet lukket",
 			"no_permission": "Du har ikke tilladelse til at se denne type ticket",
-			"already_joined": "Du har allerede tilsluttet dig denne ticket (<#%d>)",
-			"success": "Tilføjet dig til ticketen: <#%d>"
+			"already_joined": "Du er allerede med i denne ticket (<#%d>)",
+			"success": "Du er blevet tilføjet til ticketen: <#%d>"
 		}
 	},
 	"open": {
-		"thread_in_announcement_channel": "Tråde kan ikke oprettes i meddelelseskanaler",
-		"panel_force_disabled": "Denne panel er blevet deaktiveret. Bed venligst en serveradministrator om at genaktivere premium, og kør %s for at genaktivere dette panel.",
-		"panel_disabled": "Serveradministratorerne har deaktiveret muligheden for at åbne denne type ticket",
+		"thread_in_announcement_channel": "Tråde kan ikke oprettes i annonceringskanaler",
+		"panel_force_disabled": "Dette panel er blevet deaktiveret. Bed en serveradministrator om at genaktivere premium og køre %s for at aktivere panelet igen.",
+		"panel_disabled": "Serverens administratorer har slået denne type ticket fra",
 		"acl": {
-			"no_allow_rules": "Adgang til at åbne denne type ticket er blevet deaktiveret for alle roller",
-			"deny_listed": "Du kan ikke åbne denne type af ticket, fordi du har rollen <@&%d>",
+			"no_allow_rules": "Ingen roller har adgang til at åbne denne type ticket",
+			"deny_listed": "Du kan ikke åbne denne type ticket, fordi du har rollen <@&%d>",
 			"not_allow_listed": {
-				"multiple": "Du skal have en af følgende roller for at åbne denne type af ticket: %s",
-				"single": "Du skal have følgende rolle for at åbne denne type af ticket: %s"
+				"multiple": "Du skal have en af følgende roller for at åbne denne type ticket: %s",
+				"single": "Du skal have følgende rolle for at åbne denne type ticket: %s"
 			}
 		}
 	},
 	"gdpr": {
-		"intro": "Vælg den type GDPR-anmodning, du gerne vil foretage:",
+		"intro": "Vælg, hvilken type GDPR-anmodning du vil sende:",
 		"section": {
-			"transcript": "### **Muligheder for Sletning af Transcripts**\n-# _Slet transcripts fra servere, du ejer_",
-			"message": "### **Muligheder for Anonymisering af Beskeder**\n-# _Anonymiser dine beskeder fra transcripts på valgte servere_",
-			"export_guild": "### **Eksport af Serverdata**\n-# _Eksporter de data, vi opbevarer om servere, du ejer (GDPR artikel 15, Ret til Adgang)_",
-			"export_user": "### **Eksport af Persondata**\n-# _Eksporter de data, vi opbevarer om dig (GDPR artikel 15, Ret til Adgang)_"
+			"transcript": "### **Sletning af transcripts**\n-# _Slet transcripts fra servere, du ejer_",
+			"message": "### **Anonymisering af beskeder**\n-# _Anonymiser dine beskeder i transcripts på udvalgte servere_",
+			"export_guild": "### **Eksport af serverdata**\n-# _Eksporter de data, vi opbevarer om servere, du ejer (GDPR artikel 15, retten til indsigt)_",
+			"export_user": "### **Eksport af persondata**\n-# _Eksporter de data, vi opbevarer om dig (GDPR artikel 15, retten til indsigt)_"
 		},
-		"warning": "### **Vigtig Information**\n* Sletning er **permanent** og kan ikke fortrydes\n* Du kan kun slette transcripts fra servere **du** ejer\n* Kun **dine** beskeder kan anonymiseres i transcripts\n* Anmodningen kan tage op til **30 dage** at gennemføre\n* Din anmodning vil blive behandlet i en **kø**",
-		"export_info": "### **Vigtig Information**\n* **Alle data** dækker alle kategorier, inklusive alle transcripts\n* **Specifikke data** giver dig mulighed for at vælge kategorier og eventuelt specifikke tickets\n* Transcripts i en personlig eksport indeholder kun dine egne beskeder\n* Din anmodning vil blive behandlet i en **kø**\n* Du kan anmode om én eksport af hver type hver **24. time**\n* Når eksporten er klar, kan du downloade den fra dashboardet i **30 dage**",
-		"resources": "### **Ressourcer**\n[Hvad er GDPR?](%s)\n[Ret til Sletning](%s)\n[Ret til Adgang](%s)",
+		"warning": "### **Vigtige oplysninger**\n* Sletning er **permanent** og kan ikke fortrydes\n* Du kan kun slette transcripts fra servere, **du** ejer\n* Kun **dine** beskeder kan anonymiseres i transcripts\n* Det kan tage op til **30 dage** at gennemføre anmodningen\n* Din anmodning bliver sat i **kø**",
+		"export_info": "### **Vigtige oplysninger**\n* **Alle data** omfatter alle kategorier, også alle transcripts\n* **Udvalgte data** giver dig mulighed for at vælge kategorier og eventuelt bestemte tickets\n* Transcripts i en personlig eksport indeholder kun dine egne beskeder\n* Din anmodning bliver sat i **kø**\n* Du kan anmode om én eksport af hver type hver **24. time**\n* Når eksporten er klar, kan du downloade den fra dashboardet i **30 dage**",
+		"resources": "### **Læs mere**\n[Hvad er GDPR?](%s)\n[Retten til sletning](%s)\n[Retten til indsigt](%s)",
 		"button": {
-			"all_transcripts": "Alle transcripts fra servere",
-			"specific_transcripts": "Specifikke transcripts",
-			"all_messages": "Alle dine beskeder på servere",
-			"specific_messages": "Dine beskeder i specifikke tickets",
+			"all_transcripts": "Alle transcripts fra udvalgte servere",
+			"specific_transcripts": "Udvalgte transcripts",
+			"all_messages": "Alle dine beskeder på udvalgte servere",
+			"specific_messages": "Dine beskeder i udvalgte tickets",
 			"export_all": "Alle data",
-			"export_specific": "Specifikke data"
+			"export_specific": "Udvalgte data"
 		},
 		"language_option": "Sprog",
 		"modal": {
-			"all_transcripts": "Slet Alle Transcripts fra Servere",
-			"specific_transcripts": "Slet Specifikke Transcripts",
-			"all_messages": "Anonymiser Dine Beskeder på Servere",
-			"specific_messages": "Anonymiser Dine Beskeder i Specifikke Tickets",
-			"export_guild": "Eksporter Alle Serverdata",
-			"export_guild_specific": "Eksporter Specifikke Serverdata",
-			"export_user_specific": "Eksporter Specifikke Persondata",
+			"all_transcripts": "Slet alle transcripts fra udvalgte servere",
+			"specific_transcripts": "Slet udvalgte transcripts",
+			"all_messages": "Anonymiser dine beskeder på udvalgte servere",
+			"specific_messages": "Anonymiser dine beskeder i udvalgte tickets",
+			"export_guild": "Eksporter alle serverdata",
+			"export_guild_specific": "Eksporter udvalgte serverdata",
+			"export_user_specific": "Eksporter udvalgte persondata",
 			"select_server": "Vælg en server",
 			"select_servers": "Vælg en eller flere servere",
 			"server_id": {
-				"label": "Server ID",
-				"placeholder": "Indtast server ID'et",
-				"export_description": "Valgfrit. Udfyldes kun, hvis du også indtaster ticket ID'er."
+				"label": "Server-ID",
+				"placeholder": "Indtast server-ID'et",
+				"export_description": "Valgfrit. Udfyldes kun, hvis du også indtaster ticket-ID'er."
 			},
 			"server_ids": {
-				"label": "Server ID'er",
-				"placeholder": "Indtast server ID'er adskilt med kommaer (f.eks. 1071167333265047653, 1412752753348055111)"
+				"label": "Server-ID'er",
+				"placeholder": "Indtast server-ID'er adskilt med komma (f.eks. 1071167333265047653, 1412752753348055111)"
 			},
 			"ticket_ids": {
-				"label": "Ticket ID'er",
-				"placeholder": "Indtast ticket ID'er adskilt med kommaer (f.eks. 123, 456, 789)",
-				"export_description": "Valgfrit. Kræver kategorien Transcripts. Lad feltet være tomt for at få alle transcripts."
+				"label": "Ticket-ID'er",
+				"placeholder": "Indtast ticket-ID'er adskilt med komma (f.eks. 123, 456, 789)",
+				"export_description": "Valgfrit. Kræver kategorien Transcripts. Lad feltet stå tomt for at få alle transcripts."
 			},
 			"categories": {
 				"label": "Data, der skal eksporteres",
@@ -479,23 +479,23 @@
 			"guild": {
 				"settings": {
 					"name": "Indstillinger",
-					"description": "Opsætning af tickets, krav på tickets, farver, sprog, botpersonalets adgang og dashboard-onboarding"
+					"description": "Opsætning af tickets, claims, farver, sprog, botpersonalets adgang og dashboardets onboarding"
 				},
 				"panels": {
 					"name": "Paneler",
-					"description": "Paneler med deres velkomstbeskeder, @-omtaler, teams, adgangsregler og lukkeårsager"
+					"description": "Paneler med velkomstbeskeder, @-omtaler, teams, adgangsregler og lukkeårsager"
 				},
 				"support_hours": {
-					"name": "Supporttimer",
-					"description": "Supporttimer angivet på dine paneler"
+					"name": "Åbningstider",
+					"description": "Åbningstider for dine paneler"
 				},
 				"multi_panels": {
-					"name": "Multi-paneler",
-					"description": "Multi-paneler og de paneler, de indeholder"
+					"name": "Multipaneler",
+					"description": "Multipaneler og de paneler, de indeholder"
 				},
 				"forms": {
 					"name": "Formularer",
-					"description": "Formularer med deres felter og API-indstillinger (hemmelige header-værdier er udeladt)"
+					"description": "Formularer med felter og API-indstillinger (hemmelige headerværdier er udeladt)"
 				},
 				"tags": {
 					"name": "Tags",
@@ -519,19 +519,19 @@
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Ticketdata med medlemmer, krav på tickets, etiketter, lukkeårsager, bedømmelser og spørgeskemasvar"
+					"description": "Ticketdata med medlemmer, claims, labels, lukkeårsager, bedømmelser og spørgeskemasvar"
 				},
 				"transcripts": {
 					"name": "Transcripts",
 					"description": "Transcripts af lukkede tickets"
 				},
 				"audit_log": {
-					"name": "Revisionslog",
-					"description": "Serverens revisionslog fra dashboardet"
+					"name": "Audit log",
+					"description": "Serverens audit log fra dashboardet"
 				},
 				"gallery": {
 					"name": "Galleri",
-					"description": "Galleriopslag indsendt fra denne server"
+					"description": "Galleriopslag indsendt fra serveren"
 				}
 			},
 			"user": {
@@ -541,19 +541,19 @@
 				},
 				"account": {
 					"name": "Konto",
-					"description": "Din dashboard-konto med serverliste, evt. rolle i botpersonalet og deltagelse i test af funktioner"
+					"description": "Din dashboardkonto med serverliste, evt. rolle i botpersonalet og deltagelse i test af funktioner"
 				},
 				"notifications": {
 					"name": "Notifikationer",
-					"description": "Notifikationer sendt til dig på dashboardet"
+					"description": "Notifikationer, du har fået på dashboardet"
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Data om tickets, du har åbnet eller deltaget i, med deres lukkeårsager"
+					"description": "Data om tickets, du har åbnet eller deltaget i, inkl. lukkeårsager"
 				},
 				"staff_activity": {
 					"name": "Personaleaktivitet",
-					"description": "Dine personaleroller, teams, krav på tickets, lukkeanmodninger, svartider og tickets, du har lukket"
+					"description": "Dine personaleroller, teams, claims, anmodninger om lukning, svartider og tickets, du har lukket"
 				},
 				"premium": {
 					"name": "Premium",
@@ -561,11 +561,11 @@
 				},
 				"affiliate": {
 					"name": "Affiliate",
-					"description": "Din affiliate-kode og dine henvisninger"
+					"description": "Din affiliatekode og dine henvisninger"
 				},
 				"whitelabel": {
 					"name": "Whitelabel",
-					"description": "Din whitelabel-bot, dens servere, statusser og fejl (bot-tokenet er udeladt)"
+					"description": "Din whitelabelbot, dens servere, statusser og fejl (bottens token er udeladt)"
 				},
 				"integrations": {
 					"name": "Integrationer",
@@ -580,11 +580,11 @@
 					"description": "Din feedback på vidensbasen samt bedømmelser og spørgeskemasvar på dine tickets"
 				},
 				"blacklists": {
-					"name": "Blacklists",
-					"description": "Blacklist-poster om dig eller servere, du ejer (årsager er udeladt)"
+					"name": "Blacklistninger",
+					"description": "Blacklistninger af dig eller servere, du ejer (årsager er udeladt)"
 				},
 				"audit_log": {
-					"name": "Revisionslog",
+					"name": "Audit log",
 					"description": "Ændringer, du har foretaget på dashboardet"
 				},
 				"gdpr_requests": {
@@ -593,111 +593,111 @@
 				},
 				"discord_data": {
 					"name": "Discord-data",
-					"description": "Din Discord-profil og dine servermedlemsdata fra vores cache"
+					"description": "Din Discord-profil og dine medlemsdata fra servere, hentet fra vores cache"
 				},
 				"transcripts": {
 					"name": "Transcripts",
-					"description": "Dine egne beskeder i ticket transcripts"
+					"description": "Dine egne beskeder i transcripts"
 				}
 			}
 		},
 		"confirm": {
-			"title": "GDPR Bekræftelse Påkrævet",
+			"title": "Bekræft din GDPR-anmodning",
 			"all_transcripts": "**Anmodningstype:** Slet alle transcripts fra en server, du ejer\n**Server:** %s",
 			"all_transcripts_multi": "**Anmodningstype:** Slet alle transcripts fra servere, du ejer\n**Servere:**\n* %s",
-			"specific_transcripts": "**Anmodningstype:** Slet specifikke transcripts fra server\n**Server:** %s\n**Ticket ID'er:** %s",
+			"specific_transcripts": "**Anmodningstype:** Slet udvalgte transcripts fra en server\n**Server:** %s\n**Ticket-ID'er:** %s",
 			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på den valgte server\n**Server:** %s",
 			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på de valgte servere\n**Servere:**\n* %s",
-			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i specifikke tickets\n**Server:** %s\n**Ticket ID'er:** %s",
+			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i udvalgte tickets\n**Server:** %s\n**Ticket-ID'er:** %s",
 			"export_guild": "**Anmodningstype:** Eksporter data fra en server, du ejer\n**Server:** %s\n**Data:**\n* %s",
 			"export_guild_multi": "**Anmodningstype:** Eksporter data fra servere, du ejer\n**Servere:**\n* %s\n**Data:**\n* %s",
 			"export_user": "**Anmodningstype:** Eksporter dine persondata\n**Data:**\n* %s",
 			"transcripts_all": "%s (alle)",
 			"transcripts_specific": "%s (kun tickets %s fra %s)",
 			"export_download": "\n\nNår din eksport er klar, kan du downloade den fra dashboardet i 30 dage.",
-			"export_button": "Eksporter Data",
+			"export_button": "Eksporter data",
 			"warning": "\n\n⚠️ **Advarsel:** Denne handling er permanent og kan ikke fortrydes.\n\nForstår og accepterer du, at denne handling er permanent?",
-			"button": "Bekræft - Jeg forstår"
+			"button": "Bekræft – jeg forstår"
 		},
 		"queued": {
-			"title": "GDPR Anmodning i Kø",
-			"all_transcripts": "**Anmodningstype:** Slet alle transcripts fra server\n**Server:** %s",
-			"all_transcripts_multi": "**Anmodningstype:** Slet alle transcripts fra servere\n**Servere:**\n* %s",
-			"specific_transcripts": "**Anmodningstype:** Slet specifikke transcripts\n**Server:** %s\n**Ticket ID'er:** %s",
-			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på server\n**Server:** %s",
-			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på servere\n**Servere:**\n* %s",
-			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i specifikke tickets\n**Server:** %s\n**Ticket ID'er:** %s",
-			"footer": "\n\nDin anmodning er blevet sat i kø til behandling.\nBehandling kan tage noget tid afhængigt af antallet af transcripts."
+			"title": "GDPR-anmodning sat i kø",
+			"all_transcripts": "**Anmodningstype:** Slet alle transcripts fra en server\n**Server:** %s",
+			"all_transcripts_multi": "**Anmodningstype:** Slet alle transcripts fra de valgte servere\n**Servere:**\n* %s",
+			"specific_transcripts": "**Anmodningstype:** Slet udvalgte transcripts\n**Server:** %s\n**Ticket-ID'er:** %s",
+			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på en server\n**Server:** %s",
+			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på de valgte servere\n**Servere:**\n* %s",
+			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i udvalgte tickets\n**Server:** %s\n**Ticket-ID'er:** %s",
+			"footer": "\n\nDin anmodning er sat i kø til behandling.\nDet kan tage noget tid afhængigt af antallet af transcripts."
 		},
 		"completed": {
-			"title": "GDPR Anmodning Fuldført",
-			"all_transcripts": "**Anmodningstype:** Slet alle transcripts fra server\n**Server:** %s\n**Transcripts Slettet:** %d",
-			"all_transcripts_multi": "**Anmodningstype:** Slet alle transcripts fra servere\n**Servere:**\n* %s\n**Transcripts Slettet:** %d",
-			"specific_transcripts": "**Anmodningstype:** Slet specifikke transcripts\n**Server:** %s\n**Transcripts Slettet:** %d",
-			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på server\n**Server:** %s\n**Beskeder Anonymiseret:** %d",
-			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på servere\n**Servere:**\n* %s\n**Beskeder Anonymiseret:** %d",
-			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i specifikke tickets\n**Server:** %s\n**Beskeder Anonymiseret:** %d",
+			"title": "GDPR-anmodning behandlet",
+			"all_transcripts": "**Anmodningstype:** Slet alle transcripts fra en server\n**Server:** %s\n**Slettede transcripts:** %d",
+			"all_transcripts_multi": "**Anmodningstype:** Slet alle transcripts fra de valgte servere\n**Servere:**\n* %s\n**Slettede transcripts:** %d",
+			"specific_transcripts": "**Anmodningstype:** Slet udvalgte transcripts\n**Server:** %s\n**Slettede transcripts:** %d",
+			"all_messages": "**Anmodningstype:** Anonymiser alle dine beskeder på en server\n**Server:** %s\n**Anonymiserede beskeder:** %d",
+			"all_messages_multi": "**Anmodningstype:** Anonymiser alle dine beskeder på de valgte servere\n**Servere:**\n* %s\n**Anonymiserede beskeder:** %d",
+			"specific_messages": "**Anmodningstype:** Anonymiser dine beskeder i udvalgte tickets\n**Server:** %s\n**Anonymiserede beskeder:** %d",
 			"export_guild": "**Anmodningstype:** Eksport af serverdata\n**Server:** %s",
 			"export_guild_multi": "**Anmodningstype:** Eksport af serverdata\n**Servere:**\n* %s",
 			"export_user": "**Anmodningstype:** Eksport af persondata",
 			"export_ready": "\n\nDin eksport er klar. Du kan downloade den fra dashboardet i 30 dage.",
-			"export_no_data": "\n\nDer blev ikke fundet nogen data til denne eksport, så der blev ikke oprettet nogen fil. Eksporten tæller ikke med i din 24-timers eksportgrænse.",
+			"export_no_data": "\n\nDer blev ikke fundet nogen data til eksporten, så der er ikke oprettet en fil. Eksporten tæller ikke med i din grænse på én eksport hver 24. time.",
 			"download_button": "Download",
 			"error": "\n\n**⚠️ Fejl:** %s"
 		},
 		"followup": {
-			"error": "⚠️ Din GDPR-anmodning stødte på en fejl: %s",
+			"error": "⚠️ Der opstod en fejl med din GDPR-anmodning: %s",
 			"no_data": "ℹ️ Din GDPR-anmodning er blevet behandlet. Der blev ikke fundet nogen data.",
-			"success": "✅ Din GDPR-anmodning er blevet behandlet succesfuldt."
+			"success": "✅ Din GDPR-anmodning er blevet behandlet."
 		},
 		"error": {
-			"no_servers": "Ingen servere fundet, hvor du er ejeren og har transcripts.",
-			"no_owned_servers": "Ingen servere fundet, hvor du er ejeren.",
-			"no_message_servers": "Ingen servere fundet, hvor du har beskeder i ticket transcripts.",
-			"invalid_server_id": "Ugyldigt server ID angivet.",
-			"invalid_ticket_ids": "Ugyldige ticket ID'er angivet. Indtast venligst numeriske ticket ID'er adskilt med kommaer (f.eks. 123, 456, 789).",
-			"invalid_ticket_ids_list": "Disse ticket ID'er kan ikke bruges: %s\n\nIndtast ID'erne på lukkede tickets, der har et transcript på den valgte server, adskilt med kommaer (f.eks. 123, 456, 789). Til en personlig eksport kan du kun bruge tickets, du har åbnet eller deltaget i.",
-			"ticket_ids_need_transcripts": "Ticket ID'er kan kun bruges, når **Transcripts** er en af de valgte kategorier.",
-			"server_and_ticket_ids": "Udfyld både server og ticket ID'er, eller lad begge felter være tomme for at eksportere alle dine transcripts.",
+			"no_servers": "Der blev ikke fundet nogen servere, som du ejer og har transcripts på.",
+			"no_owned_servers": "Der blev ikke fundet nogen servere, du ejer.",
+			"no_message_servers": "Der blev ikke fundet nogen servere, hvor du har beskeder i transcripts.",
+			"invalid_server_id": "Ugyldigt server-ID.",
+			"invalid_ticket_ids": "Ugyldige ticket-ID'er. Indtast ticket-ID'erne som tal adskilt med komma (f.eks. 123, 456, 789).",
+			"invalid_ticket_ids_list": "Disse ticket-ID'er kan ikke bruges: %s\n\nIndtast ID'erne på lukkede tickets, der har et transcript på den valgte server, adskilt med komma (f.eks. 123, 456, 789). Til en personlig eksport kan du kun bruge tickets, du har åbnet eller deltaget i.",
+			"ticket_ids_need_transcripts": "Ticket-ID'er kan kun bruges, når **Transcripts** er en af de valgte kategorier.",
+			"server_and_ticket_ids": "Udfyld både server og ticket-ID'er, eller lad begge felter stå tomme for at eksportere alle dine transcripts.",
 			"not_owner_servers": "Du skal være ejer af alle de servere, du vælger. Du ejer ikke: %s",
-			"queue_failed": "Kunne ikke sætte GDPR-anmodning i kø. Prøv venligst igen senere.",
-			"confirmation_expired": "Denne bekræftelse er udløbet eller er allerede blevet brugt. Kør venligst kommandoen igen.",
-			"bot_not_in_server": "Botten er ikke på følgende server(e), så ejerskabet kan ikke bekræftes:\n* %s\n\nTilføj venligst botten til serveren, og prøv igen.",
-			"worker_offline": "GDPR-behandlingstjenesten er i øjeblikket utilgængelig. Prøv venligst igen senere eller kontakt support, hvis dette problem fortsætter.",
+			"queue_failed": "GDPR-anmodningen kunne ikke sættes i kø. Prøv igen senere.",
+			"confirmation_expired": "Bekræftelsen er udløbet eller allerede brugt. Kør kommandoen igen.",
+			"bot_not_in_server": "Botten er ikke på følgende servere, så ejerskabet kan ikke bekræftes:\n* %s\n\nTilføj botten, og prøv igen.",
+			"worker_offline": "GDPR-tjenesten er ikke tilgængelig i øjeblikket. Prøv igen senere, eller kontakt support, hvis problemet fortsætter.",
 			"export_limited": "Du kan anmode om én eksport af denne type hver 24. time. Du kan anmode om den næste %s (%s)."
 		}
 	},
 	"errors": {
-		"unknown_channel": "Kunne ikke finde en påkrævet kanal: den må være slettet.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og kontrollere, at alle kanalindstillinger er konfigureret korrekt.",
-		"unknown_guild": "Kunne ikke finde serveren.",
-		"unknown_member": "Brugeren kunne ikke findes. De har muligvis forladt serveren eller er blevet udelukket.",
-		"unknown_message": "Den besked, du forsøger at interagere med, er blevet slettet.\n\nPrøv venligst at udføre handlingen igen med en anden besked.",
-		"unknown_user": "brugeren kunne ikke findes.",
-		"unknown_role": "Rollen der kræves til denne handling, findes ikke længere.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og omkonfigurere rolleindstillingerne.",
-		"unknown_category": "Kunne ikke finde en nødvendig kategori: den må være slettet.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og tildele en gyldig kanalkategori til dette ticket panel.",
-		"unknown_interaction": "Denne interaktion er udløbet.\n\nPrøv venligst igen.",
-		"max_webhooks": "Serveren har nået det maksimale antal webhooks.\n\nBed venligst en serveradministrator om at fjerne nogle ubrugte webhooks, og prøv igen.",
-		"max_channels": "Din ticket kunne ikke åbnes, fordi denne server har nået Discord's kanalgrænse (500).\n\nAnmod venligst en server administrator om at lukke nogle bestillinger eller slette nogle ubrugte kanaler, før du åbner en ny ticket.",
-		"interaction_acknowledged": "Denne interaktion er allerede blevet behandlet.\n\nHvis du har brug for at udføre denne handling igen, bedes du starte en ny interaktion.",
+		"unknown_channel": "En nødvendig kanal kunne ikke findes. Den er sandsynligvis blevet slettet.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og kontrollere, at alle kanalindstillinger er korrekte.",
+		"unknown_guild": "Serveren kunne ikke findes.",
+		"unknown_member": "Brugeren kunne ikke findes. Vedkommende har måske forladt serveren eller er blevet bannet.",
+		"unknown_message": "Beskeden, du prøver at bruge, er blevet slettet.\n\nPrøv igen med en anden besked.",
+		"unknown_user": "Brugeren kunne ikke findes.",
+		"unknown_role": "Rollen, der kræves til denne handling, findes ikke længere.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og opdatere rolleindstillingerne.",
+		"unknown_category": "En nødvendig kategori kunne ikke findes. Den er sandsynligvis blevet slettet.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og vælge en gyldig kanalkategori til ticketpanelet.",
+		"unknown_interaction": "Handlingen er udløbet.\n\nPrøv igen.",
+		"max_webhooks": "Serveren har nået det maksimale antal webhooks.\n\nBed en serveradministrator om at fjerne nogle ubrugte webhooks, og prøv igen.",
+		"max_channels": "Din ticket kunne ikke åbnes, fordi serveren har nået Discords grænse for antal kanaler (500).\n\nBed en serveradministrator om at lukke nogle tickets eller slette ubrugte kanaler, før du åbner en ny ticket.",
+		"interaction_acknowledged": "Handlingen er allerede blevet behandlet.\n\nHvis du vil udføre den igen, skal du starte forfra.",
 		"missing_permissions": {
-			"title": "Jeg mangler følgende tilladelser, der kræves for at udføre denne handling",
-			"body": "Tildel venligst disse tilladelser til botten, eller alternativt `Administrator`-tilladelsen, og prøv igen.\nBesøg venligst vores [dokumentation](%s) for en forklaring på, hvorfor hver tilladelse er påkrævet."
+			"title": "Jeg mangler følgende tilladelser for at kunne udføre handlingen",
+			"body": "Giv botten disse tilladelser eller tilladelsen `Administrator`, og prøv igen.\nI vores [dokumentation](%s) kan du se, hvorfor hver tilladelse er nødvendig."
 		},
-		"missing_access": "Jeg mangler de tilladelser, der er nødvendige for at udføre denne handling.\n\nTildel venligst de nødvendige tilladelser til botten, eller alternativt tilladelsen `Administrator` og prøv igen.\nBesøg vores [docs](%s) for en forklaring på, hvorfor hver tilladelse er påkrævet.",
-		"invalid_length": "Et eller flere felter er for korte eller for lange.\n\nBed en serveradministrator om at besøge [dashboard](%s) og verificere alle input og sikre, at alle felter overholder de krævede længdebegrænsninger.",
-		"required_field": "Et påkrævet felt mangler eller er tomt.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og kontrollere, at alle påkrævet felter er udfyldt.",
-		"invalid_channel_type": "Kanaltypen er ugyldig for denne handling.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og tildele en gyldig kanal til ticket panelet.",
-		"invalid_category": "Kanalkategorien er ugyldig, den må være slettet.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og tildele en gyldig kategori til ticket panelet.",
-		"invalid_id": "Der blev angivet et ugyldigt ID i botkonfigurationen.\n\nBed en serveradministrator om at besøge [dashboard](%s) og bekræfte, at alle kategori-, kanal- og rolle-ID'er er korrekte.",
-		"invalid_characters": "Inputtet indeholder ugyldige tegn.\n\nBrug kun bogstaver, tal, bindestreger og understregninger.",
-		"invalid_choice": "Der blev angivet en ugyldig indstilling.\n\nBed venligst en serveradministrator om at besøge [dashboard](%s) og kontrollere, at alle indstillinger er korrekte.",
-		"invalid_form": "Handlingen kunne ikke fuldføres på grund af ugyldig input.",
-		"thread_locked": "Din ticket kunne ikke åbnes, fordi den ticket tråd er låst.\n\nBed en serveradministrator om at låse ticket tråden op.",
-		"max_active_threads": "Din ticket kunne ikke åbnes, fordi det maksimale antal aktive tråde er nået i denne kanal.\n\nBed en serveradministrator om at lukke nogle tickets eller tråde.",
-		"timed_out": "Handlingen udløb. Prøv igen.",
-		"rate_limited": "Du er rate begrænset. Prøv igen %s.",
-		"rate_limited_global": "Discord oplever høj belastning (global hastighedsgrænse). Prøv igen %s.",
-		"general": "Der opstod en fejl under udførelsen af ​​denne handling.",
-		"error_id": "Fejl ID"
+		"missing_access": "Jeg mangler de tilladelser, der kræves for at udføre handlingen.\n\nGiv botten de nødvendige tilladelser eller tilladelsen `Administrator`, og prøv igen.\nI vores [dokumentation](%s) kan du se, hvorfor hver tilladelse er nødvendig.",
+		"invalid_length": "Et eller flere felter er for korte eller for lange.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og kontrollere, at alle felter overholder længdekravene.",
+		"required_field": "Et obligatorisk felt mangler eller er tomt.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og kontrollere, at alle obligatoriske felter er udfyldt.",
+		"invalid_channel_type": "Kanaltypen kan ikke bruges til denne handling.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og vælge en gyldig kanal til ticketpanelet.",
+		"invalid_category": "Kanalkategorien er ugyldig. Den er sandsynligvis blevet slettet.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og vælge en gyldig kategori til ticketpanelet.",
+		"invalid_id": "Der er et ugyldigt ID i bottens konfiguration.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og kontrollere, at alle kategori-, kanal- og rolle-ID'er er korrekte.",
+		"invalid_characters": "Teksten indeholder ugyldige tegn.\n\nBrug kun bogstaver, tal, bindestreger og understreger.",
+		"invalid_choice": "Der er valgt en ugyldig mulighed.\n\nBed en serveradministrator om at gå til [dashboardet](%s) og kontrollere, at alle indstillinger er korrekte.",
+		"invalid_form": "Handlingen kunne ikke gennemføres på grund af ugyldigt input.",
+		"thread_locked": "Din ticket kunne ikke åbnes, fordi ticketens tråd er låst.\n\nBed en serveradministrator om at låse tråden op.",
+		"max_active_threads": "Din ticket kunne ikke åbnes, fordi kanalen har nået det maksimale antal aktive tråde.\n\nBed en serveradministrator om at lukke nogle tickets eller tråde.",
+		"timed_out": "Handlingen tog for lang tid. Prøv igen.",
+		"rate_limited": "Der er sendt for mange anmodninger til Discord. Prøv igen %s.",
+		"rate_limited_global": "Discord er overbelastet lige nu (global rate limit). Prøv igen %s.",
+		"general": "Der opstod en fejl under udførelsen af handlingen.",
+		"error_id": "Fejl-ID"
 	}
 }
