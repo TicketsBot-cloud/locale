@@ -30,12 +30,12 @@
 	"commands.open.ticket_limit": "คุณสามารถที่จะเปิด %d %s ได้ในหนึ่งครั้ง",
 	"commands.open.too_many_tickets": "มีตั๋วมากเกินไปในหมวดหมู่ตั๋ว, ขอให้ผู้ดูแลระบบปิดไปบางส่วน, ย้ายไปยังหมวดหมู่อื่น หรือ ตั้งค่าหมวดหมู่เพิ่มเติม\n\nนี่คือ **ข้อจำกัดที่กำหนดโดย ดิสคอร์ด** ที่สามารถมีช่องได้ไม่เกิน 50 ช่องต่อหมวดหมู่",
 	"commands.panel": "ไปที่ <%s> เพื่อปรับแต่งแผง",
-	"commands.premium": "คุณสามารถสมัครสมาชิกพรีเมี่ยมจาก <%s> \\nพรีเมี่ยมมอบสิทธิมากมาย เช่น:\\n```diff\\n+ สร้างแผงตั๋วแบบไม่จำกัด\\n+ กำหนดชื่อ อวาตาร์ และสถานะ (whitelabel) ของบอทเอง\\n+ สถิติเกี่ยวกับเซิร์ฟเวอร์อย่างละเอียด ผู้ใช้และพนักงานฝ่ายสนับสนุน\\n+ ไม่มีการทำการค้าในส่วนท้ายของข้อความ\\n+ ช่วยสนับสนุนการพัฒนาและช่วยให้ฉันสามารถจ่ายค่าเซิร์ฟเวอร์ได้\\n```\\n\\nและอีกทางหนึ่ง คุณสามารถโหวตที่ <%s> เพื่อรับพรีเมี่ยมฟรี 24 ชั่วโมง",
+	"commands.premium": "คุณสามารถสมัครสมาชิกพรีเมียมจาก <%s> \\nพรีเมียมมอบสิทธิมากมาย เช่น:\\n```diff\\n+ สร้างแผงตั๋วแบบไม่จำกัด\\n+ กำหนดชื่อ อวาตาร์ และสถานะ (whitelabel) ของบอทเอง\\n+ สถิติเกี่ยวกับเซิร์ฟเวอร์อย่างละเอียด ผู้ใช้และพนักงานฝ่ายสนับสนุน\\n+ ไม่มีการแสดงแบรนด์ในส่วนท้ายของข้อความ\\n+ ช่วยสนับสนุนการพัฒนาและช่วยให้ฉันสามารถจ่ายค่าเซิร์ฟเวอร์ได้\\n```\\n\\nและอีกทางหนึ่ง คุณสามารถโหวตที่ <%s> เพื่อรับพรีเมียมฟรี 24 ชั่วโมง",
 	"commands.premium.invalid_key": "ไม่พบกุญแจ, โปรดตรวจสอบให้แน่ใจว่าคุณได้คัดลอกมันอย่างถูกต้อง",
 	"commands.remove.no_permission": "คุณไม่ได้รับสิทธิ์ให้ลบบุคคลออกจากตั๋วนี้",
 	"commands.remove.staff": "คุณไม่สามารถลบพนักงานออกจากตั๋วได้",
 	"commands.removeadmin.no_members": "คุณต้องระบุผู้ใช้ หรือ ระบุบทบาท, เพื่อเพิกถอนสิทธิ์ผู้ดูแล",
-	"commands.removeadmin.owner": "เจ้าของเซิร์ฟเวอร์ต้องเป็นผู้ดูเเล",
+	"commands.removeadmin.owner": "เจ้าของเซิร์ฟเวอร์ต้องเป็นผู้ดูแล",
 	"commands.removeadmin.self": "คุณไม่สามารถเพิกถอนสิทธิ์ของตนเองได้",
 	"commands.removesupport.no_members": "คุณต้องระบุผู้ใช้ หรือ ระบุบทบาท, เพื่อให้สิทธิ์ตัวแทนฝ่ายสนับสนุน",
 	"commands.rename.missing_name": "คุณต้องระบุชื่อใหม่สำหรับตั๋วนี้",
@@ -59,7 +59,7 @@
 	"generic.owner_only": "คำสั่งนี้ถูกสงวนไว้สำหรับเจ้าของบอทเท่านั้น",
 	"help.about": "บอกข้อมูลเกี่ยวกับบอท",
 	"help.add": "เพิ่มผู้ใช้ใน ticket",
-	"help.addadmin": "ให้สิทธิ์ผู้ดูเเลระบบแก่ผู้ใช้ หรือ ตามบทบาท",
+	"help.addadmin": "ให้สิทธิ์ผู้ดูแลระบบแก่ผู้ใช้ หรือ ตามบทบาท",
 	"help.addsupport": "Adds a role as a support representative",
 	"help.admin": "การจัดการบอท",
 	"help.admin.blacklist": "ขึ้นบัญชีดำกิลด์จากการใช้บอท",
@@ -71,31 +71,31 @@
 	"help.claim": "กำหนดพนักงานหนึ่งคนให้กับ ticket นี้",
 	"help.close": "ปิด ticket ปัจจุบัน",
 	"help.help": "แสดงรายการคำสั่ง",
-	"help.invite": "ให้ลิงค์คำเชิญสำหรับบอท",
+	"help.invite": "ให้ลิงก์คำเชิญสำหรับบอท",
 	"help.kb": "Searches and browses the knowledge base",
 	"help.kb.browse": "Browses knowledge base articles by category",
 	"help.kb.search": "Searches the knowledge base for articles",
 	"help.kb.send": "Shares a knowledge base article in the channel",
 	"help.language": "เปลี่ยนภาษาบอทที่จะให้ใช้งาน",
-	"help.managetags": "เพิ่ม, ลบ หรือเเสดงรายการแท็ก",
+	"help.managetags": "เพิ่ม, ลบ หรือแสดงรายการแท็ก",
 	"help.open": "เปิด Ticket ใหม่",
-	"help.panel": "สร้างแผงควบคุมเพื่อให้ผู้ใช้ สามารถเปิดตั๋วได้ด้วยในคลิกเดียว",
-	"help.premium": "เรียกใช้คำสั่งนี้ หลังจากซื้อพรีเมี่ยมเพื่อเปิดใช้งาน",
-	"help.remove": "ลบผู้ใช้ออกจาก Tciket",
+	"help.panel": "สร้างแผงควบคุมเพื่อให้ผู้ใช้ สามารถเปิดตั๋วได้ด้วยคลิกเดียว",
+	"help.premium": "เรียกใช้คำสั่งนี้ หลังจากซื้อพรีเมียมเพื่อเปิดใช้งาน",
+	"help.remove": "ลบผู้ใช้ออกจาก Ticket",
 	"help.removeadmin": "เพิกถอนสิทธิ์ผู้ดูแลระบบของผู้ใช้หรือบทบาทของผู้ใช้",
 	"help.removesupport": "เพิกถอนสิทธิ์ตัวแทนฝ่ายสนับสนุนของผู้ใช้ หรือ บทบาท",
 	"help.rename": "เปลี่ยนชื่อ ticket ปัจจุบัน",
-	"help.setup": "ช่วยให้คุณ สามารถปรับเเต่งค่าบอทได้อย่างง่ายดาย",
-	"help.stats": "แสดงสถิติเกี่ยวกับผู้ใช้, พนักงานผ่ายสนับสนุน และเซิร์ฟเวอร์",
+	"help.setup": "ช่วยให้คุณ สามารถปรับแต่งค่าบอทได้อย่างง่ายดาย",
+	"help.stats": "แสดงสถิติเกี่ยวกับผู้ใช้, พนักงานฝ่ายสนับสนุน และเซิร์ฟเวอร์",
 	"help.statsserver": "แสดงสถิติเกี่ยวกับเซิร์ฟเวอร์",
 	"help.tag": "ส่งตัวอย่างข้อความ",
-	"help.tagdelete": "ลบ​แท็ก",
+	"help.tagdelete": "ลบแท็ก",
 	"help.taggadd": "เพิ่มแท็กใหม่",
 	"help.taglist": "แสดงแท็กทั้งหมด",
 	"help.transfer": "โอน ticket ที่อ้างสิทธิ์ไปยังผู้ใช้รายอื่น",
 	"help.unclaim": "ลบการอ้างสิทธิ์ใน ticket ปัจจุบัน",
 	"help.viewstaff": "แสดงรายการพนักงาน และ บทบาท",
-	"help.vote": "ให้ลิงค์สำหรับโหวตพรีเมี่ยมฟรี",
+	"help.vote": "ให้ลิงก์สำหรับโหวตพรีเมียมฟรี",
 	"help.gdpr": "Manage your GDPR data requests",
 	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
 	"help.gdpr.export": "Export the data we hold about you or your servers",
@@ -108,7 +108,7 @@
 	},
 	"setup.auto.category.failure": "ฉันไม่ได้รับสิทธิ์ `จัดการช่อง`",
 	"setup.auto.category.success": "สร้าง Category `Tickets` เรียบร้อยแล้ว",
-	"setup.auto.completed": "ตั้งค่าเสร็จแล้ว! คลิก[ที่นี่](%s)เพื่อตั้งค่าแผงรีแอคชั่น และเพิ่มบทบาท <@&%d> และ <@&%d> ให้กับพนักงานของคุณ",
+	"setup.auto.completed": "ตั้งค่าเสร็จแล้ว! คลิก[ที่นี่](%s)เพื่อตั้งค่าแผงรีแอ็กชัน และเพิ่มบทบาท <@&%d> และ <@&%d> ให้กับพนักงานของคุณ",
 	"setup.auto.roles.failure": "ฉันไม่ได้รับสิทธิ์ `จัดการบทบาท`",
 	"setup.auto.roles.success": "สร้าง Roles `Tickets Admin` และ `Tickets Support` เรียบร้อยแล้ว",
 	"setup.auto.transcript.failure": "ฉันไม่ได้รับสิทธิ์ `จัดการช่อง`",
@@ -116,7 +116,7 @@
 	"setup.ticket_limit.success": "อัปเดตขีดจำกัดของตั๋วเป็น `%d` แล้ว",
 	"setup.transcript.invalid": "คุณต้องระบุช่องที่ถูกต้องในเซิร์ฟเวอร์ (เช่น <#%d>)\\n**ตัวอย่าง:** `%s`",
 	"setup.transcript.success": "เปลี่ยนช่องการถอดสคริปต์เป็น <#%d>",
-	"commands.language.help_wanted": "คุณพูดสามารถพูดภาษาอื่นได้? เข้าร่วม [เซิร์ฟเวอร์สนับสนุน](%s) ของเรา หากคุณสนใจที่จะช่วยแปลบอทเป็นภาษาอื่นๆ",
+	"commands.language.help_wanted": "คุณสามารถพูดภาษาอื่นได้ไหม? เข้าร่วม [เซิร์ฟเวอร์สนับสนุน](%s) ของเรา หากคุณสนใจที่จะช่วยแปลบอทเป็นภาษาอื่นๆ",
 	"commands.rename.too_long": "ชื่อช่องต้องมีความยาวไม่เกิน 100 อักขระ",
 	"commands.autoclose.configure": "ไปยัง[แผงควบคุม](%s)เพื่อเปลี่ยนการตั้งค่าการปิดอัตโนมัติ",
 	"help.autoclose": "คำสั่งที่เกี่ยวข้องกับการปิดอัตโนมัติ",
@@ -140,15 +140,15 @@
 	"generic.success": "สำเร็จ",
 	"button.guild_only": "ปุ่มนี้ต้องใช้ในเซิร์ฟเวอร์",
 	"button.dms_only": "ต้องใช้ปุ่มนี้ใน DM",
-	"commands.tag.generic": "เเท็ก",
+	"commands.tag.generic": "แท็ก",
 	"commands.tags.delete.success": "ลบแท็ก `%s` แล้ว",
 	"generic.ticket": "ตั๋ว",
-	"generic.title.premium_only": "คำสั่งพรีเมี่ยมเท่านั้น",
+	"generic.title.premium_only": "คำสั่งพรีเมียมเท่านั้น",
 	"generic.admin": "ผู้ดูแลระบบ",
 	"commands.tags.create.success": "แท็กที่สร้างขึ้นคุณสามารถใช้งานได้โดยเรียกใช้ `%s`",
 	"generic.title.about": "เกี่ยวกับ",
 	"generic.title.vote": "โหวต",
-	"generic.title.tags": "เเท็ก",
+	"generic.title.tags": "แท็ก",
 	"generic.title.autoclose": "ปิดอัตโนมัติ",
 	"generic.title.invite": "คำเชิญ",
 	"generic.title.close": "ปิด",
@@ -162,27 +162,27 @@
 	"commands.blacklist.add.success": "<@%d> ถูกขึ้นบัญชีดำแล้ว",
 	"commands.blacklist.remove.success": "<@%d> ถูกยกเลิกบัญชีดำแล้ว",
 	"generic.title.add_admin": "เพิ่ม ผู้ดูแลระบบ",
-	"generic.title.add_support": "เพิ่ม ฝ่ายสนันสนุน",
+	"generic.title.add_support": "เพิ่ม ฝ่ายสนับสนุน",
 	"generic.title.remove_admin": "เพิกถอน ผู้ดูแลระบบ",
-	"generic.title.remove_support": "เพิดถอน ฝ่ายสนันสนุน",
+	"generic.title.remove_support": "เพิกถอน ฝ่ายสนับสนุน",
 	"commands.addsupport.success": "Support representative added successfully: %s",
 	"generic.title.language": "ภาษา",
 	"commands.removesupport.success": "Support representative removed successfully: %s",
 	"commands.addadmin.success": "Admin added successfully: %s",
 	"commands.removeadmin.success": "Admin removed successfully: %s",
 	"generic.title.setup": "ตั้งค่า",
-	"generic.title.premium": "พรีเมี่ยม",
-	"generic.title.panel": "เเผง",
+	"generic.title.premium": "พรีเมียม",
+	"generic.title.panel": "แผง",
 	"generic.title.rename": "เปลี่ยนชื่อ",
 	"generic.title.remove": "นำออก",
 	"generic.title.help": "ความช่วยเหลือ",
 	"generic.title.close_confirmation": "ยืนยันการปิด",
 	"close.confirmation": "โปรดยืนยันว่าคุณต้องการปิด Ticket นี้",
 	"generic.title.close_request": "คำขอการปิด",
-	"commands.close_request.accept": "อนุมัติ เเละ ปิด",
-	"commands.close_request.deny": "ไม่อนุมัติ เเละ ยังเปิดต่อ",
-	"commands.premium.success": "เปิดใช้งานพรีเมี่ยมเป็นเวลา **%d** วัน",
-	"generic.title.claimed": "เคลมตั๋วเเล้ว",
+	"commands.close_request.accept": "อนุมัติ และ ปิด",
+	"commands.close_request.deny": "ไม่อนุมัติ และ ยังเปิดต่อ",
+	"commands.premium.success": "เปิดใช้งานพรีเมียมเป็นเวลา **%d** วัน",
+	"generic.title.claimed": "เคลมตั๋วแล้ว",
 	"generic.title.unclaimed": "ตั๋วที่ไม่มีผู้อ้างสิทธิ์",
 	"generic.title.add": "เพิ่ม",
 	"commands.add.success": "<@%s> has been added to <#%d>",
@@ -193,7 +193,7 @@
 	"open.feature_unavailable": "Ticket creation is temporarily unavailable. Please try again shortly.",
 	"open.panel_cooldown": "You are on cooldown for this panel. Please try again %s.",
 	"commands.claim.thread": "เนื่องจากข้อจำกัดของ ดิสคอร์ด การอ้างสิทธิ์จึงไม่สนับสนุนเธรด",
-	"generic.join_support_server": "เข้าร่วมเซิร์ฟเวอร์สนันสนุน",
+	"generic.join_support_server": "เข้าร่วมเซิร์ฟเวอร์สนับสนุน",
 	"commands.open.guild_channel_limit": "เซิร์ฟเวอร์นี้มีแชนเนลถึงขีดจำกัดของ ดิสคอร์ด ที่ 500 ช่องแล้ว",
 	"commands.open.missing_form_answer": "คุณต้องตอบคำถาม `%s`",
 	"close.no_permission": "คุณไม่ได้รับอนุญาตให้ปิดตั๋วนี้",
@@ -219,7 +219,7 @@
 	},
 	"commands": {
 		"open": {
-			"disabled": "คำสั่ง `%s' ถูกปิดการใช้งานในเซิร์ฟเวอร์นี้: โปรดใช้ Ticket Panel เพื่อเปิด Ticket",
+			"disabled": "คำสั่ง `%s` ถูกปิดการใช้งานในเซิร์ฟเวอร์นี้: โปรดใช้ Ticket Panel เพื่อเปิด Ticket",
 			"threads": {
 				"cant_see_parent_channel": "ไม่สามารถเพิ่ม <@%d> ลงในตั๋ว: ตรวจสอบให้แน่ใจว่าพวกเขาได้รับอนุญาตให้ดูช่องหลักของเธรด (<#%d>)",
 				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
@@ -272,8 +272,8 @@
 		},
 		"on_call": {
 			"channel_mode": "`%s` ใช้ได้เฉพาะในโหมดเธรดเท่านั้น ไปที่ [docs](%s) เพื่อดูข้อมูลเพิ่มเติมเกี่ยวกับเธรด",
-			"success": "ตอนนี้คุณอยู่ในสาย",
-			"remove_success": "คุณไม่ได้อยู่ในสายอีกต่อไป"
+			"success": "ตอนนี้คุณอยู่เวรแล้ว",
+			"remove_success": "คุณไม่ได้อยู่เวรอีกต่อไป"
 		},
 		"reopen": {
 			"not_found": "ไม่พบตั๋ว",
@@ -287,22 +287,22 @@
 		"premium": {
 			"key": "กุญแจ",
 			"check_again": "ตรวจสอบอีกครั้ง",
-			"subscription_found": "ไม่พบการสมัครใช้งาน",
-			"subscription_found_content": "ในการที่จะใช้การสมัครสมาชิกของคุณไปยังเซิร์ฟเวอร์นี้ เจ้าของเซิร์ฟเวอร์ (<@%d>) ต้องเพิ่มคุณเป็น**ผู้ใช้**ผู้ดูแลระบบ (เพิกเฉยบทบาท) โดยคำสั่ง %s\\n\\nคุณสามารถยืนยันได้ว่าคุณได้ถูกเพิ่มเป็นผู้ใช้ผู้ดูแลระบบโดยการใช้เรียกใช้ %s",
+			"subscription_found": "พบการสมัครใช้งานแล้ว!",
+			"subscription_found_content": "ในการที่จะใช้การสมัครสมาชิกของคุณไปยังเซิร์ฟเวอร์นี้ เจ้าของเซิร์ฟเวอร์ (<@%d>) ต้องเพิ่มคุณเป็น**ผู้ใช้**ผู้ดูแลระบบ (เพิกเฉยบทบาท) โดยคำสั่ง %s\\n\\nคุณสามารถยืนยันได้ว่าคุณได้ถูกเพิ่มเป็นผู้ใช้ผู้ดูแลระบบโดยการเรียกใช้ %s",
 			"activate_key": "เปิดใช้งานคีย์พรีเมียม",
-			"checking": "ตรวจสอบสถานะพรีเมี่ยม...",
+			"checking": "ตรวจสอบสถานะพรีเมียม...",
 			"please_wait": "โปรดรอ...",
-			"success_after_check": "พรีเมี่ยมเปิดใช้งานในเซิร์ฟเวอร์นี้แล้ว!",
+			"success_after_check": "พรีเมียมเปิดใช้งานในเซิร์ฟเวอร์นี้แล้ว!",
 			"link_patreon_account": "เชื่อมโยงบัญชี Patreon",
 			"no_subscription": "ไม่พบการสมัครสมาชิก Patreon ที่เชื่อมโยงกับบัญชี Discord ของคุณ ตรวจสอบว่าคุณ [ได้เชื่อมโยงบัญชี Patreon และ Discord](%s) และรออีก 10 นาที",
 			"open_form": "เปิดแบบฟอร์ม",
 			"open_form_description": "กดปุ่มด้านล่างเพื่อเปิดแบบฟอร์มอีกครั้ง",
-			"use_key_anyway": "ใช้คีย์พรีเมี่ยมอยู่ดี",
-			"already_purchased_title": "ซื้อพรีเมี่ยมไปแล้ว?",
-			"already_purchased_description": "หากคุณได้ซื้อพรีเมี่ยมแล้ว ให้เลือกวิธีการชำระเงินจากดร็อปดาวน์เพื่อเริ่มต้น",
-			"giveaway_key": "กิจกรรมเเจกคีย์ฟรี",
+			"use_key_anyway": "ใช้คีย์พรีเมียมอยู่ดี",
+			"already_purchased_title": "ซื้อพรีเมียมไปแล้ว?",
+			"already_purchased_description": "หากคุณได้ซื้อพรีเมียมแล้ว ให้เลือกวิธีการชำระเงินจากดร็อปดาวน์เพื่อเริ่มต้น",
+			"giveaway_key": "คีย์จากกิจกรรมแจกฟรี",
 			"selector": {
-				"description": "เลือกวิธีที่คุณใช้เพื่อรับของสมนาคุณ",
+				"description": "เลือกวิธีที่คุณใช้เพื่อรับพรีเมียม",
 				"key": {
 					"description": "เลือกตัวเลือกนี้หากคุณได้รับรหัสแจก"
 				},
@@ -314,8 +314,8 @@
 				}
 			},
 			"about": "พรีเมียมช่วยให้คุณเข้าถึงพาเนล สถิติ บอทแบบกำหนดเอง และอื่นๆ อีกมากมาย! เยี่ยมชม [เว็บไซต์](%s) ของเราเพื่อดูข้อมูลเพิ่มเติม",
-			"already_activated": "มีข่าวดี! พรีเมี่ยมถูกเปิดใช้งานไปแล้วในเซิร์ฟเวอร์นี้",
-			"already_activated_whitelabel": "มีข่าวดี! พรีเมี่ยมถูกเปิดใช้งานไปแล้วในเซิร์ฟเวอร์นี้\n\nสำหรับการช่วยเหลือในการเริ่มต้นใช้งาน Whitelabel ให้อ่าน[คู่มือการตั้งค่า Whitelabel ของเรา](%s)",
+			"already_activated": "มีข่าวดี! พรีเมียมถูกเปิดใช้งานไปแล้วในเซิร์ฟเวอร์นี้",
+			"already_activated_whitelabel": "มีข่าวดี! พรีเมียมถูกเปิดใช้งานไปแล้วในเซิร์ฟเวอร์นี้\n\nสำหรับการช่วยเหลือในการเริ่มต้นใช้งาน Whitelabel ให้อ่าน[คู่มือการตั้งค่า Whitelabel ของเรา](%s)",
 			"discord": {
 				"no_subscription": "Premium can be purchased within Discord directly. Click the button below this message to open the subscription management page.\r\n\r\nOne purchased, please allow up to 5 minutes for the subscription to be detected."
 			},
@@ -323,9 +323,9 @@
 			"open_server_selector": "Open Server Selector"
 		},
 		"notes": {
-			"added_to_existing": "คุณได้ถูกเพิ่มเข้าในเธรดโน๊ตที่มีอยู่: <#%d>",
-			"thread_name": "โน๊ต",
-			"created": "เธรดโน๊ตได้ถูกสร้างขึ้นแล้วสำหรับตั๋วนี้: <#%d>",
+			"added_to_existing": "คุณได้ถูกเพิ่มเข้าในเธรดโน้ตที่มีอยู่: <#%d>",
+			"thread_name": "โน้ต",
+			"created": "เธรดโน้ตได้ถูกสร้างขึ้นแล้วสำหรับตั๋วนี้: <#%d>",
 			"channel_mode_only": "Note threads are only supported in channel mode"
 		},
 		"rename": {
@@ -382,35 +382,35 @@
 			"reopened": "ตั๋วได้ถูกเปิดอีกครั้ง",
 			"ticket_closed": "ปิด Ticket เรียบร้อยแล้ว"
 		},
-		"click_here": "คลิ๊กที่นี่",
+		"click_here": "คลิกที่นี่",
 		"confirm": "ยืนยัน",
 		"website": "เว็บไซต์ของเรา"
 	},
 	"help": {
 		"switch_panel": "เปลี่ยนตั๋วเป็นแผงตั๋วอื่น, เปลี่ยนหมวดหมู่ช่อง, ทีมสนับสนุน ฯลฯ",
 		"jump_to_top": "ให้คุณมีปุ่มเพื่อข้ามไปที่ด้านบนสุดของตั๋ว",
-		"on_call": "ทำเครื่องหมายว่าคุณอยู่ในสาย, เพื่อเพิ่มและส่ง Ping ในตั๋วใหม่ทั้งหมด",
+		"on_call": "ทำเครื่องหมายว่าคุณอยู่เวร, เพื่อให้คุณถูกเพิ่มและได้รับ Ping ในตั๋วใหม่ทั้งหมด",
 		"reopen": "เปิด ticket ที่ปิดไปก่อนหน้านี้อีกครั้ง",
 		"notes": "สร้างเธรดสำหรับการสนทนาส่วนตัวระหว่างตัวแทนฝ่ายสนับสนุน",
 		"edit": "Edits settings for the current ticket"
 	},
 	"setup": {
 		"auto": {
-			"docs": "ต้องการสำรวจเพิ่มเติมหรือไม่ [เอกสารประกอบ](%s) ของเราจะสอนวิธีกำหนดค่าบอทในทุกๆแง่มุม"
+			"docs": "ต้องการสำรวจเพิ่มเติมหรือไม่ [เอกสารประกอบ](%s) ของเราจะสอนวิธีกำหนดค่าบอทในทุกๆ แง่มุม"
 		},
 		"threads": {
-			"no_notification_channel": "คุณต้องระบุบช่องการเเจ้งเตือน ticket",
-			"notification_channel_type": "ช่องการเเจ้งเตือน ticket ต้องเป็นช่องข้อความ",
+			"no_notification_channel": "คุณต้องระบุช่องการแจ้งเตือน ticket",
+			"notification_channel_type": "ช่องการแจ้งเตือน ticket ต้องเป็นช่องข้อความ",
 			"success": "โหมดเธรดถูกเปิดใช้งาน",
 			"disabled": "โหมดเธรดถูกปิดใช้งาน"
 		}
 	},
 	"button": {
 		"join_thread": {
-			"closed_ticket": "Ticket นี้ได้ถูกปิดไปเเล้ว",
+			"closed_ticket": "Ticket นี้ได้ถูกปิดไปแล้ว",
 			"no_permission": "คุณไม่ได้รับอนุญาตให้ดู ticket ประเภทนี้",
 			"already_joined": "คุณได้เข้าร่วมตั๋วนี้อยู่แล้ว (<#%d>)",
-			"success": "เพิ่มคุณลงในตั๋วเเล้ว: <#%d>"
+			"success": "เพิ่มคุณลงในตั๋วแล้ว: <#%d>"
 		}
 	},
 	"open": {
@@ -421,7 +421,7 @@
 			"no_allow_rules": "สิทธิการเข้าถึงเพื่อเปิดตั๋วประเภทนี้ถูกปิดใช้งานสำหรับทุกบทบาท",
 			"deny_listed": "คุณไม่สามารถเปิดตั๋วประเภทนี้ได้เนื่องจากคุณมีบทบาท <@&%d>",
 			"not_allow_listed": {
-				"multiple": "คุณต้องมีบทบาทอย่างใดอย่างหนึ่งต่อไปนี้เพื่อเปิดตั๋วประเททนี้: %s",
+				"multiple": "คุณต้องมีบทบาทอย่างใดอย่างหนึ่งต่อไปนี้เพื่อเปิดตั๋วประเภทนี้: %s",
 				"single": "คุณต้องมีบทบาทดังต่อไปนี้เพื่อเปิดตั๋วประเภทนี้: %s"
 			}
 		}
