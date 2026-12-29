@@ -18,7 +18,7 @@
 	"commands.kb.feedback_thanks": "ご意見ありがとうございます！",
 	"commands.kb.feedback_thanks_body": "あなたのフィードバックは記録されました。",
 	"commands.kb.more_articles": "さらに%d件の記事は表示されていません",
-	"commands.kb.no_articles_found": "記事はつかりませんでした。",
+	"commands.kb.no_articles_found": "記事は見つかりませんでした。",
 	"commands.kb.no_categories": "まだナレッジベースのカテゴリが設定されていません。",
 	"commands.kb.no_description": "説明なし",
 	"commands.kb.read": "読む",
