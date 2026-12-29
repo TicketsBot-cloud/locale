@@ -20,7 +20,7 @@
 	"commands.kb.more_articles": "%d aur articles show nahi kiye gaye hai",
 	"commands.kb.no_articles_found": "Koi article nahi mila.",
 	"commands.kb.no_categories": "Abhi tak koi knowledge base categories setup nahi hui hai.",
-	"commands.kb.no_description": "Koi description",
+	"commands.kb.no_description": "Koi description nahi hai",
 	"commands.kb.read": "Padhein",
 	"commands.kb.search_results": "Khoj ke parinaam",
 	"commands.kb.select_category": "Ek Category select kare",
