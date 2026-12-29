@@ -75,7 +75,7 @@
 	"help.kb": "Vyhľadáva a prechádza znalostnú databázu",
 	"help.kb.browse": "Prechádza články znalostnej databázy podľa kategórie",
 	"help.kb.search": "Vyhľadáva články v znalostnej databáze",
-	"help.kb.send": "Zdieľať článok zo znalostnej databázy v kanáli",
+	"help.kb.send": "Zdieľa článok zo znalostnej databázy v kanáli",
 	"help.language": "Zmena jazyka, ktorý bot používa",
 	"help.managetags": "Pridávanie, odstraňovanie alebo zoznam značiek",
 	"help.open": "Otvorí nový ticket",
