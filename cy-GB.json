@@ -206,7 +206,7 @@
 			"placeholder": "Rheswm dros gau'r tocyn, e.e. \"Wedi'i ddatrys\"",
 			"not_predefined": "Dewiswch un o'r rhesymau sydd wedi'u gosod ymlaen llaw dros gau'r tocyn",
 			"missing": "Dewiswch rheswm neu nodwch eich rheswm eich hun",
-			"custom": "Custom Reason",
+			"custom": "Rheswm eich hun",
 			"custom_description": "Dim ond os nad oes rheswm wedi'i dewis uchod y defnyddir hwn"
 		},
 		"success": "Cafodd y tocyn ei gau gan <@%d>",
@@ -230,7 +230,7 @@
 			"success": "Mae'r tocyn hwn wedi'i newid i banel `%s` gan <@%d>",
 			"non_thread_to_thread": "Ni allwch newid i banel sy’n defnyddio edafedd os nad yw’r tocyn mewn edefyn",
 			"claimer_no_access_title": "Methu newid panel",
-			"claimer_no_access": "The ticket claimer (<@%d>) does not have access to the selected panel.",
+			"claimer_no_access": "Nid oes gan y sawl sydd wedi hawlio'r tocyn (<@%d>) fynediad at y panel a ddewiswyd.",
 			"auto_unclaimed": "Mae'r tocyn bellach ar y panel `%s`. Fe'i symudwyd gan <@%d>.\n\nMae'r tocyn wedi'i ryddhau'n awtomatig gan nad oes gan <@%d> fynediad at y panel newydd."
 		},
 		"blacklist": {
@@ -365,11 +365,11 @@
 			"description": "Gallwch olygu gwahanol osodiadau'r tocyn hwn isod.",
 			"labels": {
 				"title": "Golygu Labeli",
-				"description": "Edit the labels assigned to this ticket",
+				"description": "Golygu'r labeli sydd wedi'u neilltuo i'r tocyn hwn",
 				"update_modal": {
 					"title": "Diweddaru labeli'r tocyn",
 					"select_menu_title": "Labeli",
-					"success": "Ticket labels have been successfully updated to: %s"
+					"success": "Dyma labeli newydd y tocyn: %s"
 				},
 				"none_configured": "No labels have been configured for this server. You can create labels in the [dashboard](%s)."
 			}
