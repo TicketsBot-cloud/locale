@@ -97,10 +97,10 @@
 	"help.viewstaff": "Llista els membres i rols de l'equip",
 	"help.vote": "Proporciona un enllaç per votar i tenir Premium gratis",
 	"help.gdpr": "Gestionar les teves peticions de dades GDPR",
-	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
-	"help.gdpr.export": "Export the data we hold about you or your servers",
-	"help.gdpr.export.server": "Export the data we hold for a server you own",
-	"help.gdpr.export.personal": "Export the personal data we hold about you",
+	"help.gdpr.delete": "Eliminar les transcripcions dels teus servidors o fer anònims els teus missatges",
+	"help.gdpr.export": "Exportar les dades que tenim sobre tu o els teus servidors",
+	"help.gdpr.export.server": "Exportar les dades que tenim d'un servidor teu",
+	"help.gdpr.export.personal": "Exportar les dades personals que tenim sobre tu",
 	"open.success": "S'ha obert un nou tiquet: %s",
 	"open.outside_support_hours": {
 		"title": "Actualment, aquest panell està tancat",
@@ -431,8 +431,8 @@
 		"section": {
 			"transcript": "### **Opcions d'Eliminar Transcripcions**\n-# _Elimina transcripcions dels servidors que posseeixis_",
 			"message": "### **Opcions de Missatges Anònims**\n-# _Fes anònims els missatges de les transcripcions dels servidors seleccionats_",
-			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
+			"export_guild": "### **Exportació de Dades de Servidor**\n-# _Exportar les dades que tenim dels teus servidors (Article 15 del RGPD, Dret d'Accés)_",
+			"export_user": "### **Exportació de Dades Personals**\n-# _Exportar les dades que tenim sobre tu (Article 15 del RGPD, Dret d'Accés)_"
 		},
 		"warning": "### **Informació Important**\n* L'eliminació és **permanent** i no es pot desfer\n* Només pots eliminar transcripcions dels servidors que **tu** posseeixis\n* Només els **teus** missatges poden ser convertits a anònims a les transcripcions\n* La petició pot trigar fins a **30 dies** a completar-se\n* La teva petició serà processada segons una **cua**",
 		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
