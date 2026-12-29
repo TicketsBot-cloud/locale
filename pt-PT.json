@@ -1,7 +1,7 @@
 {
 	"commands.about": "Tickets é um bot de tickets e suporte fácil de utilizar e altamente configurável.\\nServidor de apoio: %s\\n Comandos: Escreve `%s`\\nComeça por executar `%s`",
 	"commands.add.no_members": "Tu precisas de mencionar membros para adicionar ao bilhete",
-	"commands.add.no_permission": "Não tens permissões para adicionar pessoa(s) a este ticket",
+	"commands.add.no_permission": "Não tens permissões para adicionar pessoa(s) a este bilhete",
 	"commands.add.no_everyone": "Tu não podes adicionar o cargo '@everyone' a um bilhete",
 	"commands.addadmin.no_members": "Tu precisas de mencionar um utilizador ou nomear um cargo para lhe concederes privilégios de administrador",
 	"commands.addadmin.owner": "O dono do servidor já é um administrador",
