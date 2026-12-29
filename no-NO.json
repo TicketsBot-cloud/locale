@@ -104,7 +104,7 @@
 	"open.success": "Åpnet en ny støtteforespursel: %s",
 	"open.outside_support_hours": {
 		"title": "Dette panelet er for øyeblikket stengt",
-		"message": "Prøv igjen i løpet av supportenes åpningstider."
+		"message": "Prøv igjen i løpet av supportens åpningstider."
 	},
 	"setup.auto.category.failure": "Jeg mangler tillatelsen `Administrer kanaler`",
 	"setup.auto.category.success": "Opprett ticket kategori",
@@ -674,7 +674,7 @@
 		"unknown_message": "Meldingen du prøver å samhandle med er slettet.\n\nPrøv å gjøre det på nytt med en annen melding.",
 		"unknown_user": "brukeren ble ikke funnet.",
 		"unknown_role": "Rollen som kreves for denne handlingen finnes ikke lenger.\n\nBe en serveradministrator om å besøke [dashboard](%s) og konfigurere rolleinnstillingene på nytt.",
-		"unknown_category": "Fant ikke en nødvendig kategori: den må ha blitt slettet.\n\nBe en server administrator om å gå til [dashboard](%s) og tilordne en gyldig kanalkategori til dette billettpanelet.",
+		"unknown_category": "Fant ikke en nødvendig kategori: den må ha blitt slettet.\n\nBe en serveradministrator om å gå til [dashboard](%s) og tilordne en gyldig kanalkategori til dette billettpanelet.",
 		"unknown_interaction": "Denne interaksjonen er utløpt.\n\nVennligst prøv å utføre handlingen på nytt.",
 		"max_webhooks": "Serveren har nådd maksimalt antall webhooks.\n\nBe en serveradministrator om å fjerne noen ubrukte webhooks og prøv på nytt.",
 		"max_channels": "Billettinnlegget ditt kunne ikke åpnes fordi denne serveren har nådd Discords kanalgrense (500).\n\nBe en server administrator om å stenge noen billettinnlegg eller slette noen ubrukte kanaler før du åpner en ny billett.",
