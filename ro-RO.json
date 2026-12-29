@@ -1,5 +1,5 @@
 {
-	"commands.about": "Tickets este un bot pentru tichete și suport, ușor de folosit și foarte ușor de configurat.\\nServerul pentru suport: %s\\nComenzi: Tastează `%s`\\nÎncepe prin a rula `%s`",
+	"commands.about": "Tickets este un bot pentru tichete și suport, ușor de folosit și foarte configurabil.\\nServerul de suport: %s\\nComenzi: Tastează `%s`\\nÎncepe prin a rula `%s`",
 	"commands.add.no_members": "Trebuie să menționezi membri pentru a-i adăuga în tichet",
 	"commands.add.no_permission": "Nu ai permisiunea de a adăuga persoane în acest tichet",
 	"commands.add.no_everyone": "You cannot add the `@everyone` role to a ticket",
@@ -88,20 +88,20 @@
 	"help.setup": "Îți permite să configurezi cu ușurință botul",
 	"help.stats": "Îți afișează statistici despre utilizatori, stafful de suport și server",
 	"help.statsserver": "Îți afișează statistici despre server",
-	"help.tag": "Trimite un fragment de mesaje",
+	"help.tag": "Trimite un fragment de mesaj",
 	"help.tagdelete": "Șterge un tag",
 	"help.taggadd": "Adaugă un nou tag",
 	"help.taglist": "Listează toate tagurile",
 	"help.transfer": "Transferă un tichet revendicat unui alt utilizator",
 	"help.unclaim": "Elimină revendicarea de pe tichetul actual",
 	"help.viewstaff": "Listează membrii staffului și rolurile",
-	"help.vote": "Îți dă un link pentru a vota gratuit pentru premium gratuit",
+	"help.vote": "Îți dă un link pentru a vota pentru premium gratuit",
 	"help.gdpr": "Manage your GDPR data requests",
 	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
 	"help.gdpr.export": "Export the data we hold about you or your servers",
 	"help.gdpr.export.server": "Export the data we hold for a server you own",
 	"help.gdpr.export.personal": "Export the personal data we hold about you",
-	"open.success": "A deschis un nou tichet: %s",
+	"open.success": "A fost deschis un nou tichet: %s",
 	"open.outside_support_hours": {
 		"title": "This panel is currently closed",
 		"message": "Please try again during our support hours."
@@ -109,7 +109,7 @@
 	"setup.auto.category.failure": "Îmi lipsește permisiunea `Manage Channels`",
 	"setup.auto.category.success": "Categoria de tichete a fost creată",
 	"setup.auto.completed": "Configurare finalizată! Dă click [aici](%s) pentru a configura un panou de reacție și adaugă rolurile <@&%d> și <@&%d> membrilor staffului tău",
-	"setup.auto.roles.failure": "Îmi lipsește permisiunea `Manage Channels`",
+	"setup.auto.roles.failure": "Îmi lipsește permisiunea `Manage Roles`",
 	"setup.auto.roles.success": "Rolurile `Tickets Admin` și `Tickets Support` au fost create",
 	"setup.auto.transcript.failure": "Îmi lipsește permisiunea `Manage Channels`",
 	"setup.auto.transcript.success": "Canalul <#%d> a fost creat",
@@ -143,7 +143,7 @@
 	"commands.tag.generic": "Tag",
 	"commands.tags.delete.success": "Tagul `%s` a fost șters",
 	"generic.ticket": "Tichet",
-	"generic.title.premium_only": "Comandă doar Premium",
+	"generic.title.premium_only": "Comandă doar pentru Premium",
 	"generic.admin": "Admin",
 	"commands.tags.create.success": "Tag creat - îl poți folosi rulând `%s`",
 	"generic.title.about": "Despre",
@@ -181,7 +181,7 @@
 	"generic.title.close_request": "Cerere de închidere",
 	"commands.close_request.accept": "Acceptă și închide",
 	"commands.close_request.deny": "Refuză și ține deschis",
-	"commands.premium.success": "Premium a fost activat pentru **%d** zile",
+	"commands.premium.success": "Premium a fost activat. Număr de zile: **%d**",
 	"generic.title.claimed": "Tichet revendicat",
 	"generic.title.unclaimed": "Tichet nerevendicat",
 	"generic.title.add": "Adaugă",
@@ -221,7 +221,7 @@
 		"open": {
 			"disabled": "Comanda `%s` este dezactivată în acest server: te rugăm să folosești un panou de tichete pentru a deschide un tichet",
 			"threads": {
-				"cant_see_parent_channel": "Nu s-a putut adăuga <@%d> în tichet: Asigură-te că au permisiunea de a vedea canalul părinte al threadului (<#%d>)",
+				"cant_see_parent_channel": "Nu s-a putut adăuga <@%d> în tichet: Asigură-te că are permisiunea de a vedea canalul părinte al threadului (<#%d>)",
 				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
 			}
 		},
@@ -251,7 +251,7 @@
 			"content": "Dă click pe butonul de mai jos pentru a sări în partea de sus a tichetului"
 		},
 		"addsupport": {
-			"confirm": "Te rugăm să confirmi că vrei să adaugi pe %s în echipa implicită a reprezentaților de suport",
+			"confirm": "Te rugăm să confirmi că vrei să adaugi pe %s în echipa implicită a reprezentanților de suport",
 			"everyone": "Nu poți adăuga rolul `@everyone` ca staff"
 		},
 		"addadmin": {
@@ -300,7 +300,7 @@
 			"use_key_anyway": "Folosește cheia premium oricum",
 			"already_purchased_title": "Ai achiziționat deja premium?",
 			"already_purchased_description": "Dacă ai achiziționat deja premium, selectează metoda de plată din lista derulantă pentru a începe",
-			"giveaway_key": "Cheie la giveaway",
+			"giveaway_key": "Cheie de la giveaway",
 			"selector": {
 				"description": "Selectează metoda pe care ai folosit-o pentru a obține premium",
 				"key": {
@@ -315,7 +315,7 @@
 			},
 			"about": "Premium îți oferă acces la mai multe panouri, statistici, un bot personalizat și multe altele! Vizitează-ne [site-ul web](%s) pentru a afla mai multe.",
 			"already_activated": "Vești bune! Premium este deja activ pe acest server.",
-			"already_activated_whitelabel": "Vești bune! Premium este deja activ pe acest server.\n\nPentru ajutor privind începerea folosirii whitelabelului, citește-ne [ghidul de configurare pentru whitelabel](%s).",
+			"already_activated_whitelabel": "Vești bune! Premium este deja activ pe acest server.\n\nPentru ajutor privind începerea folosirii whitelabelului, citește [ghidul nostru de configurare pentru whitelabel](%s).",
 			"discord": {
 				"no_subscription": "Premium can be purchased within Discord directly. Click the button below this message to open the subscription management page.\r\n\r\nOne purchased, please allow up to 5 minutes for the subscription to be detected."
 			},
@@ -410,7 +410,7 @@
 			"closed_ticket": "Acest tichet a fost deja închis",
 			"no_permission": "Nu ai permisiunea de a vedea acest tip de tichet",
 			"already_joined": "Te-ai alăturat deja acestui tichet (<#%d>)",
-			"success": "Te-a adăugat în tichetul: <#%d>"
+			"success": "Ai fost adăugat în tichetul: <#%d>"
 		}
 	},
 	"open": {
@@ -418,7 +418,7 @@
 		"panel_force_disabled": "Acest panou a fost dezactivat. Te rugăm să ceri unui admin al serverului să reactiveze premium și să ruleze %s pentru a reactiva acest panou.",
 		"panel_disabled": "Adminii serverului au dezactivat deschiderea acestui tip de tichet",
 		"acl": {
-			"no_allow_rules": "Accesul la acest tip de tichet a fost dezactivat pentru toate rolurile",
+			"no_allow_rules": "Deschiderea acestui tip de tichet a fost dezactivată pentru toate rolurile",
 			"deny_listed": "Nu poți deschide acest tip de tichet deoarece ai rolul <@&%d>",
 			"not_allow_listed": {
 				"multiple": "Ai nevoie de unul dintre următoarele roluri pentru a deschide acest tip de tichet: %s",
