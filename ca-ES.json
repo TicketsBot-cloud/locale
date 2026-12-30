@@ -435,15 +435,15 @@
 			"export_user": "### **Exportació de Dades Personals**\n-# _Exportar les dades que tenim sobre tu (Article 15 del RGPD, Dret d'Accés)_"
 		},
 		"warning": "### **Informació Important**\n* L'eliminació és **permanent** i no es pot desfer\n* Només pots eliminar transcripcions dels servidors que **tu** posseeixis\n* Només els **teus** missatges poden ser convertits a anònims a les transcripcions\n* La petició pot trigar fins a **30 dies** a completar-se\n* La teva petició serà processada segons una **cua**",
-		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
+		"export_info": "### **Informació Important**\n* **Totes les dades** cobreix totes les categories, incloent totes les transcripcions\n* **Dades específiques** et permet triar categories i, opcionalment, tiquets específics\n* Les transcripcions d'una exportació personal només inclouen els teus propis missatges\n* La teva petició serà processada segons la **cua**\n* Pots fer una petició de cada tipus cada **24 hores**\n* Quan estigui a punt, podràs descarregar-la del tauler durant **30 dies**",
 		"resources": "### **Recursos**\n[Què és GDPR?](%s)\n[Dret de Supressió](%s)\n[Dret d'Accés](%s)",
 		"button": {
 			"all_transcripts": "Totes les transcripcions dels servidors",
 			"specific_transcripts": "Transcripcions específiques",
 			"all_messages": "Tots els teus missatges en servidors",
 			"specific_messages": "Els teus missatges de tiquets específics",
-			"export_all": "All data",
-			"export_specific": "Specific data"
+			"export_all": "Totes les dades",
+			"export_specific": "Dades específiques"
 		},
 		"language_option": "Idioma",
 		"modal": {
@@ -451,9 +451,9 @@
 			"specific_transcripts": "Eliminar Transcripcions Específiques",
 			"all_messages": "Fer Anònims els Teus Missatges als Servidors",
 			"specific_messages": "Fer Anònims els Teus Missatges a Servidors Específics",
-			"export_guild": "Export All Server Data",
-			"export_guild_specific": "Export Specific Server Data",
-			"export_user_specific": "Export Specific Personal Data",
+			"export_guild": "Exportar Totes les Dades del Servidor",
+			"export_guild_specific": "Exportar Dades Específiques del Servidor",
+			"export_user_specific": "Exportar Dades Personals Específiques",
 			"select_server": "Seleccionar un servidor",
 			"select_servers": "Seleccionar un o més servidors",
 			"server_id": {
@@ -471,116 +471,116 @@
 				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
 			},
 			"categories": {
-				"label": "Data to export",
-				"placeholder": "Select one or more categories"
+				"label": "Dades a exportar",
+				"placeholder": "Selecciona una o més categories"
 			}
 		},
 		"category": {
 			"guild": {
 				"settings": {
-					"name": "Settings",
+					"name": "Configuració",
 					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
 				},
 				"panels": {
-					"name": "Panels",
-					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+					"name": "Panells",
+					"description": "Panells amb els seus missatges de benvinguda, mencions, equips, regles d'accés i motius de tancament"
 				},
 				"support_hours": {
-					"name": "Support hours",
-					"description": "Support hours set on your panels"
+					"name": "Horari de Suport",
+					"description": "Hores de suport establertes als teus panells"
 				},
 				"multi_panels": {
-					"name": "Multi-panels",
-					"description": "Multi-panels and the panels they contain"
+					"name": "Multi-panells",
+					"description": "Multi-panells i panells que contenen"
 				},
 				"forms": {
-					"name": "Forms",
+					"name": "Formularis",
 					"description": "Forms with their inputs and API settings (secret header values are withheld)"
 				},
 				"tags": {
-					"name": "Tags",
-					"description": "Tags and their content"
+					"name": "Etiquetes",
+					"description": "Etiquetes i el seu contingut"
 				},
 				"staff": {
-					"name": "Staff",
-					"description": "Support teams, staff permissions and on-call members"
+					"name": "Personal",
+					"description": "Equip de suport, permisos del personal i membres disponibles"
 				},
 				"blacklist": {
-					"name": "Blacklist",
-					"description": "Users and roles blacklisted in the server"
+					"name": "Llista negra",
+					"description": "Usuaris i rols a la llista negra del servidor"
 				},
 				"knowledge_base": {
-					"name": "Knowledge base",
-					"description": "Knowledge base settings, categories, articles and article feedback"
+					"name": "Base de coneixements",
+					"description": "Configuració de base de coneixements, categories, articles i valoracions d'articles"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Integrations enabled in the server (secret values are withheld)"
+					"name": "Integracions",
+					"description": "Integracions activades a aquest servidor (els valors secrets estan ocults)"
 				},
 				"tickets": {
-					"name": "Tickets",
+					"name": "Tiquets",
 					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Transcripts of closed tickets"
+					"name": "Transcripcions",
+					"description": "Transcripcions de tiquets tancats"
 				},
 				"audit_log": {
 					"name": "Audit log",
-					"description": "The server's dashboard audit log"
+					"description": "Registre d'auditoria del tauler del servidor"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings submitted from this server"
+					"name": "Galeria",
+					"description": "Llistats de galeria enviats des d'aquest servidor"
 				}
 			},
 			"user": {
 				"settings": {
-					"name": "Settings",
+					"name": "Configuració",
 					"description": "Your notification preferences and email address"
 				},
 				"account": {
-					"name": "Account",
+					"name": "Compte",
 					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
 				},
 				"notifications": {
-					"name": "Notifications",
+					"name": "Notificacions",
 					"description": "Notifications sent to you on the dashboard"
 				},
 				"tickets": {
-					"name": "Tickets",
+					"name": "Tiquets",
 					"description": "Records of tickets you opened or took part in, with their close reasons"
 				},
 				"staff_activity": {
-					"name": "Staff activity",
+					"name": "Activitat del personal",
 					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
 				},
 				"premium": {
-					"name": "Premium",
-					"description": "Your premium purchases, keys, entitlements and votes"
+					"name": "Prèmium",
+					"description": "Les teves compres prèmium, claus, drets i vots"
 				},
 				"affiliate": {
-					"name": "Affiliate",
+					"name": "Afiliació",
 					"description": "Your affiliate code and referrals"
 				},
 				"whitelabel": {
-					"name": "Whitelabel",
-					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+					"name": "Marca blanca",
+					"description": "El teu bot de marca blanca, els seus servidors, estat i errors (token del bot ocultat)"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Custom integrations you created (secret values are withheld)"
+					"name": "Integracions",
+					"description": "Integracions personalitzades que has creat (valors secrets ocultats)"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings you submitted"
+					"name": "Galeria",
+					"description": "Llistats de galeria que has enviat"
 				},
 				"feedback": {
-					"name": "Feedback",
+					"name": "Comentaris",
 					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
 				},
 				"blacklists": {
-					"name": "Blacklists",
+					"name": "Llistes negres",
 					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
 				},
 				"audit_log": {
