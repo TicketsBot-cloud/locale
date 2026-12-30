@@ -28,7 +28,7 @@
 	"commands.kb.suggest_title": "Das könnte Dir helfen",
 	"commands.language.invalid": "Du musst einen Sprachcode oder eine Flagge angeben. Verfügbare Sprachen:\\n%s",
 	"commands.open.ticket_limit": "Du kannst nur %d %s gleichzeitig geöffnet haben",
-	"commands.open.too_many_tickets": "Es existieren zu viele Tickets in der Ticket-Kategorie. Bitte einen Administrator, einige Tickets zu schließen, sie in eine andere Kategorie zu verschieben, oder eine Überlauf-Kategorie zu erstellen.\n\n50 Kanäle pro Kategorie sind ein Limit, das **von Discord erzwungen wird**.",
+	"commands.open.too_many_tickets": "Es existieren zu viele Tickets in der Ticket-Kategorie. Bitte einen Administrator, einige Tickets zu schließen, sie in eine andere Kategorie zu verschieben oder eine Überlauf-Kategorie zu erstellen.\n\n50 Kanäle pro Kategorie sind ein Limit, das **von Discord erzwungen wird**.",
 	"commands.panel": "Besuche <%s>, um ein Panel zu konfigurieren",
 	"commands.premium": "Du kannst ein Premium-Abonnement auf <%s> kaufen.\\nPremium gibt Dir viele Vorteile, hier ein paar Beispiele:\\n```diff\\n+ Unbegrenzt viele Ticket-Panels erstellen\\n+ Bot-Name, Avatar und Status anpassen (Whitelabel)\\n+ Detaillierte Statistiken über den Server, die Benutzer und die Support-Teammitglieder\\n+ Kein Branding am Ende von Nachrichten\\n+ Unterstütze die Entwicklung und hilf mir, die Serverkosten zu decken\\n```\\n\\nAls Alternative kannst Du auf <%s> abstimmen, um Premium für 24 Stunden gratis zu erhalten",
 	"commands.premium.invalid_key": "Ungültiger Schlüssel. Stelle sicher, dass Du den Schlüssel richtig kopiert hast.",
