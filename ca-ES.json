@@ -581,23 +581,23 @@
 				},
 				"blacklists": {
 					"name": "Llistes negres",
-					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+					"description": "Entrades de llista negra sobre tu o servidors teus (motius ocults)"
 				},
 				"audit_log": {
 					"name": "Audit log",
-					"description": "Changes you made on the dashboard"
+					"description": "Canvis que has fet al tauler"
 				},
 				"gdpr_requests": {
-					"name": "GDPR requests",
-					"description": "Your previous GDPR requests and their status"
+					"name": "Peticions RGPD",
+					"description": "Les teves peticions RGPD anteriors i el seu estat"
 				},
 				"discord_data": {
-					"name": "Discord data",
+					"name": "Dades de Discord",
 					"description": "Your Discord profile and server member data from our cache"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Your own messages in ticket transcripts"
+					"name": "Transcripcions",
+					"description": "Els teus propis missatges en transcripcions de tiquet"
 				}
 			}
 		},
@@ -609,13 +609,13 @@
 			"all_messages": "**Tipus de petició:** Fer anònims tots els teus missatges del servidor seleccionat\n**Servidor:** %s",
 			"all_messages_multi": "**Tipus de petició:** Fer anònims tots els teus missatges dels servidors seleccionats\n**Servidors:**\n* %s",
 			"specific_messages": "**Tipus de petició:** Fer anònims els teus missatges de tiquets específics\n**Servidor:** %s\n**IDs de tiquet:** %s",
-			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
-			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
-			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
+			"export_guild": "**Tipus de petició:** Exportar dades d'un dels teus servidors\n**Servidor:** %s\n**Dades:**\n* %s",
+			"export_guild_multi": "**Tipus de petició:** Exportar dades dels teus servidors\n**Servidors:**\n* %s\n**Dades:**\n* %s",
+			"export_user": "**Tipus de petició:** Exportar les teves dades personals\n**Dades:**\n* %s",
 			"transcripts_all": "%s (all)",
-			"transcripts_specific": "%s (only tickets %s from %s)",
-			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
-			"export_button": "Export Data",
+			"transcripts_specific": "%s (només tiquets %s de %s)",
+			"export_download": "\n\nQuan la teva exportació estigui a punt, la podràs descarregar del teu tauler durant 30 dies.",
+			"export_button": "Exportar Dades",
 			"warning": "\n\n⚠️ **Avís:** Aquesta acció és permanent i no es pot desfer.\n\nEntens i acceptes que aquesta acció és permanent?",
 			"button": "Confirmar - Ho entenc"
 		},
@@ -637,12 +637,12 @@
 			"all_messages": "**Tipus de petició:** Fer anònims tots els teus missatges del servidor\n**Servidor:** %s\n**Missatges fets Anònims:** %d",
 			"all_messages_multi": "**Tipus de petició:** Fer anònims tots els teus missatges en servidors\n**Servidors:**\n* %s\n**Missatges fets Anònims:** %d",
 			"specific_messages": "**Tipus de petició:** Fer anònims els teus missatges de tiquets concrets\n**Servidor:** %s\n**Missatges fets Anònims:** %d",
-			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
-			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
-			"export_user": "**Request Type:** Personal data export",
-			"export_ready": "\n\nYour export is ready. You can download it from the dashboard for 30 days.",
+			"export_guild": "**Tipus de petició:** Exportar dades del servidor\n**Servidor:** %s",
+			"export_guild_multi": "**Tipus de petició:** Exportar dades dels servidors\n**Servidors:**\n* %s",
+			"export_user": "**Tipus de petició:** Exportar dades personals",
+			"export_ready": "\n\nLa teva exportació està a punt. La pots descarregar del teu tauler durant 30 dies.",
 			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
-			"download_button": "Download",
+			"download_button": "Descarregar",
 			"error": "\n\n**⚠️ Error:** %s"
 		},
 		"followup": {
@@ -652,14 +652,14 @@
 		},
 		"error": {
 			"no_servers": "No s'han trobat servidors dels quals tinguis propietat i tingui transcripcions.",
-			"no_owned_servers": "No servers found where you are the owner.",
+			"no_owned_servers": "No s'ha trobat cap servidor de la teva propietat.",
 			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
 			"invalid_server_id": "ID de servidor no vàlid.",
 			"invalid_ticket_ids": "ID de tiquet no vàlid. Si us plau, indiqueu els ID's numèrics dels tiquets separats per comes (p.ex., 123, 456, 789).",
 			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
-			"ticket_ids_need_transcripts": "Ticket IDs can only be used when **Transcripts** is one of the selected categories.",
-			"server_and_ticket_ids": "Select a server and enter ticket IDs together, or leave both empty to export all of your transcripts.",
-			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
+			"ticket_ids_need_transcripts": "Només es poden utilitzar IDs de tiquets quan una de les categories seleccionades és **Transcripcions**.",
+			"server_and_ticket_ids": "Selecciona un servidor i entra els IDs dels tiquets de forma conjunta, o deixa tots dos en blanc per exportar totes les teves transcripcions.",
+			"not_owner_servers": "Has de tenir propietat de tots els servidors triats. No tens propietat de: %s",
 			"queue_failed": "No s'ha pogut posar la petició RGPD en cua. Si us plau, torna-ho a provar més tard.",
 			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
 			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
