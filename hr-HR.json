@@ -602,7 +602,7 @@
 			}
 		},
 		"confirm": {
-			"title": "GDPR Confirmation Required",
+			"title": "Potvrdite GDPR zahtjev",
 			"all_transcripts": "**Vrsta zahtjeva:** Brisanje svih transkripata sa servera čiji ste vlasnik\n**Server:** %s",
 			"all_transcripts_multi": "**Vrsta zahtjeva:** Brisanje svih transkripata sa servera čiji ste vlasnik\n**Serveri:**\n* %s",
 			"specific_transcripts": "**Vrsta zahtjeva:** Brisanje odabranih transkripata sa servera\n**Server:** %s\n**ID-jevi ticketa:** %s",
