@@ -310,7 +310,7 @@
 					"description": "Wähle diese Option, wenn Du Premium über Patreon gekauft hast"
 				},
 				"discord": {
-					"description": "Wähle diese Option, wenn Du Premium im Discord In-App Store gekauft hast"
+					"description": "Wähle diese Option, wenn Du Premium im Discord-In-App-Store gekauft hast"
 				}
 			},
 			"about": "Premium gibt Dir Zugang zu mehr Panels, Statistiken, einem personalisierten Bot und mehr! Besuche unsere [Webseite](%s), um mehr zu erfahren.",
