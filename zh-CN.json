@@ -189,7 +189,7 @@
 	"commands.add.role_thread": "由于 Discord 的限制，无法将身份组添加到子区 (Thread) 工单中",
 	"commands.remove.success": "<@%s> 已从 <#%d> 中移除",
 	"commands.remove.role_thread": "由于 Discord 的限制，无法从子区 (Thread) 工单中移除身份组",
-	"open.ratelimited": "此服务器的工单开启速度过快，请稍后再试",
+	"open.ratelimited": "此服务器内的工单创建速度过快",
 	"open.feature_unavailable": "Ticket creation is temporarily unavailable. Please try again shortly.",
 	"open.panel_cooldown": "您正处于该面板的冷却期内。请在 %s 后重试。",
 	"commands.claim.thread": "由于 Discord 的限制，认领操作暂不支持讨论串",
@@ -227,7 +227,7 @@
 		},
 		"switch_panel": {
 			"invalid_panel": "无效的面板：您必须从下拉列表中选择一个",
-			"success": "这个工单被 <@%[2]d> 切换到 `%[1]s` 面板",
+			"success": "此工单已被 <@%[2]d> 切换到 `%[1]s` 面板",
 			"non_thread_to_thread": "您无法将非子区工单切换到使用子区的面板",
 			"claimer_no_access_title": "面板切换被拦截",
 			"claimer_no_access": "工单认领者 (<@%d>) 无权访问所选面板。",
@@ -297,7 +297,7 @@
 			"no_subscription": "找不到到您的 Discord 账户关联的 Patreon 订阅。请确保您[已将您的 Patreon 和 Discord 账户关联好](%s)，并再等10分钟。",
 			"open_form": "打开表格",
 			"open_form_description": "按下面的按钮重新打开表格",
-			"use_key_anyway": "仍然使用密钥激活",
+			"use_key_anyway": "仍然使用高级订阅密钥",
 			"already_purchased_title": "已经购买高级订阅？",
 			"already_purchased_description": "如果您已经购买了高级订阅，请从下拉菜单中选择付款方式开始使用",
 			"giveaway_key": "赠品密钥",
@@ -313,7 +313,7 @@
 					"description": "如果您是在 Discord 应用商店购买的，请选择此项"
 				}
 			},
-			"about": "高级订阅可让您访问更多面板、详细统计和自定义机器人功能！访问我们的 [官网](%s) 了解详情。",
+			"about": "高级订阅可以让您访问更多的面板、统计、自定义机器人等！访问我们的 [官网](%s) 来了解更多信息。",
 			"already_activated": "好消息！高级订阅已经在此服务器上激活。",
 			"already_activated_whitelabel": "好消息！此服务器已激活高级订阅。\n\n如需开始自定义机器人，请参阅 [配置指南](%s)。",
 			"discord": {
