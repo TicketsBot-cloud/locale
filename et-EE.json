@@ -185,7 +185,7 @@
 	"generic.title.claimed": "Võetud Abipilet",
 	"generic.title.unclaimed": "Vaba Abipilet",
 	"generic.title.add": "Lisa",
-	"commands.add.success": "<@%s> on lisatud <#%d>",
+	"commands.add.success": "<@%s> on lisatud <#%d>'sse",
 	"commands.add.role_thread": "Discordi tehniliste piirangute tõttu, ei ole võimalik rolle lõimipiletitele lisada",
 	"commands.remove.success": "<@%s> on eemaldatud <#%d>-st",
 	"commands.remove.role_thread": "Discordi tehniliste piirangute tõttu, ei ole võimalik rolle lõimepiletitest eemaldada",
