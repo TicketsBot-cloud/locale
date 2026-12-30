@@ -111,11 +111,11 @@
 	"setup.auto.completed": "Installation terminée ! Cliquez [ici](%s) pour configurer un panneau de réaction et ajoutez les rôles <@&%d> et <@&%d> aux membres de votre équipe d'assistance",
 	"setup.auto.roles.failure": "Il me manque la permission `Gérer les rôles`",
 	"setup.auto.roles.success": "Rôles `Tickets Admin` et `Tickets Support` créés",
-	"setup.auto.transcript.failure": "Il me manque la permission `Gérer Les Salons`",
+	"setup.auto.transcript.failure": "Il me manque la permission `Gérer les salons`",
 	"setup.auto.transcript.success": "Salon <#%d> créé",
 	"setup.ticket_limit.success": "La limite de tickets a été mise à jour et passe à `%d`",
 	"setup.transcript.invalid": "Vous devez mentionner un salon valide du serveur (par exemple <#%d>)\\n**Exemple :** `%s`",
-	"setup.transcript.success": "Le salon de retranscriptions des tickets a été changé par <#%d>",
+	"setup.transcript.success": "Le salon de transcriptions des tickets a été changé pour <#%d>",
 	"commands.language.help_wanted": "Vous parlez une autre langue ? Rejoignez notre [serveur d'assistance](%s) si vous souhaitez participer à la traduction du bot dans d'autres langues",
 	"commands.rename.too_long": "Le nom du salon ne peut pas excéder 100 caractères",
 	"commands.autoclose.configure": "Visitez le [tableau de bord](%s) pour modifier les paramètres de fermeture automatique",
@@ -162,9 +162,9 @@
 	"commands.blacklist.add.success": "<@%d> a été ajouté à la liste noire",
 	"commands.blacklist.remove.success": "<@%d> a été retiré de la liste noire",
 	"generic.title.add_admin": "Administrateur ajouté",
-	"generic.title.add_support": "Équipe d'assistance ajoutée",
+	"generic.title.add_support": "Ajouter un représentant de l'équipe d'assistance",
 	"generic.title.remove_admin": "Administrateur supprimé",
-	"generic.title.remove_support": "Équipe d'assistance supprimée",
+	"generic.title.remove_support": "Représentant de l'équipe d'assistance retiré",
 	"commands.addsupport.success": "Représentant de l'équipe d'assistance ajouté avec succès: %s",
 	"generic.title.language": "Langue",
 	"commands.removesupport.success": "Représentant de l'équipe d'assistance supprimé avec succès: %s",
@@ -230,8 +230,8 @@
 			"success": "Ce ticket a été basculé vers le panneau `%s` par <@%d>",
 			"non_thread_to_thread": "Vous ne pouvez pas basculer vers un panneau qui utilise des fils à partir d'un ticket en mode salon",
 			"claimer_no_access_title": "Changement du type de panneau bloqué",
-			"claimer_no_access": "Le réclamant de ce ticket (<@%d>) n'a pas accès au panneau sélectionné.",
-			"auto_unclaimed": "Ce ticket a été basculé vers le panneau `%s` par <@%d>\n\nCe ticket n'est plus automatiquement pris en charge, car <@%d> n'a pas accès au nouveau panneau."
+			"claimer_no_access": "Le membre du staff qui a pris en charge ce ticket (<@%d>) n'a pas accès au panneau sélectionné.",
+			"auto_unclaimed": "Ce ticket a été basculé vers le panneau `%s` par <@%d>.\n\nLa prise en charge du ticket a été automatiquement retirée, car <@%d> n'a pas accès au nouveau panneau."
 		},
 		"blacklist": {
 			"staff": "Les membres du staff ne peuvent pas être ajoutés à la liste noire",
@@ -317,7 +317,7 @@
 			"already_activated": "Bonne nouvelle ! La version Premium est déjà active sur ce serveur.",
 			"already_activated_whitelabel": "Bonne nouvelle ! La version Premium est déjà active sur ce serveur.\n\nPour obtenir de l'aide pour commencer avec whitelabel, lisez [notre guide de configuration whitelabel](%s).",
 			"discord": {
-				"no_subscription": "Vous pouvez acheter Premium directement sur Discord. Appuyez sur le bouton sous ce message pour être redirigé vers la page de gestion des abonnements. \n\nAprès votre achat, s'il-vous-plaît patientez 5 minutes pour compléter la détection de votre abonnement."
+				"no_subscription": "Vous pouvez acheter Premium directement sur Discord. Appuyez sur le bouton sous ce message pour être redirigé vers la page de gestion des abonnements.\n\nAprès votre achat, veuillez patienter jusqu'à 5 minutes, le temps que votre abonnement soit détecté."
 			},
 			"subscription_found_content_modern": "Votre abonnement Patreon a été détecté. Veuillez cliquer sur le bouton \"Ouvrir le sélecteur de serveur\" ci-dessous afin d'ouvrir le tableau de bord pour sélectionner les serveurs auxquels vous souhaitez appliquer votre abonnement Premium.",
 			"open_server_selector": "Ouvrir le sélecteur de serveur"
@@ -451,9 +451,9 @@
 			"specific_transcripts": "Supprimer certaines transcriptions",
 			"all_messages": "Anonymiser vos messages dans des serveurs",
 			"specific_messages": "Anonymiser vos messages dans certains tickets",
-			"export_guild": "Exporter toutes les données du serveur",
+			"export_guild": "Exporter toutes les données des serveurs",
 			"export_guild_specific": "Exporter certaines données d'un serveur",
-			"export_user_specific": "Exporter des données personnelles spécifiques",
+			"export_user_specific": "Exporter certaines données personnelles",
 			"select_server": "Sélectionnez un serveur",
 			"select_servers": "Sélectionnez un ou plusieurs serveurs",
 			"server_id": {
@@ -479,7 +479,7 @@
 			"guild": {
 				"settings": {
 					"name": "Paramètres",
-					"description": "Tickets, prise en charge, couleur et langue, dérogation accordée au staff et configuration guidée"
+					"description": "Tickets, prise en charge, couleur et langue, accès accordé au staff du bot et configuration guidée"
 				},
 				"panels": {
 					"name": "Panneaux",

@@ -1,15 +1,15 @@
 {
-	"commands.about": "Tickets е лесен за използване и високо-функционален бот. \nСъпорт за него може да откриете тук %s\nИзползвайте `%s` за лист с команди\nЗапочнете настройка с `%s`",
+	"commands.about": "Tickets е лесен за използване бот за тикети и поддръжка с много възможности за настройка.\\nСървър за поддръжка: %s\\nИзползвайте `%s` за списък с команди\\nЗапочнете настройката с `%s`",
 	"commands.add.no_members": "Трябва да споменете членовете, които желаете да добавите",
 	"commands.add.no_permission": "Нямате привилегии да добавяте потребители към този тикет",
 	"commands.add.no_everyone": "You cannot add the `@everyone` role to a ticket",
 	"commands.addadmin.no_members": "Трябва да споменете името на потребителя или името на ролята, на която желаете да дадете админ привилегии",
-	"commands.addadmin.owner": "Собственикът вече е админстратор",
+	"commands.addadmin.owner": "Собственикът на сървъра вече е администратор",
 	"commands.addsupport.no_members": "Трябва да споменете потребителя или името на ролята, на която да дадете привилегията \"Съпорт\"",
-	"commands.blacklist.no_members": "Трябва да споменете потребителя, на който желаете да дадете блеклист",
-	"commands.blacklist.self": "Не можете да блеклистнете себе си",
+	"commands.blacklist.no_members": "Трябва да споменете потребителя, когото желаете да добавите в черния списък или да премахнете от него",
+	"commands.blacklist.self": "Не можете да добавите себе си в черния списък",
 	"commands.claim.already_claimed": "This ticket has already been claimed by %s",
-	"commands.claim.success": "Вашият билет ще бъде поет от %s",
+	"commands.claim.success": "Вашият тикет ще бъде поет от %s",
 	"commands.invite": "[Натисни тук](<%s>)",
 	"commands.kb.article_not_found": "That article could not be found.",
 	"commands.kb.back": "Back",
@@ -27,56 +27,56 @@
 	"commands.kb.suggest_footer": "These articles might help before you open a ticket.",
 	"commands.kb.suggest_title": "You Might Find This Helpful",
 	"commands.language.invalid": "You need to specify a language code or flag. Available languages:\\n%s",
-	"commands.open.ticket_limit": "Вие можете да отворите само %d %s тикет наведнъж",
-	"commands.open.too_many_tickets": "Има твърде много тикети в тази категорията. Помолете администратор да затвори няколко или да ги премести в друга категория",
+	"commands.open.ticket_limit": "Вие можете да отворите само %d %s наведнъж",
+	"commands.open.too_many_tickets": "Има твърде много тикети в категорията за тикети. Помолете администратор да затвори няколко, да ги премести в друга категория или да настрои резервна категория.\n\nТова е **ограничение, наложено от Discord**: 50 канала на категория.",
 	"commands.panel": "Посетете <%s>, за да можете да конфигурирате панела",
-	"commands.premium": "Можете да си закупите премиум абонамент от %s\nПремумът Ви дава повече възможности, като: \n- Неограничени тикет панели\n- Възможност да модифицирате името на бота и статуса му (Важи само за Whitelabel) \n- Детайлни статистики за сървъра, потребителите му и елипа му\n- Премахнати имена на бота и икони в съобщенята, които изпраща\n- Подпомагате бъдещото развитие на бота\n\nАко желаете, можете да гласувате за бота на %s за да получите безплатен премум за 24 часа",
-	"commands.premium.invalid_key": "Неправилен бутон, моля уверете се, че е копиран правилно.",
+	"commands.premium": "Можете да си закупите премиум абонамент от <%s>.\\nПремиумът Ви дава много предимства, като:\\n```diff\\n+ Неограничени тикет панели\\n+ Възможност да променяте името, аватара и статуса на бота (whitelabel)\\n+ Подробни статистики за сървъра, потребителите и съпорт екипа\\n+ Без името и логото на бота в долната част на съобщенията\\n+ Подпомагате развитието на бота и плащането на разходите за сървъри\\n```\\n\\nАко желаете, можете вместо това да гласувате на <%s>, за да получите безплатен премиум за 24 часа",
+	"commands.premium.invalid_key": "Невалиден ключ. Моля, уверете се, че сте го копирали правилно.",
 	"commands.remove.no_permission": "Нямате привилегии да премахвате потребители от този тикет",
 	"commands.remove.staff": "Не можете да премахнете член на екипа от тикет",
 	"commands.removeadmin.no_members": "Трябва да споменете потребител или името на ролята, от която желаете да махнете администраторските привилегии",
 	"commands.removeadmin.owner": "Собственикът на сървъра трябва да е администратор",
 	"commands.removeadmin.self": "Не можете да премахнете собствените си привилегии",
 	"commands.removesupport.no_members": "Трябва да споменете потребител или име на роля, на когото желаете да дадете привилегиите за съпорт",
-	"commands.rename.missing_name": "Трябва да поясните новото име за този тикет",
+	"commands.rename.missing_name": "Трябва да посочите ново име за този тикет",
 	"commands.rename.success": "Тикетът беше преименуван на <#%d>",
 	"commands.tags.create.already_exists": "Таг с ИД `%s` вече съществува. Можете да го изтриете, използвайки `%s`",
-	"commands.tags.create.invalid_arguments": "Трябва да поясните ИД на тага и съдържанието му",
+	"commands.tags.create.invalid_arguments": "Трябва да посочите ИД на тага и съдържанието му",
 	"commands.tags.create.too_long": "Таг ИД-то не може да бъде повече от 16 символа",
-	"commands.tags.delete.invalid_arguments": "Трябва да поясните ИД-то на тага, който желаете да изтриете",
+	"commands.tags.delete.invalid_arguments": "Трябва да посочите ИД-то на тага, който желаете да изтриете",
 	"commands.tags.delete.not_exist": "Таг с ИД `%s` не е намерен",
-	"commands.tags.get.invalid_arguments": "Трябва да поясните ИД-то на тага. За съдействие с таговете, посетете <%s>.",
+	"commands.tags.get.invalid_arguments": "Трябва да посочите ИД-то на тага. За съдействие с таговете посетете <%s>.",
 	"commands.tags.get.invalid_tag": "Невалиден таг. За помощ с тагове посетете <%s>.",
-	"commands.tags.list": "Идентификатори за всички тагове: \\n%s\\n За да видите съдържанията в един таг, използвайте `%s`",
+	"commands.tags.list": "Идентификатори на всички тагове: \\n%s\\nЗа да видите съдържанието на таг, използвайте `%s`",
 	"commands.unclaim.not_claimed": "Този тикет не е поет",
-	"commands.unclaim.not_claimer": "Само администраторите или потребителят, поел тикета може да отнеме поемането",
+	"commands.unclaim.not_claimer": "Само администраторите и потребителят, поел тикета, могат да премахнат поемането му",
 	"commands.unclaim.success": "Всички потребители с привилегии съпорт вече могат да отговарят на тикета",
 	"commands.vote": "Click the button below to vote for the bot and receive 24 hours of premium for free.\n\nOnce you have voted, run the %s command again to redeem your vote credits.",
-	"generic.invalid_argument": "Неправилна употреба",
-	"generic.invalid_user": "Не може да се открие споменатия потребител",
+	"generic.invalid_argument": "Невалиден аргумент: вижте начина на употреба",
+	"generic.invalid_user": "Не може да се открие споменатият потребител",
 	"generic.no_permission": "Нямате привилегия за това",
 	"generic.not_ticket": "Това не е тикет канал",
 	"generic.owner_only": "Тази команда е само за собственика на бота",
 	"help.about": "Дава информация за бота",
 	"help.add": "Добавя потребител/и към тикета",
-	"help.addadmin": "Дава админстраторски привилегии на потребител или роля",
+	"help.addadmin": "Дава администраторски привилегии на потребител или роля",
 	"help.addsupport": "Adds a role as a support representative",
 	"help.admin": "Управление на бота",
 	"help.admin.blacklist": "Поставяне на забрана даден сървър да използва бота",
 	"help.admin.debug.server": "Debug a server",
 	"help.admin.generate_premium": "Генерира премиум ключове",
-	"help.admin.unblacklist": "Премахва сървър от листа със забрани",
-	"help.blacklist": "Включване / изкючване на възможността хората да комуникират с бота чрез команди",
+	"help.admin.unblacklist": "Премахва сървър от списъка със забранени сървъри",
+	"help.blacklist": "Включване / изключване на възможността потребители да използват бота",
 	"help.cancel": "Преустановява процеса по настройване",
-	"help.claim": "Добавя един член на екипа към тикета",
+	"help.claim": "Възлага тикета на един член на екипа",
 	"help.close": "Затваря текущия тикет",
-	"help.help": "Показва лист с команди",
-	"help.invite": "Дава инвайт линк за бота",
+	"help.help": "Показва списък с команди",
+	"help.invite": "Дава линк за покана на бота",
 	"help.kb": "Searches and browses the knowledge base",
 	"help.kb.browse": "Browses knowledge base articles by category",
 	"help.kb.search": "Searches the knowledge base for articles",
 	"help.kb.send": "Shares a knowledge base article in the channel",
-	"help.language": "Сменя езика, който бота използва",
+	"help.language": "Сменя езика, който ботът използва",
 	"help.managetags": "Добавя, изтрива или изброява тагове",
 	"help.open": "Отваря нов тикет",
 	"help.panel": "Създава панел за отваряне на тикет само с 1 клик",
@@ -85,10 +85,10 @@
 	"help.removeadmin": "Премахва администраторски привилегии на потребител или роля",
 	"help.removesupport": "Премахва съпорт привилегиите от потребител или роля",
 	"help.rename": "Преименува текущия тикет",
-	"help.setup": "Разрешава Ви лесно да конфигурирате бота",
+	"help.setup": "Позволява Ви лесно да конфигурирате бота",
 	"help.stats": "Показва статистики за потребителите, екипа и сървъра",
 	"help.statsserver": "Показва Ви статистики за сървъра",
-	"help.tag": "Изпраща черново съобщение",
+	"help.tag": "Изпраща предварително подготвено съобщение",
 	"help.tagdelete": "Изтрива таг",
 	"help.taggadd": "Добавя нов таг",
 	"help.taglist": "Изброява всички тагове",
@@ -107,35 +107,35 @@
 		"message": "Please try again during our support hours."
 	},
 	"setup.auto.category.failure": "Нямам привилегия `Manage Channels`",
-	"setup.auto.category.success": "Създадена е катеогрия Билети",
-	"setup.auto.completed": "Сетъп-а е готов! Натисни [тук](%s) to, за да създадеш панел с реакции, и добави <@&%d> и <@&%d> роли за твоя екип",
+	"setup.auto.category.success": "Създадена е категорията Tickets",
+	"setup.auto.completed": "Настройката е готова! Натиснете [тук](%s), за да създадете панел с реакции, и добавете ролите <@&%d> и <@&%d> на членовете на екипа си",
 	"setup.auto.roles.failure": "Нямам привилегия `Manage Roles`",
-	"setup.auto.roles.success": "Направени са Tickets Admin & Tickets Support роли",
+	"setup.auto.roles.success": "Създадени са ролите `Tickets Admin` и `Tickets Support`",
 	"setup.auto.transcript.failure": "Нямам привилегия `Manage Channels`",
 	"setup.auto.transcript.success": "Направен е каналът <#%d>",
-	"setup.ticket_limit.success": "Тикет лимита беше променен на `%d`",
-	"setup.transcript.invalid": "Трябва да споменете валиден канал в сървъра (Пример <#%d>)\nНапример: `%s`",
+	"setup.ticket_limit.success": "Тикет лимитът беше променен на `%d`",
+	"setup.transcript.invalid": "Трябва да споменете валиден канал в сървъра (напр. <#%d>)\\n**Пример:** `%s`",
 	"setup.transcript.success": "Каналът за тикет логове е променен на <#%d>",
-	"commands.language.help_wanted": "Говорите друг език? Може да посетите дискорда ни %s ако имате интерес да помогнете в превода на бота на повече езици",
+	"commands.language.help_wanted": "Говорите друг език? Присъединете се към нашия [сървър за поддръжка](%s), ако имате интерес да помогнете в превода на бота на повече езици",
 	"commands.rename.too_long": "Имената на каналите не трябва да са повече от 100 символа",
-	"commands.autoclose.configure": "Посетете [dashboard](%s), за да промените настройките на автоматичното затваряне",
-	"help.autoclose": "Подобни команди на autoclose",
+	"commands.autoclose.configure": "Посетете [таблото за управление](%s), за да промените настройките на автоматичното затваряне",
+	"help.autoclose": "Команди за автоматично затваряне",
 	"help.autoclose.exclude": "Добавя изключение този тикет да не бъде затварян автоматично",
-	"help.autoclose.configure": "Модифициране на настройките на autoclose",
+	"help.autoclose.configure": "Модифициране на настройките за автоматично затваряне",
 	"commands.autoclose.exclude.success": "Тикетът беше добавен като изключение за автоматичните затваряния",
 	"commands.claim.no_permission": "Само членове на екипа могат да поемат тикети",
-	"commands.open.from": "Този тикет беше отворен от следното съобщение (%s)\n\n<@%d> написа в <#%d>:\n```%s```",
+	"commands.open.from": "Този тикет беше отворен от [това съобщение](%s).\n\n<@%d> написа в <#%d>:\n```%s```",
 	"commands.open.from.moved": "Дискусията беше преместена в тикет (<#%d>)",
-	"help.close_request": "Изпраща съобщение със запитване дали текущия тикет да бъде затворен",
+	"help.close_request": "Изпраща съобщение със запитване към потребителя дали текущият тикет може да бъде затворен",
 	"close.reason_too_long": "Причината не може да е по-дълга от 255 символа",
 	"commands.close_request.success": "Close request was sent successfully",
 	"commands.close_request.close_at": "Automatically closes at",
 	"commands.close_request.intro": "<@%d> has requested to close this ticket.",
 	"commands.close_request.prompt": "Please accept or deny using the buttons below.",
-	"commands.close_request.no_permission": "Само човекът, който е отворил тикета може да отговори на заявката",
+	"commands.close_request.no_permission": "Само човекът, който е отворил тикета, може да отговори на заявката",
 	"commands.close_request.denied": "<@%d> отхвърли заявката за затваряне на тикета",
 	"generic.error": "Грешка",
-	"feedback.disabled": "Този сървър няма функция за изпращане на обратна връзка",
+	"feedback.disabled": "Обратната връзка е изключена в този сървър",
 	"feedback.success": "Вашето мнение е записано, благодарим Ви!",
 	"generic.success": "Успешно",
 	"button.guild_only": "Този бутон трябва да бъде използван в сървъра",
@@ -155,11 +155,11 @@
 	"generic.title.claim": "Поемане на тикет",
 	"generic.title.unclaim": "Unclaim",
 	"generic.title.blacklisted": "Забрана",
-	"generic.title.blacklist": "Постави забрана",
+	"generic.title.blacklist": "Черен списък",
 	"generic.error.blacklisted": "Вие имате поставена забрана в този сървър",
 	"generic.error.guild_blacklisted": "This server is blacklisted from using this bot",
 	"generic.error.user_blacklisted": "You are blacklisted from using this bot",
-	"commands.blacklist.add.success": "<@%d> му беше поставена забрана",
+	"commands.blacklist.add.success": "На <@%d> беше поставена забрана",
 	"commands.blacklist.remove.success": "Забраната на <@%d> беше премахната",
 	"generic.title.add_admin": "Добавяне на администратор",
 	"generic.title.add_support": "Добавяне на съпорт",
@@ -177,39 +177,39 @@
 	"generic.title.remove": "Премахване",
 	"generic.title.help": "Помощ",
 	"generic.title.close_confirmation": "Потвърждение за затваряне на тикет",
-	"close.confirmation": "Моля потвърдете, че желаете да затворите този тикет",
+	"close.confirmation": "Моля, потвърдете, че желаете да затворите този тикет",
 	"generic.title.close_request": "Заявка за затваряне на тикет",
 	"commands.close_request.accept": "Затваряне на тикет",
-	"commands.close_request.deny": "Оставяне на тикет отворен",
+	"commands.close_request.deny": "Оставяне на тикета отворен",
 	"commands.premium.success": "Премиумът е активиран за **%d** дни",
 	"generic.title.claimed": "Поет тикет",
-	"generic.title.unclaimed": "Поемането на тикета е отхвърено",
+	"generic.title.unclaimed": "Поемането на тикета е премахнато",
 	"generic.title.add": "Добавяне",
 	"commands.add.success": "<@%s> has been added to <#%d>",
 	"commands.add.role_thread": "Due to Discord limitations, roles cannot be added to thread tickets",
 	"commands.remove.success": "<@%s> has been removed from <#%d>",
 	"commands.remove.role_thread": "Due to Discord limitations, roles cannot be removed from thread tickets",
-	"open.ratelimited": "Тикетите в този сървър се отварят много бързо, моля изчакайте...",
+	"open.ratelimited": "Тикетите в този сървър се отварят твърде бързо",
 	"open.feature_unavailable": "Ticket creation is temporarily unavailable. Please try again shortly.",
 	"open.panel_cooldown": "You are on cooldown for this panel. Please try again %s.",
-	"commands.claim.thread": "Поради ограничения, claim-ването не се поддържа под-темите",
+	"commands.claim.thread": "Поради ограничения на Discord поемането не се поддържа в темите",
 	"generic.join_support_server": "Присъединете се към сървъра за поддръжка",
 	"commands.open.guild_channel_limit": "Този сървър достигна лимита на Discord от 500 канала",
 	"commands.open.missing_form_answer": "Трябва да отговорите на този въпрос `%s`",
-	"close.no_permission": "Нямате право да затваряте този билет",
+	"close.no_permission": "Нямате право да затваряте този тикет",
 	"": {
 		"generic.title.close_with_reason": "Затвори с причина",
 		"generic.reason": "Причина"
 	},
 	"close": {
 		"reason": {
-			"placeholder": "Причина за затваряне на билета, п.р \"Проблема е решен\"",
+			"placeholder": "Причина за затваряне на тикета, напр. \"Проблемът е решен\"",
 			"not_predefined": "Please choose one of the predefined close reasons",
 			"missing": "Select a reason or enter your own",
 			"custom": "Custom Reason",
 			"custom_description": "Only used if no reason is selected above"
 		},
-		"success": "Билета беше затворен от <@%d>",
+		"success": "Тикетът беше затворен от <@%d>",
 		"rate": {
 			"not_allowed": {
 				"staff": "Не може да оцените този тикет, защото сте представител на екипа в %s",
@@ -219,15 +219,15 @@
 	},
 	"commands": {
 		"open": {
-			"disabled": "Командата `%s` е премахната в този сървър: моля използвайте тикет панел, за да отворите билет",
+			"disabled": "Командата `%s` е изключена в този сървър: моля, използвайте тикет панел, за да отворите тикет",
 			"threads": {
-				"cant_see_parent_channel": "Не мога да добавя <@%d> в билета: моля уверете се, че те имат правата да гледат този канал (<#%d>)",
+				"cant_see_parent_channel": "Не мога да добавя <@%d> в тикета: моля, уверете се, че потребителят има право да вижда основния канал на темата (<#%d>)",
 				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
 			}
 		},
 		"switch_panel": {
-			"invalid_panel": "Невалиден панел: Вие трябва да изберете една от опциите по- долу",
-			"success": "Панела на билета беше преместен в `%s`, от <@%d>",
+			"invalid_panel": "Невалиден панел: Вие трябва да изберете един от падащото меню",
+			"success": "Този тикет беше преместен в панела `%s` от <@%d>",
 			"non_thread_to_thread": "You cannot switch to a panel that uses threads from a non-thread ticket",
 			"claimer_no_access_title": "Panel Switch Blocked",
 			"claimer_no_access": "The ticket claimer (<@%d>) does not have access to the selected panel.",
@@ -237,74 +237,74 @@
 			"staff": "Хората от екипа не могат да бъдат сложени в черния списък",
 			"add_role": {
 				"success": "<@&%d> беше добавен в черния списък",
-				"limit": "Ти достигна лимитът за ролята (%d)"
+				"limit": "Вие достигнахте лимита за роли в черния списък (%d)"
 			},
 			"remove_role": {
 				"success": "<@&%d> has been unblacklisted"
 			},
 			"add": {
-				"limit": "Ти достигна лимитът за добавяне в черния списък хора (%d): вместо това опитай с роля"
+				"limit": "Вие достигнахте лимита за потребители в черния списък (%d): вместо това опитайте с роля"
 			}
 		},
 		"jump_to_top": {
-			"no_welcome_message": "Билета няма съобщение за добре дошли",
-			"content": "Натисни бутона долу, за да достигнеш най-отгоре на билета"
+			"no_welcome_message": "Този тикет няма съобщение за добре дошли",
+			"content": "Натиснете бутона долу, за да отидете най-отгоре в тикета"
 		},
 		"addsupport": {
-			"confirm": "Моля потвърди, че искаш да добавиш %s към нормалния съпорт екип",
+			"confirm": "Моля, потвърдете, че искате да добавите %s към съпорт екипа по подразбиране",
 			"everyone": "Не можеш да добавиш `@everyone` като роля за екип"
 		},
 		"addadmin": {
-			"confirm": "Моля потвърди, това че искаш да добавиш %s като бот администратор "
+			"confirm": "Моля, потвърдете, че искате да добавите %s като администратор на бота"
 		},
 		"tags": {
 			"create": {
-				"limit": "Достигнали сте таг лимитът (%d)"
+				"limit": "Достигнали сте лимита за тагове (%d)"
 			},
 			"get": {
-				"requires_premium": "Премиум е нужен за изпълнение на пресонализирани команди (tag aliases)"
+				"requires_premium": "Премиум е нужен за изпълнение на персонализирани команди (псевдоними на тагове)"
 			}
 		},
 		"language": {
-			"content": "Езиците, които са достъпни и техния напредък в превода са: %s",
-			"success": "Езика на сървъра беше сменен на **%s** (%s)",
+			"content": "Достъпните езици и техният напредък в превода са следните:\n%s",
+			"success": "Езикът на сървъра беше сменен на **%s** (%s)",
 			"select": "Избери език (%c-%c)"
 		},
 		"on_call": {
-			"channel_mode": "`%s` може да се използва само в теми. Посети нашия [docs](%s), за да намериш повече относно темите",
-			"success": "Ти сега говориш ",
-			"remove_success": "Ти вече не говориш"
+			"channel_mode": "`%s` може да се използва само в режим с теми. Посетете нашата [документация](%s), за да научите повече за темите",
+			"success": "Вече сте на разположение",
+			"remove_success": "Вече не сте на разположение"
 		},
 		"reopen": {
-			"not_found": "Билетът не е намерен",
-			"no_permission": "Нямате позволение да отворите наново този билет",
-			"already_open": "Билета вече е отворен ",
+			"not_found": "Тикетът не е намерен",
+			"no_permission": "Нямате позволение да отворите наново този тикет",
+			"already_open": "Този тикет вече е отворен",
 			"not_thread": "Само темите могат да бъдат отворени наново",
-			"thread_deleted": "Билета беше изтрит завинаги ",
+			"thread_deleted": "Тикетът беше изтрит завинаги",
 			"success": "Тикет %d бе отворен наново <#%d>",
-			"in_ticket": "Този билет беше отворен наново от <@%d>"
+			"in_ticket": "Този тикет беше отворен наново от <@%d>"
 		},
 		"premium": {
 			"key": "Ключ",
 			"check_again": "Провери отново ",
 			"subscription_found": "Абонаментът е намерен!",
-			"subscription_found_content": "Ако искаш да сложиш абонаментът ти в този сървър, собственикът на сървъра <(@%d)> трябва да ви направи като администраторен **човек** (роли не се броят) през командата %s.\n\\n\\n Може да се верифицираш, че си добавен като админ от командата  %s.",
+			"subscription_found_content": "За да се приложи абонаментът Ви към този сървър, собственикът на сървъра (<@%d>) трябва да Ви добави като **потребител** администратор (ролите не се броят) чрез командата %s.\\n\\nМожете да проверите дали сте добавен като администратор, като изпълните %s.",
 			"activate_key": "Активирай премиум ключа",
 			"checking": "Проверява се премиум статус...",
-			"please_wait": "Моля изчакайте...",
+			"please_wait": "Моля, изчакайте...",
 			"success_after_check": "Премиум е вече активен за този сървър!",
 			"link_patreon_account": "Свържи Patreon акаунт",
-			"no_subscription": "Не мога да намеря активен Patreon абонамент, свързан с твоя дискорд акаунт. Увери се, че [Си свързал Patreon и дискорд акаунта си]. \n (%s),\nизчакайте 10 минути.",
-			"open_form": "Отворена форма",
-			"open_form_description": "Натисни бутона долу, за да отворите наново формата",
-			"use_key_anyway": "А пак използвай премиум кей",
-			"already_purchased_title": "Вече закупуш премиум?",
-			"already_purchased_description": "Ако вече си закупил премиум, избери метода за плащане чрез долу опциите, за да започнем",
+			"no_subscription": "Не мога да намеря активен Patreon абонамент, свързан с Вашия Discord акаунт. Уверете се, че [сте свързали Patreon и Discord акаунтите си](%s) и сте изчакали още 10 минути.",
+			"open_form": "Отвори формата",
+			"open_form_description": "Натиснете бутона долу, за да отворите наново формата",
+			"use_key_anyway": "Все пак използвай премиум ключ",
+			"already_purchased_title": "Вече сте закупили премиум?",
+			"already_purchased_description": "Ако вече сте закупили премиум, изберете метода на плащане от падащото меню, за да започнете",
 			"giveaway_key": "Ключ за раздаване",
 			"selector": {
 				"description": "Избери кой метод си използвал за премиум",
 				"key": {
-					"description": "Избери тази опция, ако са ги дали ключ за раздаване"
+					"description": "Избери тази опция, ако са ти дали ключ за раздаване"
 				},
 				"patreon": {
 					"description": "Избери тази опция, ако си направил покупката чрез Patreon"
@@ -313,9 +313,9 @@
 					"description": "Select this option if you made your purchase within the Discord in-app store"
 				}
 			},
-			"about": "Премиум, Ви дава възможност за повече панели, статистики, къстъм бот и още много неща! Посети нашия [website](%s), за да научиш повече.",
+			"about": "Премиум Ви дава достъп до повече панели, статистики, персонализиран бот и още много неща! Посетете нашия [уебсайт](%s), за да научите повече.",
 			"already_activated": "Добри новини! Премиум вече е активен в този сървър.",
-			"already_activated_whitelabel": "Добри новини! Премиум вече е активен в този сървър.\nЗа да получите помощ при стартиране с whitelabel, прочетете [нашия whitelabel сетъп](%s).",
+			"already_activated_whitelabel": "Добри новини! Премиум вече е активен в този сървър.\n\nЗа помощ при започването с whitelabel прочетете [нашето ръководство за настройка на whitelabel](%s).",
 			"discord": {
 				"no_subscription": "Premium can be purchased within Discord directly. Click the button below this message to open the subscription management page.\r\n\r\nOne purchased, please allow up to 5 minutes for the subscription to be detected."
 			},
@@ -323,13 +323,13 @@
 			"open_server_selector": "Open Server Selector"
 		},
 		"notes": {
-			"added_to_existing": "Ти беше добавен в тази вече съществуваща се тема: <#%d>",
+			"added_to_existing": "Вие бяхте добавен в съществуващата тема с бележки: <#%d>",
 			"thread_name": "бележки",
-			"created": "Бележки в темата бяха създадени за този тикет: <#%d>",
+			"created": "Беше създадена тема с бележки за този тикет: <#%d>",
 			"channel_mode_only": "Note threads are only supported in channel mode"
 		},
 		"rename": {
-			"ratelimited": "Поради ограничения на Дискорд, тикетите могат да се преименуват веднъж на всеки 10 минути"
+			"ratelimited": "Поради ограничения на Discord тикетите могат да се преименуват само два пъти на всеки 10 минути"
 		},
 		"vote": {
 			"redeem_credits": "Redeem Credits",
@@ -377,52 +377,52 @@
 	},
 	"generic": {
 		"title": {
-			"panel_switched": "Панела е сменен",
-			"jump_to_top": "Отиди до горе",
+			"panel_switched": "Панелът е сменен",
+			"jump_to_top": "Отиди догоре",
 			"reopened": "Тикетът е отворен отново",
-			"ticket_closed": "Билетът - затворен"
+			"ticket_closed": "Тикетът е затворен"
 		},
 		"click_here": "Натисни Тук",
 		"confirm": "Потвърди",
-		"website": "Нашия уебсайт"
+		"website": "Нашият уебсайт"
 	},
 	"help": {
-		"switch_panel": "Сменя билета в друг панел, сменя категорията на канала, сменя и съпорт тиймовете, други.",
-		"jump_to_top": "Осигурява ви бутон, с който да се качите най-отгоре на билета",
-		"on_call": "Маркира ви в разговор, да бъде добавен и тагван във всички нови билети",
-		"reopen": "Отваря наново билет, който преди това е затворен ",
-		"notes": "Направи тема за лични дискусии със екип мембърите",
+		"switch_panel": "Премества тикета в друг панел, като сменя категорията на канала, съпорт екипите и др.",
+		"jump_to_top": "Осигурява Ви бутон, с който да отидете най-отгоре в тикета",
+		"on_call": "Отбелязва, че сте на разположение, за да бъдете добавян и споменаван във всички нови тикети",
+		"reopen": "Отваря наново тикет, който преди това е бил затворен",
+		"notes": "Създава тема за поверителни дискусии между членовете на екипа",
 		"edit": "Edits settings for the current ticket"
 	},
 	"setup": {
 		"auto": {
-			"docs": "Искаш да научиш повече? Нашата [documentation](%s), ще ви научи как да конфигурирате всичко възможно на бота!"
+			"docs": "Искате да научите повече? Нашата [документация](%s) ще Ви научи как да конфигурирате всеки аспект на бота!"
 		},
 		"threads": {
-			"no_notification_channel": "Трябва да направиш канал за известия на тикетите",
-			"notification_channel_type": "Канала за известия, трябва да може да се пише в него",
-			"success": "Тема-мода е активиран",
-			"disabled": "Тема-мода е деактивиран"
+			"no_notification_channel": "Трябва да посочите канал за известия за тикетите",
+			"notification_channel_type": "Каналът за известия за тикетите трябва да бъде текстов канал",
+			"success": "Режимът с теми е активиран",
+			"disabled": "Режимът с теми е деактивиран"
 		}
 	},
 	"button": {
 		"join_thread": {
-			"closed_ticket": "Този билет, вече е затворен",
-			"no_permission": "Нямате разрешение да гледате този вид билети",
-			"already_joined": "Вие вече сте се присъединили в този билет (<#%d>)",
-			"success": "Добави те в билета <#%d>"
+			"closed_ticket": "Този тикет вече е затворен",
+			"no_permission": "Нямате разрешение да преглеждате този вид тикети",
+			"already_joined": "Вие вече сте се присъединили към този тикет (<#%d>)",
+			"success": "Вие бяхте добавен в тикета: <#%d>"
 		}
 	},
 	"open": {
-		"thread_in_announcement_channel": "Темите не могат да бъдат създадени в канали за известия",
-		"panel_force_disabled": "Този панел вече е изключен. Моля попитайте админ, за да включите отново премиум и да изпълните %s в сметка да пуснете този панел наново.",
-		"panel_disabled": "Сървър админите са премахнали отварянето на такъв вид билети",
+		"thread_in_announcement_channel": "Темите не могат да бъдат създадени в канали за обявления",
+		"panel_force_disabled": "Този панел е изключен. Помолете администратор на сървъра да активира отново премиум и да изпълни %s, за да включи отново този панел.",
+		"panel_disabled": "Администраторите на сървъра са изключили отварянето на този вид тикети",
 		"acl": {
-			"no_allow_rules": "Достъпът за отваряне на този тип билет е деактивиран за всички роли",
-			"deny_listed": "Не можете да отворите този тип билет, защото имате ролята <@&%d>",
+			"no_allow_rules": "Достъпът за отваряне на този тип тикет е деактивиран за всички роли",
+			"deny_listed": "Не можете да отворите този тип тикет, защото имате ролята <@&%d>",
 			"not_allow_listed": {
-				"multiple": "Имате нужда от една от следните роли, за да отворите този тип билет: %s",
-				"single": "Имате нужда от една от следните роли, за да отворите този тип билет: %s"
+				"multiple": "Имате нужда от една от следните роли, за да отворите този тип тикет: %s",
+				"single": "Имате нужда от следната роля, за да отворите този тип тикет: %s"
 			}
 		}
 	},
