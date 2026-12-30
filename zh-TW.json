@@ -40,7 +40,7 @@
 	"commands.removesupport.no_members": "你需要提及使用者或身分組以授予支援代表權限",
 	"commands.rename.missing_name": "您需要為此客服單指定一個新名稱",
 	"commands.rename.success": "此客服單已重新命名為 <#%d>",
-	"commands.tags.create.already_exists": "ID 為“%s”的標籤已存在。您可以使用 `%s` 刪除標籤",
+	"commands.tags.create.already_exists": "ID 為 `%s` 的標籤已存在。您可以使用 `%s` 刪除標籤",
 	"commands.tags.create.invalid_arguments": "您必須指定標籤 ID 和內容",
 	"commands.tags.create.too_long": "標籤 ID 不能超過 16 個字符",
 	"commands.tags.delete.invalid_arguments": "您必須指定要刪除的標籤 ID",
@@ -114,9 +114,9 @@
 	"setup.auto.transcript.failure": "我沒有 `管理頻道` 的權限",
 	"setup.auto.transcript.success": "已創建 <#%d> 頻道",
 	"setup.ticket_limit.success": "客服單限制已經更改為 `%d`",
-	"setup.transcript.invalid": "您必須提供伺服器的有效頻道（例如 <#%d>）\\n**Example:** `%s`",
+	"setup.transcript.invalid": "您必須提供伺服器的有效頻道（例如 <#%d>）\\n**範例：** `%s`",
 	"setup.transcript.success": "客服單記錄頻道已更改為 <#%d>",
-	"commands.language.help_wanted": "如果你想一起翻譯，就加入 [Ticket Bot 官方群組](%s) 吧！",
+	"commands.language.help_wanted": "您會說其他語言嗎？如果您有興趣協助將機器人翻譯成更多語言，歡迎加入我們的 [支援伺服器](%s)",
 	"commands.rename.too_long": "頻道名稱不能超過 100 個字元",
 	"commands.autoclose.configure": "查看 [控制面板](%s) 以變更自動關閉設定",
 	"help.autoclose": "自動關閉相關指令",
@@ -219,7 +219,7 @@
 	},
 	"commands": {
 		"open": {
-			"disabled": "`%s` 指令已經在這伺服器取消使用了唷",
+			"disabled": "`%s` 指令已在此伺服器停用：請使用客服單面板來開啟客服單",
 			"threads": {
 				"cant_see_parent_channel": "不能將 <@%d> 增加至客服單：請確保他們有權限查看討論串的父頻道（<#%d>）",
 				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
