@@ -28,7 +28,7 @@
 	"commands.kb.suggest_title": "Vous pourriez trouver cela utile",
 	"commands.language.invalid": "Vous devez spécifier un code de langue ou un drapeau. Langues disponibles :\\n%s",
 	"commands.open.ticket_limit": "Vous ne pouvez ouvrir que %d %s à la fois",
-	"commands.open.too_many_tickets": "Il y a trop de tickets dans la catégorie des tickets. Demandez à un administrateur d'en fermer quelques-uns, ou de les déplacer dans une autre catégorie",
+	"commands.open.too_many_tickets": "Il y a trop de tickets dans la catégorie des tickets. Demandez à un administrateur d'en fermer quelques-uns, de les déplacer dans une autre catégorie ou de configurer une catégorie de débordement.\n\nIl s'agit d'une **limite imposée par Discord** de 50 salons par catégorie.",
 	"commands.panel": "Rendez-vous sur <%s> pour configurer un panneau",
 	"commands.premium": "Vous pouvez acheter un abonnement premium depuis le site <%s>.\\nLa version premium offre de nombreux avantages tels que :\\n```diff\\n+ La création illimitée de panneaux de tickets\\n+ La personnalisation du nom du bot, de l'avatar et du status (whitelabel)\\n+ L'accès aux statistiques détaillées sur le serveur, les utilisateurs et l'équipe d'assistance\\n+ L'absence de publicité pour le bot en bas des embeds\\n+ Soutenir le développement du bot et aider à payer les coûts des serveurs\\n```\\n\\nVous pouvez également voter à l'adresse <%s> pour obtenir la version premium gratuitement pendant 24 heures",
 	"commands.premium.invalid_key": "Clé invalide. Assurez-vous que vous l'avez copiée correctement.",
@@ -36,13 +36,13 @@
 	"commands.remove.staff": "Vous ne pouvez pas retirer un membre du staff d'un ticket",
 	"commands.removeadmin.no_members": "Vous devez mentionner un utilisateur ou désigner un rôle pour lui retirer ses privilèges d'administrateur",
 	"commands.removeadmin.owner": "Le propriétaire du serveur doit être un administrateur",
-	"commands.removeadmin.self": "Vous ne pouvez pas vous retirer de vos propres privilèges",
-	"commands.removesupport.no_members": "Vous devez mentionner un utilisateur ou désigner un rôle pour lui attribuer les privilèges de représentant de l'équipe d'assistance",
+	"commands.removeadmin.self": "Vous ne pouvez pas retirer vos propres privilèges",
+	"commands.removesupport.no_members": "Vous devez mentionner un utilisateur ou désigner un rôle pour lui retirer les privilèges de représentant de l'équipe d'assistance",
 	"commands.rename.missing_name": "Vous devez spécifier un nouveau nom pour ce ticket",
 	"commands.rename.success": "Ce ticket a été renommé en <#%d>",
 	"commands.tags.create.already_exists": "Une étiquette avec l'ID `%s` existe déjà. Vous pouvez supprimer cette étiquette à l'aide de la commande `%s`",
 	"commands.tags.create.invalid_arguments": "Vous devez spécifier un identifiant d'étiquette et un contenu",
-	"commands.tags.create.too_long": "Les IDs des étiquettes ne peuvent pas comporter plus de 16 caractères",
+	"commands.tags.create.too_long": "Les identifiants d'étiquettes ne peuvent pas comporter plus de 16 caractères",
 	"commands.tags.delete.invalid_arguments": "Vous devez préciser l'identifiant de l'étiquette à supprimer",
 	"commands.tags.delete.not_exist": "Aucune étiquette avec l'ID `%s` n'a pu être trouvée",
 	"commands.tags.get.invalid_arguments": "Vous devez fournir l'identifiant de l'étiquette. Pour plus d'aide concernant les étiquettes, visitez le site <%s>.",
@@ -51,11 +51,11 @@
 	"commands.unclaim.not_claimed": "Ce ticket n'a pas été réclamé",
 	"commands.unclaim.not_claimer": "Seuls les administrateurs et l'utilisateur qui a réclamé le ticket peuvent retirer une réclamation",
 	"commands.unclaim.success": "Tous les membres de l'équipe d'assistance peuvent désormais répondre au ticket",
-	"commands.vote": "Cliquez sur le bouton pour voter et obtenir 24 heures d'une version partielle gratuite de Premium.\n\nUne fois le vote terminé, exécutez %s à nouveau pour réclamer vos crédits de vote.",
+	"commands.vote": "Cliquez sur le bouton ci-dessous pour voter pour le bot et obtenir gratuitement 24 heures de Premium.\n\nUne fois le vote terminé, exécutez à nouveau la commande %s pour échanger vos crédits de vote.",
 	"generic.invalid_argument": "Argument invalide : référez-vous à l'aide ci-dessous",
 	"generic.invalid_user": "Impossible de trouver l'utilisateur ciblé",
 	"generic.no_permission": "Vous n'avez pas la permission de faire cela",
-	"generic.not_ticket": "Ce n'est pas une salon de ticket",
+	"generic.not_ticket": "Ce n'est pas un salon de ticket",
 	"generic.owner_only": "Cette commande est réservée au propriétaire du bot",
 	"help.about": "Vous donne des informations sur le bot",
 	"help.add": "Ajoute un utilisateur à un ticket",
@@ -66,7 +66,7 @@
 	"help.admin.debug.server": "Déboguer un serveur",
 	"help.admin.generate_premium": "Génère des clés premium",
 	"help.admin.unblacklist": "Supprime un serveur de la liste noire",
-	"help.blacklist": "Contrôle de la permission des utilisateurs d'interagir avec le bot",
+	"help.blacklist": "Bascule la permission des utilisateurs d'interagir avec le bot",
 	"help.cancel": "Annule le processus de configuration",
 	"help.claim": "Affecte un seul membre du staff à un ticket",
 	"help.close": "Ferme le ticket actuel",
@@ -88,8 +88,8 @@
 	"help.setup": "Vous permet de configurer le bot facilement",
 	"help.stats": "Affiche des statistiques sur les utilisateurs, l'équipe d'assistance et le serveur",
 	"help.statsserver": "Affiche les statistiques relatives au serveur",
-	"help.tag": "Envoye un extrait de message",
-	"help.tagdelete": "Supprimer une étiquette",
+	"help.tag": "Envoie un extrait de message",
+	"help.tagdelete": "Supprime une étiquette",
 	"help.taggadd": "Ajout d'une nouvelle étiquette",
 	"help.taglist": "Liste de toutes les étiquettes",
 	"help.transfer": "Transfère un ticket réclamé à un autre utilisateur",
@@ -106,11 +106,11 @@
 		"title": "Ce panneau est actuellement fermé",
 		"message": "Veuillez réessayer pendant nos heures d'assistance."
 	},
-	"setup.auto.category.failure": "Il me manque la permission `Gérer Les Salons`",
-	"setup.auto.category.success": "Crée une catégorie de Tickets",
+	"setup.auto.category.failure": "Il me manque la permission `Gérer les salons`",
+	"setup.auto.category.success": "Catégorie Tickets créée",
 	"setup.auto.completed": "Installation terminée ! Cliquez [ici](%s) pour configurer un panneau de réaction et ajoutez les rôles <@&%d> et <@&%d> aux membres de votre équipe d'assistance",
-	"setup.auto.roles.failure": "Il me manque la permission `Gérer Les Rôles`",
-	"setup.auto.roles.success": "Crée les rôles `Tickets Admin` & `Tickets Support`",
+	"setup.auto.roles.failure": "Il me manque la permission `Gérer les rôles`",
+	"setup.auto.roles.success": "Rôles `Tickets Admin` et `Tickets Support` créés",
 	"setup.auto.transcript.failure": "Il me manque la permission `Gérer Les Salons`",
 	"setup.auto.transcript.success": "Salon <#%d> créé",
 	"setup.ticket_limit.success": "La limite de tickets a été mise à jour et passe à `%d`",
@@ -531,7 +531,7 @@
 				},
 				"gallery": {
 					"name": "Galerie",
-					"description": "Gallery listings submitted from this server"
+					"description": "Modèles soumis à la galerie depuis ce serveur"
 				}
 			},
 			"user": {
@@ -572,16 +572,16 @@
 					"description": "Intégrations personnalisées que vous avez créées (sans les valeurs secrètes)"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings you submitted"
+					"name": "Galerie",
+					"description": "Modèles que vous avez soumis à la galerie"
 				},
 				"feedback": {
-					"name": "Feedback",
+					"name": "Retours",
 					"description": "Vos évaluations de tickets, réponses aux enquêtes et retours sur la base de connaissances"
 				},
 				"blacklists": {
 					"name": "Listes noires",
-					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+					"description": "Mises sur liste noire de votre compte ou des serveurs dont vous êtes propriétaire (sans les motifs)"
 				},
 				"audit_log": {
 					"name": "Journal d'audit",

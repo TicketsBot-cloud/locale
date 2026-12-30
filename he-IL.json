@@ -1,16 +1,16 @@
 {
-	"commands.about": "בוט הטיקטים הוא קל לשימוש ויש לו רמה גבוהה של עיצוב לטיקט ובוט עזרה. \\nשרת העזרה לבוט: %s פקודות: תרשום \"%s\" \\nותתחיל בעזרת הפקודה \"%s\"",
+	"commands.about": "Tickets הוא בוט כרטיסים ותמיכה קל לשימוש עם אפשרויות התאמה אישית רבות.\\nשרת תמיכה: %s\\nפקודות: הקלד `%s`\\nכדי להתחיל, הפעל את `%s`",
 	"commands.add.no_members": "עליך לתייג את המשתמשים שברצונך להוסיף לכרטיס",
 	"commands.add.no_permission": "אין לך הרשאה להוספת משתמשים לכרטיס זה",
 	"commands.add.no_everyone": "You cannot add the `@everyone` role to a ticket",
-	"commands.addadmin.no_members": "עליך להזכיר שם משתמש או שם התפקיד כדי להעניק לו הרשאות מנהל",
+	"commands.addadmin.no_members": "עליך לתייג משתמש או לציין שם של תפקיד כדי להעניק לו הרשאות מנהל",
 	"commands.addadmin.owner": "בעל השרת הוא כבר מנהל",
-	"commands.addsupport.no_members": "עליך להזכיר משתמש או שם התפקיד כדי להעניק לו הרשאות של נציגי תמיכה",
-	"commands.blacklist.no_members": "עליך לתייג את שם המשתמש כדי להחליף את מצב הרשימה השחורה עבורו",
+	"commands.addsupport.no_members": "עליך לתייג משתמש או לציין שם של תפקיד כדי להעניק לו הרשאות של נציגי תמיכה",
+	"commands.blacklist.no_members": "עליך לתייג משתמש כדי להחליף את מצב הרשימה השחורה עבורו",
 	"commands.blacklist.self": "אתה לא יכול לרשום את עצמך ברשימה השחורה",
 	"commands.claim.already_claimed": "This ticket has already been claimed by %s",
 	"commands.claim.success": "הכרטיס שלך יטופל על ידי %s",
-	"commands.invite": "[לחצו כאן](<%s>)",
+	"commands.invite": "[לחץ כאן](<%s>)",
 	"commands.kb.article_not_found": "That article could not be found.",
 	"commands.kb.back": "Back",
 	"commands.kb.create_ticket": "Create Ticket",
@@ -28,13 +28,13 @@
 	"commands.kb.suggest_title": "You Might Find This Helpful",
 	"commands.language.invalid": "עליך לציין את קוד השפה או דגל השפה. שפות זמינות:\\n%s",
 	"commands.open.ticket_limit": "אתה יכול לפתוח רק %d %s בו-זמנית",
-	"commands.open.too_many_tickets": "יש יותר מדי כרטיסים בקטגוריית הכרטיסים. בקש ממנהל לסגור חלק, להעביר אותם לקטגוריה אחרת, או להגדיר קטגוריית הצפה.\n\nזוהי **הגבלה שהוטלה על ידי דיסקורד** של 50 ערוצים לקטגוריה.",
-	"commands.panel": "בקר ב-<%s> כדי להגדיר פאנל",
-	"commands.premium": "אתה יכול לרכוש מנוי פרימיום מ-<%s>.\\nPremium מספקת הטבות רבות, כגון:\\n```diff\\n+ צור לוחות כרטיסים ללא הגבלה\\n+ התאם אישית את שם הבוט, הדמות & סטטוס (תווית לבנה)\\n+ סטטיסטיקות מפורטות על השרת, המשתמשים וצוות התמיכה\\n+ אין מיתוג בכותרת התחתונה של ההודעות\\n+ תמכו בפיתוח ועזרו לי לשלם את עלויות השרת\\n```\\n\\nלחילופין, תוכלו להצביע בכתובת <%s> כדי לקבל פרימיום בחינם למשך 24 שעות",
+	"commands.open.too_many_tickets": "יש יותר מדי כרטיסים בקטגוריית הכרטיסים. בקש ממנהל לסגור חלק מהם, להעביר אותם לקטגוריה אחרת, או להגדיר קטגוריה נוספת לכרטיסים עודפים.\n\nזוהי **הגבלה שהוטלה על ידי דיסקורד** של 50 ערוצים לקטגוריה.",
+	"commands.panel": "בקר ב-<%s> כדי להגדיר לוח כרטיסים",
+	"commands.premium": "אתה יכול לרכוש מנוי פרימיום מ-<%s>.\\nפרימיום מספק הטבות רבות, כגון:\\n```diff\\n+ צור לוחות כרטיסים ללא הגבלה\\n+ התאם אישית את שם הבוט, תמונת הפרופיל והסטטוס (תווית לבנה)\\n+ סטטיסטיקות מפורטות על השרת, המשתמשים וצוות התמיכה\\n+ אין מיתוג בכותרת התחתונה של ההודעות\\n+ תמוך בפיתוח ועזור לי לשלם את עלויות השרת\\n```\\n\\nלחלופין, תוכל להצביע בכתובת <%s> כדי לקבל פרימיום בחינם למשך 24 שעות",
 	"commands.premium.invalid_key": "המפתח לא עובד. ודא שהעתקת אותו נכון.",
 	"commands.remove.no_permission": "אין לך הרשאה להסיר אנשים מהכרטיס הזה",
 	"commands.remove.staff": "לא ניתן להסיר צוות מהכרטיס",
-	"commands.removeadmin.no_members": "עליך לתייג שם משתמש או שם התפקיד כדי לבטל ממנו הרשאות של מנהל",
+	"commands.removeadmin.no_members": "עליך לתייג משתמש או לציין שם של תפקיד כדי לשלול ממנו הרשאות מנהל",
 	"commands.removeadmin.owner": "בעל השרת חייב להיות מנהל",
 	"commands.removeadmin.self": "אתה לא יכול לשלול את ההרשאות שלך",
 	"commands.removesupport.no_members": "עליך לתייג את שם המשתמש או שם התפקיד כדי להעניק לו הרשאות נציגי תמיכה",
@@ -42,22 +42,22 @@
 	"commands.rename.success": "שם הכרטיס שונה ל-<#%d>",
 	"commands.tags.create.already_exists": "תג עם הקוד `%s` כבר קיים. אתה יכול למחוק את התג באמצעות `%s`",
 	"commands.tags.create.invalid_arguments": "עליך לציין קוד תג ותוכן",
-	"commands.tags.create.too_long": "קודי תגים אינם יכולים להיות יותר מ-16 תווים",
+	"commands.tags.create.too_long": "קודי תגים אינם יכולים להיות ארוכים מ-16 תווים",
 	"commands.tags.delete.invalid_arguments": "עליך לציין קוד תג למחיקה",
 	"commands.tags.delete.not_exist": "תג עם הקוד `%s` לא נמצא",
-	"commands.tags.get.invalid_arguments": "עליך לספק את התג של הקוד. לעזרה נוספת עם תגים, בקר בכתובת <%s>.",
-	"commands.tags.get.invalid_tag": "תג לא נכון. לעזרה נוספת עם תגים, בקר בכתובת <%s>.",
+	"commands.tags.get.invalid_arguments": "עליך לספק את הקוד של התג. לעזרה נוספת עם תגים, בקר בכתובת <%s>.",
+	"commands.tags.get.invalid_tag": "תג לא תקין. לעזרה נוספת עם תגים, בקר בכתובת <%s>.",
 	"commands.tags.list": "IDs for all tags: \\n%s\\nTo view the contents of a tag, run `%s`",
 	"commands.unclaim.not_claimed": "כרטיס זה לא נלקח לטיפול",
 	"commands.unclaim.not_claimer": "רק מנהלים והמשתמש שלקח את הכרטיס לטיפול יכולים לשחרר אותו",
 	"commands.unclaim.success": "כל נציגי התמיכה יכולים כעת להגיב לכרטיס",
 	"commands.vote": "Click the button below to vote for the bot and receive 24 hours of premium for free.\n\nOnce you have voted, run the %s command again to redeem your vote credits.",
-	"generic.invalid_argument": "ארגומנט לא נכון: עיין בשימוש",
+	"generic.invalid_argument": "ארגומנט לא תקין: עיין בהוראות השימוש",
 	"generic.invalid_user": "לא ניתן היה למצוא את משתמש היעד",
 	"generic.no_permission": "אין לך הרשאה לזה",
 	"generic.not_ticket": "זה לא חדר של כרטיס",
 	"generic.owner_only": "פקודה זו שמורה לבעל הבוט בלבד",
-	"help.about": "מספר לך מידע על הבוט",
+	"help.about": "מציג לך מידע על הבוט",
 	"help.add": "מוסיף משתמש לכרטיס",
 	"help.addadmin": "מעניק למשתמש או לתפקיד הרשאות מנהל",
 	"help.addsupport": "Adds a role as a support representative",
@@ -68,7 +68,7 @@
 	"help.admin.unblacklist": "הסר שרת מהרשימה השחורה של השרתים",
 	"help.blacklist": "משנה אם משתמשים מורשים לקיים אינטראקציה עם הבוט",
 	"help.cancel": "מבטל את תהליך ההגדרה",
-	"help.claim": "רושם איש צוות יחיד לכרטיס",
+	"help.claim": "משייך איש צוות יחיד לכרטיס",
 	"help.close": "סוגר את הכרטיס הנוכחי",
 	"help.help": "מראה לך רשימה של פקודות",
 	"help.invite": "מספק קישור הזמנה לבוט",
@@ -79,7 +79,7 @@
 	"help.language": "משנה את השפה שבה משתמש הבוט",
 	"help.managetags": "הוסף, מחק או הצג תגים",
 	"help.open": "פותח כרטיס חדש",
-	"help.panel": "יוצר חלונית כדי לאפשר למשתמשים לפתוח כרטיס בלחיצה אחת",
+	"help.panel": "יוצר לוח כדי לאפשר למשתמשים לפתוח כרטיס בלחיצה אחת",
 	"help.premium": "הפעל פקודה זו לאחר רכישת פרימיום כדי להפעיל אותו",
 	"help.remove": "מסיר משתמש מכרטיס",
 	"help.removeadmin": "מבטל את הרשאות הניהול של משתמש או תפקיד",
@@ -88,14 +88,14 @@
 	"help.setup": "מאפשר לך להגדיר בקלות את הבוט",
 	"help.stats": "מציג סטטיסטיקות לגבי משתמשים, צוות תמיכה והשרת",
 	"help.statsserver": "מציג סטטיסטיקות לגבי השרת",
-	"help.tag": "שולח קטע הודעה",
+	"help.tag": "שולח הודעה מוכנה מראש",
 	"help.tagdelete": "מוחק תג",
 	"help.taggadd": "מוסיף תג חדש",
 	"help.taglist": "מפרט את כל התגים",
 	"help.transfer": "מעביר למשתמש אחר כרטיס שנלקח לטיפול",
 	"help.unclaim": "משחרר את הכרטיס הנוכחי",
 	"help.viewstaff": "מפרט את חברי הצוות והתפקידים",
-	"help.vote": "נותן לך קישור להצבעה עבור פרימיום בחינם",
+	"help.vote": "נותן לך קישור להצבעה כדי לקבל פרימיום בחינם",
 	"help.gdpr": "Manage your GDPR data requests",
 	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
 	"help.gdpr.export": "Export the data we hold about you or your servers",
@@ -108,7 +108,7 @@
 	},
 	"setup.auto.category.failure": "חסרה לי ההרשאה `Manage Channels`",
 	"setup.auto.category.success": "נוצרה קטגוריית כרטיסים",
-	"setup.auto.completed": "ההגדרה הושלמה! לחץ [here](%s) כדי להגדיר פאנל תגובה, והוסף את התפקידים <@&%d> ו-<@&%d> לחברי הצוות שלך",
+	"setup.auto.completed": "ההגדרה הושלמה! לחץ [כאן](%s) כדי להגדיר לוח כרטיסים, והוסף את התפקידים <@&%d> ו-<@&%d> לחברי הצוות שלך",
 	"setup.auto.roles.failure": "חסרה לי הרשאת `Manage Roles`",
 	"setup.auto.roles.success": "נוצרו התפקידים `Tickets Admin` ו-`Tickets Support`",
 	"setup.auto.transcript.failure": "חסרה לי ההרשאה 'Manage Channels'",
@@ -116,25 +116,25 @@
 	"setup.ticket_limit.success": "מגבלת הכרטיסים עודכנה ל-%d",
 	"setup.transcript.invalid": "עליך לציין חדר חוקי בשרת (למשל <#%d>)\\n**דוגמה:** `%s`",
 	"setup.transcript.success": "חדר התמלילים שונה ל-<#%d>",
-	"commands.language.help_wanted": "האם אתה מדבר שפה נוספת? הצטרף ל[שרת התמיכה] שלנו (%s) אם אתה מעוניין לעזור בתרגום הבוט לשפות נוספות",
-	"commands.rename.too_long": "שמות החדרים אינם יכולים להיות יותר מ-100 תווים",
-	"commands.autoclose.configure": "בקר ב[dashboard](%s) כדי לשנות את הגדרות הסגירה האוטומטית",
+	"commands.language.help_wanted": "האם אתה מדבר שפה נוספת? הצטרף ל[שרת התמיכה שלנו](%s) אם אתה מעוניין לעזור בתרגום הבוט לשפות נוספות",
+	"commands.rename.too_long": "שמות החדרים אינם יכולים להיות ארוכים מ-100 תווים",
+	"commands.autoclose.configure": "בקר ב[לוח המחוונים](%s) כדי לשנות את הגדרות הסגירה האוטומטית",
 	"help.autoclose": "סגירה אוטומטית של פקודות הקשורות",
 	"help.autoclose.exclude": "לא כולל את הכרטיס הנוכחי מסגירה אוטומטית",
 	"help.autoclose.configure": "ערוך הגדרות הקשורות לסגירה אוטומטית",
 	"commands.autoclose.exclude.success": "כרטיס זה לא נכלל מסגירה אוטומטית",
-	"commands.claim.no_permission": "רק אנשי צוות יכולים לקחת כרטיסים",
-	"commands.open.from": "כרטיס זה נפתח מ-[הודעה זו](%s).\n\n<@%d> אמר ב-<#%d>:\n```%s```",
+	"commands.claim.no_permission": "רק אנשי צוות יכולים לקחת כרטיסים לטיפול",
+	"commands.open.from": "כרטיס זה נפתח מ[הודעה זו](%s).\n\n<@%d> אמר ב-<#%d>:\n```%s```",
 	"commands.open.from.moved": "השיחה הועברה לכרטיס (<#%d>)",
 	"help.close_request": "שולח הודעה המבקשת מהמשתמש לאשר שניתן לסגור את הכרטיס",
-	"close.reason_too_long": "הסיבה לא יכולה להיות יותר מ-255 תווים",
+	"close.reason_too_long": "הסיבה לא יכולה להיות ארוכה מ-255 תווים",
 	"commands.close_request.success": "Close request was sent successfully",
 	"commands.close_request.close_at": "Automatically closes at",
 	"commands.close_request.intro": "<@%d> has requested to close this ticket.",
 	"commands.close_request.prompt": "Please accept or deny using the buttons below.",
 	"commands.close_request.no_permission": "רק המשתמש שפתח את הכרטיס יכול להגיב לבקשת הסגירה",
 	"commands.close_request.denied": "<@%d> דחה את בקשת הסגירה",
-	"generic.error": "תקלה",
+	"generic.error": "שגיאה",
 	"feedback.disabled": "המשוב סגור בשרת זה",
 	"feedback.success": "המשוב שלך נשלח",
 	"generic.success": "הצלחה",
@@ -143,14 +143,14 @@
 	"commands.tag.generic": "תג",
 	"commands.tags.delete.success": "התג `%s` נמחק",
 	"generic.ticket": "כרטיס",
-	"generic.title.premium_only": "פקודת פרימיום בלבד",
+	"generic.title.premium_only": "פקודה לפרימיום בלבד",
 	"generic.admin": "אדמין",
-	"commands.tags.create.success": "תג נוצר - אתה יכול להשתמש בו על ידי הפעלת `%s`",
+	"commands.tags.create.success": "התג נוצר - אתה יכול להשתמש בו על ידי הפעלת `%s`",
 	"generic.title.about": "לגבי",
 	"generic.title.vote": "הצבעה",
 	"generic.title.tags": "תגים",
 	"generic.title.autoclose": "סגירה אוטומטית",
-	"generic.title.invite": "להזמין",
+	"generic.title.invite": "הזמנה",
 	"generic.title.close": "סגירה",
 	"generic.title.claim": "קבל",
 	"generic.title.unclaim": "Unclaim",
@@ -162,15 +162,15 @@
 	"commands.blacklist.add.success": "<@%d> נכנס לרשימה השחורה",
 	"commands.blacklist.remove.success": "<@%d> יצא מהרשימה השחורה",
 	"generic.title.add_admin": "הוסף מנהל",
-	"generic.title.add_support": "הוסף תמיכה",
-	"generic.title.remove_admin": "הסר מנהל מערכת",
-	"generic.title.remove_support": "הסר תמיכה",
+	"generic.title.add_support": "הוסף נציג תמיכה",
+	"generic.title.remove_admin": "הסר מנהל",
+	"generic.title.remove_support": "הסר נציג תמיכה",
 	"commands.addsupport.success": "Support representative added successfully: %s",
 	"generic.title.language": "שפה",
 	"commands.removesupport.success": "Support representative removed successfully: %s",
 	"commands.addadmin.success": "Admin added successfully: %s",
 	"commands.removeadmin.success": "Admin removed successfully: %s",
-	"generic.title.setup": "התקנה",
+	"generic.title.setup": "הגדרה",
 	"generic.title.premium": "פרימיום",
 	"generic.title.panel": "לוח",
 	"generic.title.rename": "שנה שם",
@@ -179,22 +179,22 @@
 	"generic.title.close_confirmation": "אשר סגירה",
 	"close.confirmation": "אנא אשר שברצונך לסגור כרטיס זה",
 	"generic.title.close_request": "בקשת סגירה",
-	"commands.close_request.accept": "אשר & סגור",
-	"commands.close_request.deny": "דחה & תמשיך לפתוח",
-	"commands.premium.success": "פרימיום הופעל במשך **%d** ימים",
-	"generic.title.claimed": "קבל טיקט",
-	"generic.title.unclaimed": "טיקט נלקח",
+	"commands.close_request.accept": "אשר וסגור",
+	"commands.close_request.deny": "דחה והשאר פתוח",
+	"commands.premium.success": "פרימיום הופעל ל-**%d** ימים",
+	"generic.title.claimed": "הכרטיס נלקח לטיפול",
+	"generic.title.unclaimed": "הכרטיס שוחרר",
 	"generic.title.add": "הוסף",
 	"commands.add.success": "<@%s> has been added to <#%d>",
 	"commands.add.role_thread": "Due to Discord limitations, roles cannot be added to thread tickets",
 	"commands.remove.success": "<@%s> has been removed from <#%d>",
 	"commands.remove.role_thread": "Due to Discord limitations, roles cannot be removed from thread tickets",
-	"open.ratelimited": "טיקטים נפתחים מהר מידיי בשרת זה",
+	"open.ratelimited": "כרטיסים נפתחים מהר מדי בשרת זה",
 	"open.feature_unavailable": "Ticket creation is temporarily unavailable. Please try again shortly.",
 	"open.panel_cooldown": "You are on cooldown for this panel. Please try again %s.",
-	"commands.claim.thread": "בשל מגבלות דיסקורד, הסגירה אינה תומכת בפורומים",
+	"commands.claim.thread": "בשל מגבלות דיסקורד, לא ניתן לקחת לטיפול כרטיסים בשרשורים",
 	"generic.join_support_server": "הצטרף לשרת התמיכה",
-	"commands.open.guild_channel_limit": "שרת זה הגיע למגבלה של Discord ל500 חדרים",
+	"commands.open.guild_channel_limit": "שרת זה הגיע למגבלת 500 החדרים של Discord",
 	"commands.open.missing_form_answer": "עליך לענות על השאלה `%s`",
 	"close.no_permission": "אינך רשאי לסגור כרטיס זה",
 	"": {
@@ -203,7 +203,7 @@
 	},
 	"close": {
 		"reason": {
-			"placeholder": "סיבת סגירת הכרטיס, למשל. \"נפתר\"",
+			"placeholder": "סיבת סגירת הכרטיס, למשל \"נפתר\"",
 			"not_predefined": "Please choose one of the predefined close reasons",
 			"missing": "Select a reason or enter your own",
 			"custom": "Custom Reason",
@@ -212,7 +212,7 @@
 		"success": "הכרטיס נסגר על ידי <@%d>",
 		"rate": {
 			"not_allowed": {
-				"staff": "אינכם יכול לדרג כרטיס זה מכיוון שאתם נציג תמיכה ב%s",
+				"staff": "אינך יכול לדרג כרטיס זה מכיוון שאתה נציג תמיכה בשרת %s",
 				"empty": "אינך יכול לדרג כרטיס זה כי לא שלחת הודעות"
 			}
 		}
@@ -221,13 +221,13 @@
 		"open": {
 			"disabled": "הפקודה `%s` מושבתת בשרת זה: אנא השתמש בלוח כרטיסים כדי לפתוח כרטיס",
 			"threads": {
-				"cant_see_parent_channel": "לא ניתן היה להוסיף <@%d> לכרטיס: ודא שיש להם הרשאה כדי לצפות בפורום האב של החדר (<#%d>)",
+				"cant_see_parent_channel": "לא ניתן היה להוסיף את <@%d> לכרטיס: ודא שיש לו הרשאה לצפות בחדר האב של השרשור (<#%d>)",
 				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
 			}
 		},
 		"switch_panel": {
-			"invalid_panel": "חלונית לא נכונה: עליך לבחור אחת מהתפריט הנפתח",
-			"success": "כרטיס זה הועבר לחלונית `%s` על ידי <@%d>",
+			"invalid_panel": "לוח לא תקין: עליך לבחור אחד מהתפריט הנפתח",
+			"success": "כרטיס זה הועבר ללוח `%s` על ידי <@%d>",
 			"non_thread_to_thread": "You cannot switch to a panel that uses threads from a non-thread ticket",
 			"claimer_no_access_title": "Panel Switch Blocked",
 			"claimer_no_access": "The ticket claimer (<@%d>) does not have access to the selected panel.",
@@ -252,7 +252,7 @@
 		},
 		"addsupport": {
 			"confirm": "אנא אשר שברצונך להוסיף את %s לצוות נציגי התמיכה המוגדר כברירת מחדל",
-			"everyone": "לא ניתן להוסיף את התפקיד `everyone@` כצוות"
+			"everyone": "לא ניתן להוסיף את התפקיד `@everyone` לצוות"
 		},
 		"addadmin": {
 			"confirm": "אנא אשר שברצונך להוסיף את %s כמנהל בוט"
@@ -266,37 +266,37 @@
 			}
 		},
 		"language": {
-			"content": "השפות הזמינות והתקדמות התרגום שלהן הם עוקבים:\n%s",
+			"content": "להלן השפות הזמינות והתקדמות התרגום שלהן:\n%s",
 			"success": "שפת השרת שונתה ל-**%s** (%s)",
 			"select": "בחר שפה (%c-%c)"
 		},
 		"on_call": {
-			"channel_mode": "'%s' יכול לשמש רק במצב פורומים. בקר ב-[docs](%s) שלנו למידע נוסף על פורומים",
-			"success": "אתה עכשיו בשיחה",
-			"remove_success": "אתה כבר לא בשיחה"
+			"channel_mode": "ניתן להשתמש בפקודה `%s` רק במצב שרשורים. בקר ב[תיעוד שלנו](%s) למידע נוסף על שרשורים",
+			"success": "אתה עכשיו בכוננות",
+			"remove_success": "אתה כבר לא בכוננות"
 		},
 		"reopen": {
 			"not_found": "הכרטיס לא נמצא",
 			"no_permission": "אין לך הרשאה לפתוח מחדש את הכרטיס הזה",
-			"already_open": "הכרטיס תמיכה הזה כבר פתוח",
-			"not_thread": "רק פורומים יכולים להיפתח מחדש",
+			"already_open": "הכרטיס הזה כבר פתוח",
+			"not_thread": "רק שרשורים יכולים להיפתח מחדש",
 			"thread_deleted": "הכרטיס נמחק לצמיתות",
 			"success": "כרטיס %d נפתח מחדש: <#%d>",
 			"in_ticket": "כרטיס זה נפתח מחדש על ידי <@%d>"
 		},
 		"premium": {
-			"key": "מקש",
+			"key": "מפתח",
 			"check_again": "בדוק שוב",
 			"subscription_found": "נמצא מנוי!",
-			"subscription_found_content": "על מנת להחיל את המנוי שלך על שרת זה, על בעל השרת (<@%d>) להוסיף אותך כמנהל מערכת **משתמש** (מתעלמים מתפקידים) באמצעות הפקודה %s.\\n\\nתוכל לוודא שנוספת כמשתמש אדמין על ידי הפעלת %s.",
+			"subscription_found_content": "כדי להחיל את המנוי שלך על שרת זה, בעל השרת (<@%d>) צריך להוסיף אותך כ**משתמש** מנהל (תפקידים אינם נלקחים בחשבון) באמצעות הפקודה %s.\\n\\nתוכל לוודא שנוספת כמשתמש מנהל על ידי הפעלת %s.",
 			"activate_key": "הפעל מפתח פרימיום",
-			"checking": "בודק פרימיום סטטוס...",
-			"please_wait": "בבקשה המתן...",
+			"checking": "בודק סטטוס פרימיום...",
+			"please_wait": "אנא המתן...",
 			"success_after_check": "פרימיום פעיל כעת בשרת זה!",
 			"link_patreon_account": "קישור חשבון Patreon",
 			"no_subscription": "לא ניתן היה למצוא מנוי Patreon פעיל המקושר לחשבון Discord שלך. ודא ש[קישרת את חשבונות Patreon ו-Discord שלך](%s), והמתן עוד 10 דקות.",
 			"open_form": "פתח טופס",
-			"open_form_description": "לחץ על הכפתור למטה כדי לפתוח מחדש את הטיקט",
+			"open_form_description": "לחץ על הכפתור למטה כדי לפתוח מחדש את הטופס",
 			"use_key_anyway": "השתמש במפתח פרימיום בכל מקרה",
 			"already_purchased_title": "כבר רכשת פרימיום?",
 			"already_purchased_description": "אם כבר רכשת פרימיום, בחר את אמצעי התשלום מהתפריט הנפתח כדי להתחיל",
@@ -313,13 +313,13 @@
 					"description": "בחר באפשרות זו אם ביצעת את הרכישה שלך בחנות של דיסקורד בתוך האפליקציה"
 				}
 			},
-			"about": "Premium נותן לך גישה ליותר פאנלים, סטטיסטיקות, בוט מותאם אישית ועוד! בקר ב[website](%s) כדי לגלות עוד.",
+			"about": "פרימיום נותן לך גישה ליותר לוחות כרטיסים, לסטטיסטיקות, לבוט מותאם אישית ועוד! בקר ב[אתר שלנו](%s) כדי לגלות עוד.",
 			"already_activated": "חדשות טובות! פרימיום כבר פעיל בשרת זה.",
 			"already_activated_whitelabel": "חדשות טובות! פרימיום כבר פעיל בשרת הזה.\n\nלקבלת עזרה בתחילת העבודה עם התווית הלבנה, קרא את [מדריך ההתקנה של התווית הלבנה שלנו](%s).",
 			"discord": {
-				"no_subscription": "ניתן לרכוש פרימיום ישירות בדיסקורד. לחצו על הלחצן מתחת להודעה זו כדי לפתוח את דף ניהול המנויים.\n\nלאחר הרכישה, אנא המתינו עד 5 דקות לזיהוי המנוי."
+				"no_subscription": "ניתן לרכוש פרימיום ישירות בדיסקורד. לחץ על הכפתור מתחת להודעה זו כדי לפתוח את דף ניהול המנויים.\n\nלאחר הרכישה, אנא המתן עד 5 דקות לזיהוי המנוי."
 			},
-			"subscription_found_content_modern": "מנוי ה-Patreon שלך נמצא. אנא לחצו על כפתור \"פתח את בורר השרתים\" למטה כדי לפתוח את לוח המחוונים כדי לבחור לאילו שרתים ברצונך להחיל את מנוי הפרימיום שלך.",
+			"subscription_found_content_modern": "מנוי ה-Patreon שלך נמצא. אנא לחץ על כפתור \"פתח את בורר השרתים\" למטה כדי לפתוח את לוח המחוונים ולבחור על אילו שרתים ברצונך להחיל את מנוי הפרימיום שלך.",
 			"open_server_selector": "פתח את בורר השרתים"
 		},
 		"notes": {
@@ -332,17 +332,17 @@
 			"ratelimited": "עקב מגבלות של דיסקורד, ניתן לשנות את שם הכרטיסים רק פעמיים בכל 10 דקות"
 		},
 		"vote": {
-			"redeem_credits": "מימוש קרדיטים",
+			"redeem_credits": "מימוש זיכויים",
 			"no_credits": "המימוש נכשל: אין לך זיכויי הצבעה!",
 			"redeem": {
 				"success": {
 					"plural": "זיכויי ההצבעה שלך מומשו עבור **%d** ימי פרימיום!",
-					"singular": "זיכויי ההצבעה שלך מומשו עבור **%d** ימי פרימיום!"
+					"singular": "זיכוי ההצבעה שלך מומש עבור **%d** יום פרימיום!"
 				}
 			},
 			"with_credits": {
-				"plural": "יש לך **%d** זיכויי הצבעה. לחצו על הלחצן \"פדה קרדיטים\" למטה כדי לממש אותם עבור %d ימי פרימיום בשרת הזה.",
-				"singular": "יש לך **%d** זיכויי הצבעה. לחצו על הלחצן \"פדה קרדיטים\" למטה כדי לממש אותם עבור %d ימי פרימיום בשרת הזה."
+				"plural": "יש לך **%d** זיכויי הצבעה. לחץ על הכפתור \"מימוש זיכויים\" למטה כדי לממש אותם עבור %d ימי פרימיום בשרת הזה.",
+				"singular": "יש לך **%d** זיכוי הצבעה. לחץ על הכפתור \"מימוש זיכויים\" למטה כדי לממש אותו עבור %d יום פרימיום בשרת הזה."
 			}
 		},
 		"viewstaff": {
@@ -378,7 +378,7 @@
 	"generic": {
 		"title": {
 			"panel_switched": "לוח הכרטיסים התחלף",
-			"jump_to_top": "קפוץ לראש הדף",
+			"jump_to_top": "קפוץ לראש הכרטיס",
 			"reopened": "הכרטיס נפתח מחדש",
 			"ticket_closed": "הכרטיס נסגר"
 		},
@@ -387,22 +387,22 @@
 		"website": "האתר שלנו"
 	},
 	"help": {
-		"switch_panel": "מחליף כרטיס ללוח כרטיסים אחר, שינוי קטגוריית הערוצים, צוותי תמיכה וכו'.",
+		"switch_panel": "מעביר כרטיס ללוח כרטיסים אחר, ומשנה את קטגוריית הערוץ, צוותי התמיכה וכו'.",
 		"jump_to_top": "מספק לך כפתור לקפיצה לראש הכרטיס",
-		"on_call": "מסמן אותך בתוך שיחה, להוספה ולפינג בכל הכרטיסים החדשים",
+		"on_call": "מסמן אותך כמי שנמצא בכוננות, כדי להוסיף אותך לכל הכרטיסים החדשים ולתייג אותך בהם",
 		"reopen": "פותח מחדש כרטיס שהיה סגור בעבר",
 		"notes": "יוצר שרשור לדיון פרטי בין נציגי תמיכה",
 		"edit": "Edits settings for the current ticket"
 	},
 	"setup": {
 		"auto": {
-			"docs": "רוצה לחקור עוד? [documentation](%s) שלנו ילמד אותך כיצד להגדיר כל עיצוב של הבוט!"
+			"docs": "רוצה לגלות עוד? [התיעוד שלנו](%s) ילמד אותך כיצד להגדיר כל היבט של הבוט!"
 		},
 		"threads": {
-			"no_notification_channel": "עליך לספק חדר הודעות על כרטיסים",
-			"notification_channel_type": "חדר הודעות הכרטיס חייב להיות חדר טקסט",
-			"success": "מצב פורומים הופעל",
-			"disabled": "מצב פורומים בוטל"
+			"no_notification_channel": "עליך לציין חדר להתראות על כרטיסים",
+			"notification_channel_type": "חדר ההתראות על כרטיסים חייב להיות חדר טקסט",
+			"success": "מצב שרשורים הופעל",
+			"disabled": "מצב שרשורים בוטל"
 		}
 	},
 	"button": {
@@ -414,15 +414,15 @@
 		}
 	},
 	"open": {
-		"thread_in_announcement_channel": "לא ניתן ליצור פורומים בערוצי הכרזות",
+		"thread_in_announcement_channel": "לא ניתן ליצור שרשורים בערוצי הכרזות",
 		"panel_force_disabled": "לוח זה הושבת. אנא בקש ממנהל שרת להפעיל מחדש את פרימיום, ולהפעיל את %s בכדי להפעיל מחדש את הלוח הזה.",
 		"panel_disabled": "מנהלי השרת השביתו את פתיחת כרטיס מסוג זה",
 		"acl": {
 			"no_allow_rules": "הגישה לפתיחת כרטיס מסוג זה הושבתה עבור כל התפקידים",
-			"deny_listed": "אינך יכול לפתוח את הכרטיס הזה כי יש לך את התפקיד <@&%d>",
+			"deny_listed": "אינך יכול לפתוח כרטיס מסוג זה כי יש לך את התפקיד <@&%d>",
 			"not_allow_listed": {
-				"multiple": "אתה צריך את אחד מהתפקידים הבאים בכדי לפתוח את הסוג הזה של טיקט: %s",
-				"single": "אתה צריך את התפקיד הבא כדי לפתוח את סוג הכרטיס הזה: %s"
+				"multiple": "אתה צריך אחד מהתפקידים הבאים כדי לפתוח כרטיס מסוג זה: %s",
+				"single": "אתה צריך את התפקיד הבא כדי לפתוח כרטיס מסוג זה: %s"
 			}
 		}
 	},

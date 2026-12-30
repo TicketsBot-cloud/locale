@@ -2,13 +2,13 @@
 	"commands.about": "Tickets ist ein einfach zu bedienender Ticket- und Support-Bot mit sehr vielen Konfigurationsmöglichkeiten.\\nSupport-Server: %s\\nBefehle: Tippe `%s`\\nLeg los, indem Du `%s` benutzt",
 	"commands.add.no_members": "Du musst Benutzer erwähnen, um sie zum Ticket hinzuzufügen",
 	"commands.add.no_permission": "Du hast keine Berechtigung, um Benutzer zu diesem Ticket hinzuzufügen",
-	"commands.add.no_everyone": "Du kannst die `@everyone` Rolle nicht zu einem Ticket hinzufügen",
+	"commands.add.no_everyone": "Du kannst die `@everyone`-Rolle nicht zu einem Ticket hinzufügen",
 	"commands.addadmin.no_members": "Du musst einen Benutzer bzw. eine Rolle erwähnen, um ihnen Administratorberechtigungen zu erteilen",
 	"commands.addadmin.owner": "Der Serverinhaber ist bereits ein Administrator",
 	"commands.addsupport.no_members": "Du musst Benutzer bzw. Rollen erwähnen, um sie als Support-Teammitglied hinzuzufügen",
 	"commands.blacklist.no_members": "Du musst einen Benutzer erwähnen, um ihn von der Sperrliste zu löschen oder zur Sperrliste hinzuzufügen",
 	"commands.blacklist.self": "Du kannst Dich nicht selbst auf die Sperrliste setzen",
-	"commands.claim.already_claimed": "Dieses Ticket wird bereits von %s bearbeitet",
+	"commands.claim.already_claimed": "Dieses Ticket wurde bereits von %s beansprucht",
 	"commands.claim.success": "Dein Ticket wird von %s bearbeitet",
 	"commands.invite": "[Hier klicken](<%s>)",
 	"commands.kb.article_not_found": "Dieser Artikel konnte nicht gefunden werden.",
@@ -24,17 +24,17 @@
 	"commands.kb.read": "Lesen",
 	"commands.kb.search_results": "Suchergebnisse",
 	"commands.kb.select_category": "Wähle eine Kategorie",
-	"commands.kb.suggest_footer": "Diese Artikel könnten dir helfen, bevor du ein Ticket erstellst.",
-	"commands.kb.suggest_title": "Das könnte dir helfen",
+	"commands.kb.suggest_footer": "Diese Artikel könnten Dir helfen, bevor Du ein Ticket erstellst.",
+	"commands.kb.suggest_title": "Das könnte Dir helfen",
 	"commands.language.invalid": "Du musst einen Sprachcode oder eine Flagge angeben. Verfügbare Sprachen:\\n%s",
-	"commands.open.ticket_limit": "Du kannst nur %d %s auf einmal öffnen",
-	"commands.open.too_many_tickets": "Es existieren zu viele Tickets in der Ticket-Kategorie. Frage einen Administrator, einige Tickets zu schließen, sie in eine andere Kategorie zu verschieben, oder eine Überlauf-Kategorie zu erstellen.\n\n50 Kanäle pro Kategorie sind ein Limit, das **von Discord erzwungen wird**.",
+	"commands.open.ticket_limit": "Du kannst nur %d %s gleichzeitig geöffnet haben",
+	"commands.open.too_many_tickets": "Es existieren zu viele Tickets in der Ticket-Kategorie. Bitte einen Administrator, einige Tickets zu schließen, sie in eine andere Kategorie zu verschieben, oder eine Überlauf-Kategorie zu erstellen.\n\n50 Kanäle pro Kategorie sind ein Limit, das **von Discord erzwungen wird**.",
 	"commands.panel": "Besuche <%s>, um ein Panel zu konfigurieren",
-	"commands.premium": "Du kannst ein Premium-Abonnement auf <%s> kaufen.\\nPremium gibt Dir viele Vorteile, hier ein paar Beispiele:\\n```diff\\n+ Erstellen von unlimitierten Ticket-Panels\\n+ Anpassen des Bot-Namens, Avatar und Status (Whitelabel)\\n+ Detaillierte Statistiken über den Server, die Benutzer und die Support-Teammitglieder\\n+ Kein Branding am Ende von Nachrichten\\n+ Unterstütze die Entwicklung und hilf mir, die Serverkosten zu decken\\n```\\n\\nAls Alternative kannst Du auf <%s> abstimmen, um eine begrenzte Premium-Version für 24 Stunden gratis zu erhalten",
+	"commands.premium": "Du kannst ein Premium-Abonnement auf <%s> kaufen.\\nPremium gibt Dir viele Vorteile, hier ein paar Beispiele:\\n```diff\\n+ Unbegrenzt viele Ticket-Panels erstellen\\n+ Bot-Name, Avatar und Status anpassen (Whitelabel)\\n+ Detaillierte Statistiken über den Server, die Benutzer und die Support-Teammitglieder\\n+ Kein Branding am Ende von Nachrichten\\n+ Unterstütze die Entwicklung und hilf mir, die Serverkosten zu decken\\n```\\n\\nAls Alternative kannst Du auf <%s> abstimmen, um Premium für 24 Stunden gratis zu erhalten",
 	"commands.premium.invalid_key": "Ungültiger Schlüssel. Stelle sicher, dass Du den Schlüssel richtig kopiert hast.",
 	"commands.remove.no_permission": "Du hast keine Berechtigungen, um Benutzer aus diesem Ticket zu entfernen",
-	"commands.remove.staff": "Du kannst Support-Teammitglieder nicht von einem Ticket entfernen",
-	"commands.removeadmin.no_members": "Du musst einen Benutzer oder eine Rolle erwähnen, um die Administratorenberechtigungen zu entfernen",
+	"commands.remove.staff": "Du kannst Support-Teammitglieder nicht aus einem Ticket entfernen",
+	"commands.removeadmin.no_members": "Du musst einen Benutzer oder eine Rolle erwähnen, um die Administratorberechtigungen zu entfernen",
 	"commands.removeadmin.owner": "Der Serverinhaber muss ein Administrator sein",
 	"commands.removeadmin.self": "Du kannst Deine eigenen Berechtigungen nicht widerrufen",
 	"commands.removesupport.no_members": "Du musst einen Benutzer oder eine Rolle erwähnen, um Support-Berechtigungen zu entfernen",
@@ -48,10 +48,10 @@
 	"commands.tags.get.invalid_arguments": "Du musst die ID des Tags angeben. Für weitere Hilfe mit Tags schau Dir <%s> an.",
 	"commands.tags.get.invalid_tag": "Ungültiger Tag. Für weitere Hilfe mit Tags schau Dir <%s> an.",
 	"commands.tags.list": "IDs für alle Tags: \\n%s\\nUm den Inhalt eines Tags anzusehen, benutze `%s`",
-	"commands.unclaim.not_claimed": "Dieses Ticket wird von niemandem bearbeitet",
-	"commands.unclaim.not_claimer": "Nur Administratoren und der Benutzer, der dieses Ticket bearbeitet, können dieses Ticket freigeben",
+	"commands.unclaim.not_claimed": "Dieses Ticket ist nicht beansprucht",
+	"commands.unclaim.not_claimer": "Nur Administratoren und der Benutzer, der dieses Ticket beansprucht hat, können es freigeben",
 	"commands.unclaim.success": "Alle Support-Teammitglieder können ab sofort auf dieses Ticket antworten",
-	"commands.vote": "Klicke auf die Schaltfläche unten, um für den Bot abzustimmen und 24 Stunden gratis eine begrenzte Premium-Version zu erhalten.\n\nWenn Du abgestimmt hast, führe den %s-Befehl erneut aus, um Dein Stimmguthaben einzulösen.",
+	"commands.vote": "Klicke auf die Schaltfläche unten, um für den Bot abzustimmen und 24 Stunden Premium gratis zu erhalten.\n\nWenn Du abgestimmt hast, führe den %s-Befehl erneut aus, um Dein Stimmguthaben einzulösen.",
 	"generic.invalid_argument": "Ungültiges Argument: Schau Dir die Verwendung an",
 	"generic.invalid_user": "Konnte den Benutzer nicht finden",
 	"generic.no_permission": "Du verfügst nicht über die nötigen Berechtigungen",
@@ -59,11 +59,11 @@
 	"generic.owner_only": "Dieser Befehl ist reserviert für den Bot-Inhaber",
 	"help.about": "Zeigt Dir Informationen über den Bot an",
 	"help.add": "Fügt einen Benutzer zu einem Ticket hinzu",
-	"help.addadmin": "Gibt einem Benutzer oder einer Rolle Administratorenberechtigungen",
+	"help.addadmin": "Gibt einem Benutzer oder einer Rolle Administratorberechtigungen",
 	"help.addsupport": "Fügt eine Rolle als Support-Teammitglied hinzu",
 	"help.admin": "Bot-Verwaltung",
 	"help.admin.blacklist": "Verhindert die Benutzung des Bots für einen Server",
-	"help.admin.debug.server": "Debugge einen Server",
+	"help.admin.debug.server": "Debuggt einen Server",
 	"help.admin.generate_premium": "Generiert Premium-Schlüssel",
 	"help.admin.unblacklist": "Entfernt einen Server von der Sperrliste",
 	"help.blacklist": "Schaltet um, ob es Benutzern erlaubt ist, mit dem Bot zu interagieren",
@@ -73,50 +73,50 @@
 	"help.help": "Zeigt Dir eine Liste aller Befehle an",
 	"help.invite": "Stellt einen Einladungslink für den Bot bereit",
 	"help.kb": "Durchsucht und durchstöbert die Wissensdatenbank",
-	"help.kb.browse": "Durchsucht Artikel der Wissensdatenbank nach Kategorie",
+	"help.kb.browse": "Zeigt Artikel der Wissensdatenbank nach Kategorie an",
 	"help.kb.search": "Durchsucht die Wissensdatenbank nach Artikeln",
 	"help.kb.send": "Teilt einen Artikel aus der Wissensdatenbank im Kanal",
 	"help.language": "Wechselt die Sprache, die der Bot benutzt",
 	"help.managetags": "Hinzufügen, Löschen oder Anzeigen von Tags",
 	"help.open": "Öffnet ein neues Ticket",
-	"help.panel": "Erstellt ein Panel, welches Benutzern ermöglicht, ein neues Ticket mit einem Klick zu öffnen",
+	"help.panel": "Erstellt ein Panel, mit dem Benutzer mit einem Klick ein Ticket öffnen können",
 	"help.premium": "Führe diesen Befehl aus, nachdem Du Premium gekauft hast, um es zu aktivieren",
-	"help.remove": "Entfernt einen Benutzer von einem Ticket",
-	"help.removeadmin": "Widerruft die Administratorenberechtigungen eines Benutzers oder einer Rolle",
+	"help.remove": "Entfernt einen Benutzer aus einem Ticket",
+	"help.removeadmin": "Widerruft die Administratorberechtigungen eines Benutzers oder einer Rolle",
 	"help.removesupport": "Widerruft die Support-Berechtigungen eines Benutzers oder einer Rolle",
 	"help.rename": "Benennt das aktuelle Ticket um",
 	"help.setup": "Ermöglicht Dir eine einfache Konfiguration des Bots",
 	"help.stats": "Zeigt Dir Statistiken über Benutzer, Support-Teammitglieder und den Server",
 	"help.statsserver": "Zeigt Dir Statistiken über den Server",
-	"help.tag": "Sendet einen Nachrichtenausschnitt",
+	"help.tag": "Sendet einen Textbaustein",
 	"help.tagdelete": "Löscht einen Tag",
 	"help.taggadd": "Fügt einen neuen Tag hinzu",
 	"help.taglist": "Zeigt alle Tags an",
-	"help.transfer": "Überträgt ein Ticket zu einem anderen Benutzer",
-	"help.unclaim": "Entfernt den Anspruch auf das aktuelle Ticket",
+	"help.transfer": "Überträgt ein beanspruchtes Ticket an einen anderen Benutzer",
+	"help.unclaim": "Gibt das aktuelle Ticket wieder frei",
 	"help.viewstaff": "Listet die Support-Teammitglieder und Rollen auf",
-	"help.vote": "Zeigt Dir einen Link, um für eine gratis, begrenzte Premium-Version abzustimmen",
+	"help.vote": "Zeigt Dir einen Link, um für kostenloses Premium abzustimmen",
 	"help.gdpr": "Verwalte Deine DSGVO-Datenanfragen",
-	"help.gdpr.delete": "Lösche Transkripte von deinen Servern oder anonymisiere deine Nachrichten",
-	"help.gdpr.export": "Exportiere die Daten, die wir über dich oder deine Server halten",
+	"help.gdpr.delete": "Lösche Transkripte von Deinen Servern oder anonymisiere Deine Nachrichten",
+	"help.gdpr.export": "Exportiere die Daten, die wir über Dich oder Deine Server speichern",
 	"help.gdpr.export.server": "Exportiere die Daten, die wir für einen Deiner Server speichern",
-	"help.gdpr.export.personal": "Export the personal data we hold about you",
+	"help.gdpr.export.personal": "Exportiere die persönlichen Daten, die wir über Dich speichern",
 	"open.success": "Neues Ticket geöffnet: %s",
 	"open.outside_support_hours": {
 		"title": "Dieses Panel ist derzeit geschlossen",
 		"message": "Bitte versuche es noch einmal während unserer Supportzeiten."
 	},
-	"setup.auto.category.failure": "Ich benötige die `Kanäle verwalten` Berechtigung",
+	"setup.auto.category.failure": "Ich benötige die Berechtigung `Kanäle verwalten`",
 	"setup.auto.category.success": "Ticket-Kategorie wurde erstellt",
-	"setup.auto.completed": "Einrichtung abgeschlossen! Klicke [hier](%s), um einen Reaktions-Panel einzurichten und die <@&%d> und <@&%d> Rollen zu Deinen Teammitgliedern hinzuzufügen",
-	"setup.auto.roles.failure": "Ich benötige die `Rollen verwalten` Berechtigung",
-	"setup.auto.roles.success": "`Tickets Admin` & `Tickets Support` Rollen wurden erstellt",
-	"setup.auto.transcript.failure": "Ich benötige die `Kanäle verwalten` Berechtigung",
+	"setup.auto.completed": "Einrichtung abgeschlossen! Klicke [hier](%s), um ein Reaktions-Panel einzurichten, und weise Deinen Support-Teammitgliedern die Rollen <@&%d> und <@&%d> zu",
+	"setup.auto.roles.failure": "Ich benötige die Berechtigung `Rollen verwalten`",
+	"setup.auto.roles.success": "Die Rollen `Tickets Admin` und `Tickets Support` wurden erstellt",
+	"setup.auto.transcript.failure": "Ich benötige die Berechtigung `Kanäle verwalten`",
 	"setup.auto.transcript.success": "Der Kanal <#%d> wurde erstellt",
 	"setup.ticket_limit.success": "Das Ticket-Limit wurde auf `%d` aktualisiert",
-	"setup.transcript.invalid": "Du musst einen gültigen Kanal im Server erwähnen (z.B. <#%d>)\\n**Beispiel:** `%s`",
+	"setup.transcript.invalid": "Du musst einen gültigen Kanal auf dem Server erwähnen (z. B. <#%d>)\\n**Beispiel:** `%s`",
 	"setup.transcript.success": "Der Transkript-Kanal wurde auf <#%d> geändert",
-	"commands.language.help_wanted": "Sprichst Du eine andere Sprache? Trete unserem [Support-Server](%s) bei, wenn Du daran interessiert bist, den Bot in weitere Sprachen zu übersetzen",
+	"commands.language.help_wanted": "Sprichst Du eine andere Sprache? Tritt unserem [Support-Server](%s) bei, wenn Du daran interessiert bist, den Bot in weitere Sprachen zu übersetzen",
 	"commands.rename.too_long": "Der Name des Kanals darf nicht länger als 100 Zeichen sein",
 	"commands.autoclose.configure": "Besuche das [Dashboard](%s), um die Einstellungen für das automatische Schließen zu ändern",
 	"help.autoclose": "Befehle zum automatischen Schließen",
@@ -124,9 +124,9 @@
 	"help.autoclose.configure": "Bearbeitet die Einstellungen für das automatische Schließen",
 	"commands.autoclose.exclude.success": "Dieses Ticket wurde vom automatischen Schließen ausgeschlossen",
 	"commands.claim.no_permission": "Nur Support-Teammitglieder können Tickets beanspruchen",
-	"commands.open.from": "Dieses Ticket wurde von [dieser Nachricht](%s) geöffnet.\n\n<@%d> sagte in <#%d>:\n```%s```",
+	"commands.open.from": "Dieses Ticket wurde über [diese Nachricht](%s) geöffnet.\n\n<@%d> sagte in <#%d>:\n```%s```",
 	"commands.open.from.moved": "Die Unterhaltung wurde in ein Ticket verschoben (<#%d>)",
-	"help.close_request": "Sendet eine Nachricht, in der der Benutzer gebeten wird, das Ticket zu schließen",
+	"help.close_request": "Bittet den Benutzer zu bestätigen, dass das Ticket geschlossen werden kann",
 	"close.reason_too_long": "Der Grund darf nicht länger als 255 Zeichen sein",
 	"commands.close_request.success": "Deine Schließanfrage wurde erfolgreich gesendet",
 	"commands.close_request.close_at": "Schließt automatisch am",
@@ -135,13 +135,13 @@
 	"commands.close_request.no_permission": "Nur der Benutzer, der das Ticket geöffnet hat, kann auf die Schließanfrage antworten",
 	"commands.close_request.denied": "<@%d> hat die Schließanfrage abgelehnt",
 	"generic.error": "Fehler",
-	"feedback.disabled": "Dieser Server hat Rückmeldungen deaktiviert",
-	"feedback.success": "Deine Rückmeldung wurde dokumentiert",
+	"feedback.disabled": "Dieser Server hat Feedback deaktiviert",
+	"feedback.success": "Dein Feedback wurde gespeichert",
 	"generic.success": "Erfolg",
 	"button.guild_only": "Diese Schaltfläche muss auf einem Server verwendet werden",
 	"button.dms_only": "Diese Schaltfläche muss in Direktnachrichten verwendet werden",
 	"commands.tag.generic": "Tag",
-	"commands.tags.delete.success": "Tag %s wurde gelöscht",
+	"commands.tags.delete.success": "Tag `%s` wurde gelöscht",
 	"generic.ticket": "Ticket",
 	"generic.title.premium_only": "Premium-Befehl",
 	"generic.admin": "Administrator",
@@ -153,12 +153,12 @@
 	"generic.title.invite": "Einladung",
 	"generic.title.close": "Schließen",
 	"generic.title.claim": "Beanspruchen",
-	"generic.title.unclaim": "Zuweisung aufheben",
+	"generic.title.unclaim": "Freigeben",
 	"generic.title.blacklisted": "Gesperrt",
 	"generic.title.blacklist": "Sperrliste",
 	"generic.error.blacklisted": "Du wurdest auf diesem Server gesperrt",
-	"generic.error.guild_blacklisted": "Dieser Server ist von der Verwendung dieses Bots gesperrt",
-	"generic.error.user_blacklisted": "Du bist von der Verwendung dieses Bots gesperrt",
+	"generic.error.guild_blacklisted": "Dieser Server ist für die Verwendung dieses Bots gesperrt",
+	"generic.error.user_blacklisted": "Du bist für die Verwendung dieses Bots gesperrt",
 	"commands.blacklist.add.success": "<@%d> wurde zur Sperrliste hinzugefügt",
 	"commands.blacklist.remove.success": "<@%d> wurde von der Sperrliste entfernt",
 	"generic.title.add_admin": "Administrator hinzufügen",
@@ -183,7 +183,7 @@
 	"commands.close_request.deny": "Ablehnen & Offen lassen",
 	"commands.premium.success": "Premium wurde für **%d** Tage aktiviert",
 	"generic.title.claimed": "Beanspruchtes Ticket",
-	"generic.title.unclaimed": "Unbeanspruchtes Ticket",
+	"generic.title.unclaimed": "Freigegebenes Ticket",
 	"generic.title.add": "Hinzufügen",
 	"commands.add.success": "<@%s> wurde zu <#%d> hinzugefügt",
 	"commands.add.role_thread": "Aufgrund von Discord-Einschränkungen können Rollen nicht zu Thread-Tickets hinzugefügt werden",
@@ -193,21 +193,21 @@
 	"open.feature_unavailable": "Ticket-Erstellung ist vorübergehend nicht verfügbar. Bitte versuche es in Kürze erneut.",
 	"open.panel_cooldown": "Du musst etwas warten, bevor Du ein weiteres Ticket dieses Typs öffnen kannst. Versuche es %s erneut.",
 	"commands.claim.thread": "Aufgrund von Discord-Einschränkungen unterstützt das Beanspruchen keine Threads",
-	"generic.join_support_server": "Trete dem Support-Server bei",
+	"generic.join_support_server": "Support-Server beitreten",
 	"commands.open.guild_channel_limit": "Dieser Server hat das Discord-Kanal-Limit von 500 Kanälen erreicht",
 	"commands.open.missing_form_answer": "Du musst die Frage `%s` beantworten",
 	"close.no_permission": "Du bist nicht berechtigt, dieses Ticket zu schließen",
 	"": {
-		"generic.title.close_with_reason": "Schließen mit Begründung",
-		"generic.reason": "Begründung"
+		"generic.title.close_with_reason": "Mit Grund schließen",
+		"generic.reason": "Grund"
 	},
 	"close": {
 		"reason": {
-			"placeholder": "Grund für das Schließen des Tickets, z.B. „gelöst“",
+			"placeholder": "Grund für das Schließen des Tickets, z. B. „gelöst“",
 			"not_predefined": "Bitte wähle einen der vordefinierten Gründe aus",
-			"missing": "Wähle einen Grund oder gib deinen eigenen Grund ein",
+			"missing": "Wähle einen Grund oder gib Deinen eigenen Grund ein",
 			"custom": "Benutzerdefinierter Grund",
-			"custom_description": "Nur verwenden, wenn kein Grund oben ausgewählt ist"
+			"custom_description": "Wird nur verwendet, wenn oben kein Grund ausgewählt ist"
 		},
 		"success": "Das Ticket wurde von <@%d> geschlossen",
 		"rate": {
@@ -222,16 +222,16 @@
 			"disabled": "Der Befehl `%s` ist auf diesem Server deaktiviert: Bitte benutze ein Ticket-Panel, um ein Ticket zu öffnen",
 			"threads": {
 				"cant_see_parent_channel": "<@%d> konnte nicht zum Ticket hinzugefügt werden: Stelle sicher, dass der Benutzer die Berechtigung hat, den Hauptkanal (<#%d>) des Threads zu sehen",
-				"cant_message_in_threads": "Dir fehlt die Berechtigung `Nachrichten in Threads senden` in <#%d>, die benötigt wird, um ein Ticket zu eröffnen. Bitte frage einen Serveradministrator, diese Berechtigung über Deine Rollen oder die Berechtigungseinstellungen des Kanals zu gewähren, und versuche es erneut."
+				"cant_message_in_threads": "Dir fehlt die Berechtigung `Nachrichten in Threads senden` in <#%d>, die benötigt wird, um ein Ticket zu eröffnen. Bitte einen Serveradministrator, diese Berechtigung über Deine Rollen oder die Berechtigungseinstellungen des Kanals zu gewähren, und versuche es erneut."
 			}
 		},
 		"switch_panel": {
 			"invalid_panel": "Ungültiges Panel: Du musst ein Panel aus dem Dropdown-Menü auswählen",
-			"success": "Dieses Ticket wurde von <@%[2]d> zum `%[1]s` Panel verschoben",
-			"non_thread_to_thread": "Du kannst nicht zu einem Panel wechseln, das Threads von einem Nicht-Thread-Ticket verwendet",
-			"claimer_no_access_title": "Panel verschieben blockiert",
-			"claimer_no_access": "Der Ticket-Bearbeiter (<@%d>) hat keinen Zugriff auf das ausgewählte Panel.",
-			"auto_unclaimed": "Das Ticket wurde von <@%[2]d> in das Panel `%[1]s` verschoben.\n\nDer Anspruch auf dieses Tickets wurde automatisch entfernt, da <@%[3]d> keinen Zugriff auf das neue Panel hat."
+			"success": "<@%[2]d> hat das Ticket-Panel zu `%[1]s` gewechselt",
+			"non_thread_to_thread": "Du kannst von einem Nicht-Thread-Ticket nicht zu einem Panel wechseln, das Threads verwendet",
+			"claimer_no_access_title": "Panel-Wechsel blockiert",
+			"claimer_no_access": "Der Benutzer, der das Ticket beansprucht hat (<@%d>), hat keinen Zugriff auf das ausgewählte Panel.",
+			"auto_unclaimed": "<@%[2]d> hat das Ticket-Panel zu `%[1]s` gewechselt.\n\nDas Ticket wurde automatisch freigegeben, da <@%[3]d> keinen Zugriff auf das neue Panel hat."
 		},
 		"blacklist": {
 			"staff": "Support-Teammitglieder können nicht gesperrt werden",
@@ -252,7 +252,7 @@
 		},
 		"addsupport": {
 			"confirm": "Bitte bestätige, dass Du %s zum Standard-Support-Team hinzufügen möchtest",
-			"everyone": "Du kannst die `@everyone` Rolle nicht als Support-Teammitglied hinzufügen"
+			"everyone": "Du kannst die `@everyone`-Rolle nicht als Support-Teammitglied hinzufügen"
 		},
 		"addadmin": {
 			"confirm": "Bitte bestätige, dass Du %s als Bot-Administrator hinzufügen möchtest"
@@ -266,7 +266,7 @@
 			}
 		},
 		"language": {
-			"content": "Die verfügbaren Sprachen und deren Übersetzungsfortschritte sind wie folgt:\n%s",
+			"content": "Verfügbare Sprachen und ihr Übersetzungsfortschritt:\n%s",
 			"success": "Die Serversprache wurde zu **%s** (%s) geändert",
 			"select": "Wähle eine Sprache (%c-%c)"
 		},
@@ -288,16 +288,16 @@
 			"key": "Schlüssel",
 			"check_again": "Erneut überprüfen",
 			"subscription_found": "Abonnement gefunden!",
-			"subscription_found_content": "Um Dein Abonnement auf diesem Server zu aktivieren, muss Dich der Serverinhaber als (<@%d>) **Administrator** (Rollen werden ignoriert) über den %s-Befehl hinzufügen.\\n\\nDu kannst mit dem %s-Befehl prüfen, ob Du als Administrator hinzugefügt worden bist.",
-			"activate_key": "Aktiviere einen Premium-Schlüssel",
+			"subscription_found_content": "Um Dein Abonnement auf diesem Server zu aktivieren, muss Dich der Serverinhaber (<@%d>) über den %s-Befehl als Administrator-**Benutzer** hinzufügen (Rollen werden ignoriert).\\n\\nDu kannst mit dem %s-Befehl prüfen, ob Du als Administrator hinzugefügt worden bist.",
+			"activate_key": "Premium-Schlüssel aktivieren",
 			"checking": "Premium-Status wird überprüft...",
 			"please_wait": "Bitte warten...",
 			"success_after_check": "Premium ist nun auf diesem Server aktiviert!",
-			"link_patreon_account": "Verbinde Deinen Patreon-Account",
-			"no_subscription": "Es konnte keine aktive Patreon-Mitgliedschaft gefunden werden, die mit Deinem Discord-Account verbunden ist. Stelle sicher, dass Du [Deinen Patreon-Account mit Deinem Discord-Account verbunden](%s) hast und weitere 10 Minuten gewartet hast.",
+			"link_patreon_account": "Patreon-Account verknüpfen",
+			"no_subscription": "Es konnte kein aktives Patreon-Abonnement gefunden werden, das mit Deinem Discord-Account verbunden ist. Stelle sicher, dass Du [Deinen Patreon-Account mit Deinem Discord-Account verbunden](%s) hast und weitere 10 Minuten gewartet hast.",
 			"open_form": "Formular öffnen",
 			"open_form_description": "Klicke auf die Schaltfläche unten, um das Formular erneut zu öffnen",
-			"use_key_anyway": "Verwende trotzdem einen Premium-Schlüssel",
+			"use_key_anyway": "Trotzdem Premium-Schlüssel verwenden",
 			"already_purchased_title": "Hast Du bereits Premium gekauft?",
 			"already_purchased_description": "Falls Du Premium bereits gekauft hast, wähle die Zahlungsmethode aus dem Dropdown-Menü aus, um zu beginnen",
 			"giveaway_key": "Gewinnspiel-Schlüssel",
@@ -315,7 +315,7 @@
 			},
 			"about": "Premium gibt Dir Zugang zu mehr Panels, Statistiken, einem personalisierten Bot und mehr! Besuche unsere [Webseite](%s), um mehr zu erfahren.",
 			"already_activated": "Gute Nachrichten! Premium ist bereits auf diesem Server aktiviert.",
-			"already_activated_whitelabel": "Gute Nachrichten! Premium ist bereits auf diesem Server aktiviert.\n\nFür Hilfe mit Whitelabel, lies [unsere Whitelabel-Anleitung](%s).",
+			"already_activated_whitelabel": "Gute Nachrichten! Premium ist bereits auf diesem Server aktiviert.\n\nFür Hilfe mit Whitelabel lies [unsere Whitelabel-Anleitung](%s).",
 			"discord": {
 				"no_subscription": "Premium kann direkt in Discord gekauft werden. Klicke auf die Schaltfläche unter dieser Nachricht, um die Abonnement-Verwaltung zu öffnen.\n\nNach dem Kauf gib uns bitte bis zu 5 Minuten Zeit, um das Abonnement zu erkennen."
 			},
@@ -362,10 +362,10 @@
 		},
 		"edit": {
 			"title": "Ticket-Einstellungen bearbeiten",
-			"description": "Unten können verschiedene Einstellungen für dieses Ticket vorgenommen werden.",
+			"description": "Unten kannst Du verschiedene Einstellungen für dieses Ticket bearbeiten.",
 			"labels": {
 				"title": "Labels bearbeiten",
-				"description": "Bearbeite die zu diesem Ticket zugewiesenen Labels",
+				"description": "Bearbeite die diesem Ticket zugewiesenen Labels",
 				"update_modal": {
 					"title": "Ticket-Labels aktualisieren",
 					"select_menu_title": "Labels",
@@ -387,7 +387,7 @@
 		"website": "Unsere Webseite"
 	},
 	"help": {
-		"switch_panel": "Wechselt ein Ticket zu einem anderen Ticket-Panel und ändert die Kanal-Kategorie, Support-Teams usw.",
+		"switch_panel": "Wechselt das Ticket-Panel eines Tickets und ändert Kanal-Kategorie, Support-Teams usw.",
 		"jump_to_top": "Zeigt eine Schaltfläche, um zum Anfang des Tickets zu springen",
 		"on_call": "Markiert Dich als verfügbar, um in neuen Tickets automatisch hinzugefügt und markiert zu werden",
 		"reopen": "Öffnet ein zuvor geschlossenes Ticket erneut",
@@ -396,7 +396,7 @@
 	},
 	"setup": {
 		"auto": {
-			"docs": "Möchtest Du mehr entdecken? Unsere [Dokumentation](%s) wird Dir zeigen, wie Du alle Aspekte des Bots konfigurieren kannst!"
+			"docs": "Möchtest Du mehr entdecken? Unsere [Dokumentation](%s) zeigt Dir, wie Du jeden Aspekt des Bots konfigurieren kannst!"
 		},
 		"threads": {
 			"no_notification_channel": "Du musst einen Ticket-Benachrichtigungskanal angeben",
@@ -415,7 +415,7 @@
 	},
 	"open": {
 		"thread_in_announcement_channel": "In Ankündigungskanälen können keine Threads erstellt werden",
-		"panel_force_disabled": "Dieses Panel wurde deaktiviert. Bitte frage einen Serveradministrator, Premium erneut zu aktivieren und %s auszuführen, um das Panel wieder zu aktivieren.",
+		"panel_force_disabled": "Dieses Panel wurde deaktiviert. Bitte einen Serveradministrator, Premium erneut zu aktivieren und %s auszuführen, um das Panel wieder zu aktivieren.",
 		"panel_disabled": "Die Serveradministratoren haben das Öffnen dieses Ticket-Typs deaktiviert",
 		"acl": {
 			"no_allow_rules": "Der Zugriff auf diese Art von Ticket wurde für alle Rollen deaktiviert",
@@ -431,11 +431,11 @@
 		"section": {
 			"transcript": "### **Optionen zum Löschen von Transkripten**\n-# _Lösche Transkripte von Servern, die Dir gehören_",
 			"message": "### **Optionen zur Anonymisierung von Nachrichten**\n-# _Anonymisiere Deine Nachrichten in Transkripten ausgewählter Server_",
-			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Persönliche Daten exportieren**\n-# _Daten exportieren, die wir über Dich halten (DSGVO Artikel 15, Auskunftsrecht der betroffenen Person)_"
+			"export_guild": "### **Server-Daten exportieren**\n-# _Exportiere die Daten, die wir für Server speichern, die Dir gehören (Art. 15 DSGVO, Auskunftsrecht der betroffenen Person)_",
+			"export_user": "### **Persönliche Daten exportieren**\n-# _Exportiere die Daten, die wir über Dich speichern (Art. 15 DSGVO, Auskunftsrecht der betroffenen Person)_"
 		},
 		"warning": "### **Wichtige Informationen**\n* Das Löschen ist **dauerhaft** und kann nicht rückgängig gemacht werden\n* Du kannst nur Transkripte von Servern löschen, die **Dir** gehören\n* Nur **Deine** Nachrichten können in Transkripten anonymisiert werden\n* Die Bearbeitung kann bis zu **30 Tage** dauern\n* Deine Anfrage wird in einer **Warteschlange** verarbeitet",
-		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
+		"export_info": "### **Wichtige Informationen**\n* **Alle Daten** deckt jede Kategorie ab, einschließlich aller Transkripte\n* **Bestimmte Daten** lässt Dich die Kategorien auswählen und optional auch bestimmte Tickets\n* Transkripte in einem persönlichen Export enthalten nur Deine eigenen Nachrichten\n* Deine Anfrage wird in einer **Warteschlange** verarbeitet\n* Du kannst einen Export jedes Typs alle **24 Stunden** anfordern\n* Wenn der Export bereit ist, kannst Du ihn **30 Tage lang** vom Dashboard herunterladen",
 		"resources": "### **Ressourcen**\n[Was ist die DSGVO?](%s)\n[Recht auf Löschung](%s)\n[Auskunftsrecht](%s)",
 		"button": {
 			"all_transcripts": "Alle Transkripte von Servern",
@@ -443,31 +443,31 @@
 			"all_messages": "Alle Deine Nachrichten auf Servern",
 			"specific_messages": "Deine Nachrichten in bestimmten Tickets",
 			"export_all": "Alle Daten",
-			"export_specific": "Spezifische Daten"
+			"export_specific": "Bestimmte Daten"
 		},
 		"language_option": "Sprache",
 		"modal": {
 			"all_transcripts": "Alle Transkripte von Servern löschen",
 			"specific_transcripts": "Bestimmte Transkripte löschen",
-			"all_messages": "Anonymisiere Deine Nachrichten auf Servern",
-			"specific_messages": "Anonymisiere Deine Nachrichten in bestimmten Tickets",
-			"export_guild": "Export All Server Data",
-			"export_guild_specific": "Spezifische Server-Daten exportieren",
-			"export_user_specific": "Spezifische persönliche Daten exportieren",
+			"all_messages": "Deine Nachrichten auf Servern anonymisieren",
+			"specific_messages": "Nachrichten bestimmter Tickets anonymisieren",
+			"export_guild": "Alle Server-Daten exportieren",
+			"export_guild_specific": "Bestimmte Server-Daten exportieren",
+			"export_user_specific": "Bestimmte persönliche Daten exportieren",
 			"select_server": "Wähle einen Server aus",
 			"select_servers": "Wähle einen oder mehrere Server aus",
 			"server_id": {
 				"label": "Server-ID",
 				"placeholder": "Gib die Server-ID ein",
-				"export_description": "Optional. Pick a server only when you enter ticket IDs."
+				"export_description": "Optional. Wähle nur dann einen Server aus, wenn Du Ticket-IDs eingibst."
 			},
 			"server_ids": {
 				"label": "Server-IDs",
-				"placeholder": "Gib die Server-IDs durch Kommas getrennt ein (z.B. 1071167333265047653, 1412752753348055111)"
+				"placeholder": "Gib die Server-IDs durch Kommas getrennt ein (z. B. 1071167333265047653, 1412752753348055111)"
 			},
 			"ticket_ids": {
 				"label": "Ticket-IDs",
-				"placeholder": "Gib die Ticket-IDs durch Kommas getrennt ein (z.B. 123, 456, 789)",
+				"placeholder": "Gib die Ticket-IDs durch Kommas getrennt ein (z. B. 123, 456, 789)",
 				"export_description": "Optional. Benötigt die Transkript-Kategorie. Leer lassen für alle Transkripte."
 			},
 			"categories": {
@@ -479,23 +479,23 @@
 			"guild": {
 				"settings": {
 					"name": "Einstellungen",
-					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
+					"description": "Ticket-, Beanspruchungs-, Farb- und Spracheinstellungen, Staff-Override und Dashboard-Einführung"
 				},
 				"panels": {
 					"name": "Panels",
-					"description": "Panels mit ihren Willkommensnachrichten, Erwähnungen, Teams, Zugriffsregeln und Schließungsgründen"
+					"description": "Panels mit ihren Willkommensnachrichten, Erwähnungen, Teams, Zugriffsregeln und Schließgründen"
 				},
 				"support_hours": {
-					"name": "Support-Zeiten",
-					"description": "Support-Zeiten auf Deinen Panels festgelegt"
+					"name": "Supportzeiten",
+					"description": "Für Deine Panels festgelegte Supportzeiten"
 				},
 				"multi_panels": {
 					"name": "Multi-Panels",
-					"description": "Multi-panels and the panels they contain"
+					"description": "Multi-Panels und die Panels, die sie enthalten"
 				},
 				"forms": {
 					"name": "Formulare",
-					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+					"description": "Formulare mit ihren Eingaben und API-Einstellungen (geheime Header-Werte werden zurückgehalten)"
 				},
 				"tags": {
 					"name": "Tags",
@@ -503,11 +503,11 @@
 				},
 				"staff": {
 					"name": "Support-Team",
-					"description": "Support teams, staff permissions and on-call members"
+					"description": "Support-Teams, Support-Berechtigungen und verfügbare Mitglieder"
 				},
 				"blacklist": {
 					"name": "Sperrliste",
-					"description": "Benutzer und Rollen, die im Server gesperrt sind"
+					"description": "Benutzer und Rollen, die auf dem Server gesperrt sind"
 				},
 				"knowledge_base": {
 					"name": "Wissensdatenbank",
@@ -515,23 +515,23 @@
 				},
 				"integrations": {
 					"name": "Integrationen",
-					"description": "Auf dem Server aktivierte Integrationen (geheime Werte sind zurückgehalten)"
+					"description": "Auf dem Server aktivierte Integrationen (geheime Werte werden zurückgehalten)"
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+					"description": "Tickets mit Mitgliedern, Beanspruchungen, Labels, Schließgründen, Bewertungen und Umfrageantworten"
 				},
 				"transcripts": {
 					"name": "Transkripte",
 					"description": "Transkripte von geschlossenen Tickets"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "The server's dashboard audit log"
+					"name": "Audit-Log",
+					"description": "Das Dashboard-Audit-Log des Servers"
 				},
 				"gallery": {
 					"name": "Galerie",
-					"description": "Von diesem Server eingereichte Galerie-Angebote"
+					"description": "Von diesem Server eingereichte Galerie-Einträge"
 				}
 			},
 			"user": {
@@ -541,58 +541,58 @@
 				},
 				"account": {
 					"name": "Benutzerkonto",
-					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
+					"description": "Dein Dashboard-Konto, dessen Serverliste, ggf. Rolle im Bot-Team und Teilnahme an Funktionstests"
 				},
 				"notifications": {
 					"name": "Benachrichtigungen",
-					"description": "Benachrichtigungen, die dir im Dashboard gesendet wurden"
+					"description": "Benachrichtigungen, die Dir im Dashboard gesendet wurden"
 				},
 				"tickets": {
 					"name": "Tickets",
-					"description": "Records of tickets you opened or took part in, with their close reasons"
+					"description": "Tickets, die Du geöffnet oder an denen Du teilgenommen hast, mit ihren Schließgründen"
 				},
 				"staff_activity": {
-					"name": "Mitarbeiteraktivität",
-					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+					"name": "Support-Aktivität",
+					"description": "Deine Rollen, Teams, Beanspruchungen, Schließanfragen, Antwortzeiten und geschlossenen Tickets"
 				},
 				"premium": {
 					"name": "Premium",
-					"description": "Deine Premiumkäufe, Schlüssel, Ansprüche und Stimmen"
+					"description": "Deine Premium-Käufe, Schlüssel, Berechtigungen und Stimmen"
 				},
 				"affiliate": {
-					"name": "Affiliate",
-					"description": "Your affiliate code and referrals"
+					"name": "Partner",
+					"description": "Dein Partner-Code und Deine Empfehlungen"
 				},
 				"whitelabel": {
 					"name": "Whitelabel",
-					"description": "Dein Whitelabel-Bot, seine Server, sein Status und Fehler (das Bot-Token ist zurückgehalten)"
+					"description": "Dein Whitelabel-Bot, seine Server, Statusmeldungen und Fehler (Bot-Token wird zurückgehalten)"
 				},
 				"integrations": {
 					"name": "Integrationen",
-					"description": "Benutzerdefinierte Integrationen, die Du erstellt hast (geheime Werte sind zurückgehalten)"
+					"description": "Benutzerdefinierte Integrationen, die Du erstellt hast (geheime Werte werden zurückgehalten)"
 				},
 				"gallery": {
 					"name": "Galerie",
-					"description": "Galerielisten, die Du eingereicht hast"
+					"description": "Galerie-Einträge, die Du eingereicht hast"
 				},
 				"feedback": {
 					"name": "Rückmeldung",
-					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+					"description": "Dein Feedback zur Wissensdatenbank sowie Bewertungen und Umfrageantworten zu Deinen Tickets"
 				},
 				"blacklists": {
-					"name": "Blacklists",
-					"description": "Sperrlisten-Einträge über Dich oder Deine Server (Gründe sind zurückgehalten)"
+					"name": "Sperrlisten",
+					"description": "Sperrlisten-Einträge über Dich oder Server, die Dir gehören (Gründe werden zurückgehalten)"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "Änderungen, die Du auf dem Dashboard vorgenommen hast"
+					"name": "Audit-Log",
+					"description": "Änderungen, die Du im Dashboard vorgenommen hast"
 				},
 				"gdpr_requests": {
 					"name": "DSGVO-Anfragen",
 					"description": "Deine vorherigen DSGVO-Anfragen und deren Status"
 				},
 				"discord_data": {
-					"name": "Discord data",
+					"name": "Discord-Daten",
 					"description": "Dein Discord-Profil und Server-Mitgliedsdaten aus unserem Zwischenspeicher"
 				},
 				"transcripts": {
@@ -606,25 +606,25 @@
 			"all_transcripts": "**Anfragetyp:** Alle Transkripte von einem Server löschen, der Dir gehört\n**Server:** %s",
 			"all_transcripts_multi": "**Anfragetyp:** Alle Transkripte von Servern, die Dir gehören, löschen\n**Server:**\n* %s",
 			"specific_transcripts": "**Anfragetyp:** Bestimmte Transkripte von einem Server löschen\n**Server:** %s\n**Ticket-IDs:** %s",
-			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten im ausgewählten Server anonymisieren\n**Server:** %s",
-			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten in den ausgewählten Servern anonymisieren\n**Server:**\n* %s",
+			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten auf dem ausgewählten Server anonymisieren\n**Server:** %s",
+			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten auf den ausgewählten Servern anonymisieren\n**Server:**\n* %s",
 			"specific_messages": "**Anfragetyp:** Deine Nachrichten in bestimmten Tickets anonymisieren\n**Server:** %s\n**Ticket-IDs:** %s",
-			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
-			"export_guild_multi": "**Anfragetyp:** Exportiere Daten von Servern, die Du besitzt\n**Server:**\n* %s\n**Daten:**\n* %s",
-			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
+			"export_guild": "**Anfragetyp:** Daten von einem Server exportieren, der Dir gehört\n**Server:** %s\n**Daten:**\n* %s",
+			"export_guild_multi": "**Anfragetyp:** Daten von Servern exportieren, die Dir gehören\n**Server:**\n* %s\n**Daten:**\n* %s",
+			"export_user": "**Anfragetyp:** Deine persönlichen Daten exportieren\n**Daten:**\n* %s",
 			"transcripts_all": "%s (alle)",
 			"transcripts_specific": "%s (nur Tickets %s von %s)",
 			"export_download": "\n\nWenn Dein Export fertig ist, kannst Du ihn 30 Tage lang vom Dashboard herunterladen.",
 			"export_button": "Daten exportieren",
-			"warning": "\n\n⚠️ **Achtung:** Diese Aktion ist endgültig und kann nicht rückgängig gemacht werden.\n\nVerstehst Du und akzeptierst Du, dass sie endgültig ist?",
-			"button": "Bestätigen - Ich habe verstanden"
+			"warning": "\n\n⚠️ **Achtung:** Diese Aktion ist endgültig und kann nicht rückgängig gemacht werden.\n\nVerstehst und akzeptierst Du, dass diese Aktion endgültig ist?",
+			"button": "Bestätigen – Ich habe verstanden"
 		},
 		"queued": {
 			"title": "DSGVO-Anfrage eingereiht",
 			"all_transcripts": "**Anfragetyp:** Alle Transkripte von einem Server löschen\n**Server:** %s",
 			"all_transcripts_multi": "**Anfragetyp:** Alle Transkripte von Servern löschen\n**Server:**\n* %s",
 			"specific_transcripts": "**Anfragetyp:** Bestimmte Transkripte löschen\n**Server:** %s\n**Ticket-IDs:** %s",
-			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten in einem Server anonymisieren\n**Server:** %s",
+			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten auf einem Server anonymisieren\n**Server:** %s",
 			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten auf Servern anonymisieren\n**Server:**\n* %s",
 			"specific_messages": "**Anfragetyp:** Deine Nachrichten in bestimmten Tickets anonymisieren\n**Server:** %s\n**Ticket-IDs:** %s",
 			"footer": "\n\nDeine Anfrage wurde zur Verarbeitung in die Warteschlange gestellt.\nDie Verarbeitung kann je nach Anzahl der Transkripte einige Zeit dauern."
@@ -634,14 +634,14 @@
 			"all_transcripts": "**Anfragetyp:** Alle Transkripte von einem Server löschen\n**Server:** %s\n**Gelöschte Transkripte:** %d",
 			"all_transcripts_multi": "**Anfragetyp:** Alle Transkripte von Servern löschen\n**Server:**\n* %s\n**Gelöschte Transkripte:** %d",
 			"specific_transcripts": "**Anfragetyp:** Bestimmte Transkripte löschen\n**Server:** %s\n**Gelöschte Transkripte:** %d",
-			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten in einem Server anonymisieren\n**Server:** %s\n**Anonymisierte Nachrichten:** %d",
-			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten in Servern anonymisieren\n**Server:**\n* %s\n**Anonymisierte Nachrichten:** %d",
+			"all_messages": "**Anfragetyp:** Alle Deine Nachrichten auf einem Server anonymisieren\n**Server:** %s\n**Anonymisierte Nachrichten:** %d",
+			"all_messages_multi": "**Anfragetyp:** Alle Deine Nachrichten auf Servern anonymisieren\n**Server:**\n* %s\n**Anonymisierte Nachrichten:** %d",
 			"specific_messages": "**Anfragetyp:** Deine Nachrichten in bestimmten Tickets anonymisieren\n**Server:** %s\n**Anonymisierte Nachrichten:** %d",
 			"export_guild": "**Anfragetyp:** Server-Datenexport\n**Server:** %s",
 			"export_guild_multi": "**Anfragetyp:** Server-Datenexport\n**Server:**\n* %s",
 			"export_user": "**Anfragetyp:** Export persönlicher Daten",
 			"export_ready": "\n\nDein Export ist fertig. Du kannst ihn 30 Tage lang vom Dashboard herunterladen.",
-			"export_no_data": "\n\nEs wurden keine Daten für diesen Export gefunden, sodass keine Datei erstellt wurde. Es zählt nicht zu Deinem 24-Stunden-Exportlimit.",
+			"export_no_data": "\n\nEs wurden keine Daten für diesen Export gefunden, sodass keine Datei erstellt wurde. Dies zählt nicht zu Deinem 24-Stunden-Exportlimit.",
 			"download_button": "Herunterladen",
 			"error": "\n\n**⚠️ Fehler:** %s"
 		},
@@ -652,23 +652,23 @@
 		},
 		"error": {
 			"no_servers": "Keine Server gefunden, bei denen Du Serverinhaber bist und Transkripte vorhanden sind.",
-			"no_owned_servers": "No servers found where you are the owner.",
-			"no_message_servers": "Keine Server gefunden, wo Du Nachrichten in Ticket-Transkripten hast.",
+			"no_owned_servers": "Keine Server gefunden, deren Serverinhaber Du bist.",
+			"no_message_servers": "Keine Server gefunden, auf denen Du Nachrichten in Ticket-Transkripten hast.",
 			"invalid_server_id": "Ungültige Server-ID angegeben.",
-			"invalid_ticket_ids": "Ungültige Ticket-IDs angegeben. Bitte gib numerische Ticket-IDs durch Kommas getrennt ein (z.B. 123, 456, 789).",
-			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
+			"invalid_ticket_ids": "Ungültige Ticket-IDs angegeben. Bitte gib numerische Ticket-IDs durch Kommas getrennt ein (z. B. 123, 456, 789).",
+			"invalid_ticket_ids_list": "Diese Ticket-IDs können nicht verwendet werden: %s\n\nGib die IDs von geschlossenen Tickets ein, die ein Transkript auf dem ausgewählten Server haben, und trenne sie durch Kommas (z. B. 123, 456, 789). Für einen persönlichen Export können nur Tickets verwendet werden, die Du geöffnet oder an denen Du teilgenommen hast.",
 			"ticket_ids_need_transcripts": "Ticket-IDs können nur verwendet werden, wenn **Transkripte** eine der ausgewählten Kategorien ist.",
-			"server_and_ticket_ids": "Wähle einen Server aus und gib die Ticket-IDs zusammen ein, oder lasse beide leer, um alle Deine Transkripte zu exportieren.",
-			"not_owner_servers": "You must be the owner of every server you choose. Not owned: %s",
+			"server_and_ticket_ids": "Wähle einen Server aus und gib zusätzlich Ticket-IDs ein, oder lass beides leer, um alle Deine Transkripte zu exportieren.",
+			"not_owner_servers": "Du musst Serverinhaber aller ausgewählten Server sein. Nicht Serverinhaber von: %s",
 			"queue_failed": "DSGVO-Anfrage konnte nicht in die Warteschlange aufgenommen werden. Bitte versuche es später erneut.",
 			"confirmation_expired": "Diese Bestätigung ist abgelaufen oder wurde bereits verwendet. Bitte führe den Befehl erneut aus.",
-			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
+			"bot_not_in_server": "Der Bot ist nicht auf folgenden Servern, weshalb nicht überprüft werden kann, ob Du Serverinhaber bist:\n* %s\n\nBitte füge den Bot zum Server hinzu und versuche es erneut.",
 			"worker_offline": "Der DSGVO-Verarbeitungsdienst ist derzeit nicht verfügbar. Bitte versuche es später erneut oder kontaktiere den Support, falls das Problem weiterhin besteht.",
 			"export_limited": "Du kannst alle 24 Stunden einen Export dieses Typs anfordern. Du kannst Deinen nächsten %s (%s) anfordern."
 		}
 	},
 	"errors": {
-		"unknown_channel": "Ein erforderlicher Kanal wurde nicht gefunden – vermutlich wurde er gelöscht.\nBitte wende Dich an einen Serveradministrator, der das [Dashboard](%s) öffnet und prüft, ob alle Kanaleinstellungen korrekt konfiguriert sind.",
+		"unknown_channel": "Ein erforderlicher Kanal wurde nicht gefunden – vermutlich wurde er gelöscht.\n\nBitte wende Dich an einen Serveradministrator, der das [Dashboard](%s) öffnet und prüft, ob alle Kanaleinstellungen korrekt konfiguriert sind.",
 		"unknown_guild": "Der Server wurde nicht gefunden.",
 		"unknown_member": "Der Benutzer wurde nicht gefunden. Möglicherweise hat die Person den Server verlassen oder wurde gebannt.",
 		"unknown_message": "Die Nachricht, mit der Du interagieren möchtest, wurde gelöscht.\n\nBitte führe die Aktion mit einer anderen Nachricht erneut aus.",
@@ -677,23 +677,23 @@
 		"unknown_category": "Eine erforderliche Kategorie wurde nicht gefunden – vermutlich wurde sie gelöscht.\n\nBitte wende Dich an einen Serveradministrator, der im [Dashboard](%s) diesem Ticket-Panel eine gültige Kanal-Kategorie zuweist.",
 		"unknown_interaction": "Diese Interaktion ist abgelaufen.\n\nBitte versuche die Aktion erneut.",
 		"max_webhooks": "Die maximale Anzahl an Webhooks auf diesem Server wurde erreicht.\n\nBitte wende Dich an einen Serveradministrator, der ungenutzte Webhooks entfernt, und versuche es dann erneut.",
-		"max_channels": "Dein Ticket konnte nicht geöffnet werden, da dieser Server das Discord-Kanal-Limit (500) erreicht hat.\n\nBitte frage einen Serveradministrator, einige Tickets zu schließen oder ungenutzte Kanäle zu löschen, bevor Du ein neues Ticket öffnest.",
+		"max_channels": "Dein Ticket konnte nicht geöffnet werden, da dieser Server das Discord-Kanal-Limit (500) erreicht hat.\n\nBitte einen Serveradministrator, einige Tickets zu schließen oder ungenutzte Kanäle zu löschen, bevor Du ein neues Ticket öffnest.",
 		"interaction_acknowledged": "Diese Interaktion wurde bereits verarbeitet.\n\nWenn Du die Aktion erneut durchführen musst, starte bitte eine neue Interaktion.",
 		"missing_permissions": {
 			"title": "Mir fehlen die folgenden Berechtigungen, die für diese Aktion erforderlich sind",
 			"body": "Bitte weise dem Bot diese Berechtigungen zu oder alternativ die Berechtigung `Administrator` und versuche es erneut.\nEine Begründung für jede Berechtigung findest Du in unserer [Dokumentation](%s)."
 		},
-		"missing_access": "Mir fehlen für diese Aktion wichtige Berechtigungen.\n\nBitte weise dem Bot die benötigten Berechtigungen zu, oder alternativ die `Administrator` Berechtigung, und versuche es erneut.\nEine Begründung für jede gebrauchte Berechtigung findest Du in unserer [Dokumentation](%s).",
-		"invalid_length": "Ein oder mehrere Felder sind zu kurz oder zu lang.\n\nBitte frage einen Serveradministrator, das [Dashboard](%s) zu besuchen und alle Eingaben zu überprüfen und sicherzustellen, dass alle Felder die erforderlichen Längenbeschränkungen erfüllen.",
-		"required_field": "Ein Pflichtfeld fehlt oder ist leer.\n\nBitte frage einen Serveradministrator, das [Dashboard](%s) zu besuchen und zu überprüfen, ob alle erforderlichen Felder ausgefüllt sind.",
-		"invalid_channel_type": "Der Kanal-Typ ist für diesen Vorgang ungültig.\n\nBitte frage einen Serveradministrator, das [Dashboard](%s) zu besuchen und dem Ticket-Panel einen gültigen Kanal zuzuweisen.",
-		"invalid_category": "Die Kanal-Kategorie ist ungültig. Diese wurde vermutlich gelöscht.\n\nBitte frage einen Serveradministrator, das [Dashboard](%s) zu besuchen und dem Ticket-Panel eine gültige Kategorie zuzuweisen.",
-		"invalid_id": "Eine ungültige ID wurde in der Bot-Konfiguration angegeben.\n\nBitte frage einen Serveradministrator, das [Dashboard](%s) zu besuchen und zu überprüfen, ob alle Kategorie-, Kanal- und Rollen-IDs korrekt sind.",
+		"missing_access": "Mir fehlen für diese Aktion wichtige Berechtigungen.\n\nBitte weise dem Bot die benötigten Berechtigungen zu, oder alternativ die Berechtigung `Administrator`, und versuche es erneut.\nEine Begründung für jede benötigte Berechtigung findest Du in unserer [Dokumentation](%s).",
+		"invalid_length": "Ein oder mehrere Felder sind zu kurz oder zu lang.\n\nBitte einen Serveradministrator, das [Dashboard](%s) zu besuchen und alle Eingaben zu überprüfen und sicherzustellen, dass alle Felder die erforderlichen Längenbeschränkungen erfüllen.",
+		"required_field": "Ein Pflichtfeld fehlt oder ist leer.\n\nBitte einen Serveradministrator, das [Dashboard](%s) zu besuchen und zu überprüfen, ob alle erforderlichen Felder ausgefüllt sind.",
+		"invalid_channel_type": "Der Kanal-Typ ist für diesen Vorgang ungültig.\n\nBitte einen Serveradministrator, das [Dashboard](%s) zu besuchen und dem Ticket-Panel einen gültigen Kanal zuzuweisen.",
+		"invalid_category": "Die Kanal-Kategorie ist ungültig. Diese wurde vermutlich gelöscht.\n\nBitte einen Serveradministrator, das [Dashboard](%s) zu besuchen und dem Ticket-Panel eine gültige Kategorie zuzuweisen.",
+		"invalid_id": "Eine ungültige ID wurde in der Bot-Konfiguration angegeben.\n\nBitte einen Serveradministrator, das [Dashboard](%s) zu besuchen und zu überprüfen, ob alle Kategorie-, Kanal- und Rollen-IDs korrekt sind.",
 		"invalid_characters": "Die Eingabe enthält ungültige Zeichen.\n\nBitte nur Buchstaben, Zahlen, Bindestriche und Unterstriche verwenden.",
-		"invalid_choice": "Eine ungültige Option wurde angegeben.\n\nBitte frage einen Serveradministrator, das [Dashboard](%s) zu besuchen und zu überprüfen, ob alle Einstellungen korrekt sind.",
+		"invalid_choice": "Eine ungültige Option wurde angegeben.\n\nBitte einen Serveradministrator, das [Dashboard](%s) zu besuchen und zu überprüfen, ob alle Einstellungen korrekt sind.",
 		"invalid_form": "Die Aktion konnte wegen ungültiger Eingaben nicht abgeschlossen werden.",
-		"thread_locked": "Dein Ticket konnte nicht geöffnet werden, da der Ticket-Thread gesperrt ist.\n\nBitte frage einen Serveradministrator, den Ticket-Thread zu entsperren.",
-		"max_active_threads": "Dein Ticket konnte nicht geöffnet werden, da die maximale Anzahl an aktiven Threads in diesem Kanal erreicht wurde.\n\nBitte frage einen Serveradministrator, einige Tickets zu schließen oder vorhandene Threads zu archivieren.",
+		"thread_locked": "Dein Ticket konnte nicht geöffnet werden, da der Ticket-Thread gesperrt ist.\n\nBitte einen Serveradministrator, den Ticket-Thread zu entsperren.",
+		"max_active_threads": "Dein Ticket konnte nicht geöffnet werden, da die maximale Anzahl an aktiven Threads in diesem Kanal erreicht wurde.\n\nBitte einen Serveradministrator, einige Tickets oder Threads zu schließen.",
 		"timed_out": "Zeitüberschreitung beim Vorgang. Bitte versuche es erneut.",
 		"rate_limited": "Du sendest gerade zu viele Anfragen. Bitte versuche es %s erneut.",
 		"rate_limited_global": "Discord ist stark ausgelastet (globales Anfragelimit). Bitte versuche es %s erneut.",
