@@ -310,7 +310,7 @@
 					"description": "Sélectionnez cette option si vous avez effectué votre achat sur Patreon"
 				},
 				"discord": {
-					"description": "Sélectionnez cette option si vous avez effectué votre achat dans le magasin Discord au moyen de l'application intégrée"
+					"description": "Sélectionnez cette option si vous avez effectué votre achat dans la boutique intégrée à Discord"
 				}
 			},
 			"about": "La version premium vous donne accès à plus de panneaux, de statistiques, un bot personnalisé et plus encore ! Visitez notre [site web](%s) pour en savoir plus.",
