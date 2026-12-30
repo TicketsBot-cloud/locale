@@ -168,7 +168,7 @@
 	"commands.addsupport.success": "Ondersteuningsmedewerker is toegevoegd: %s",
 	"generic.title.language": "Taal",
 	"commands.removesupport.success": "Ondersteuningsmedewerker verwijderd: %s",
-	"commands.addadmin.success": "Admininstrator is succesvol toegevoegd: %s",
+	"commands.addadmin.success": "Admin is succesvol toegevoegd: %s",
 	"commands.removeadmin.success": "Administrator verwijderd: %s",
 	"generic.title.setup": "Installatie",
 	"generic.title.premium": "Premium",

@@ -99,9 +99,9 @@
 	"help.gdpr": "Spravujte svůj požadavek na GDPR data",
 	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
 	"help.gdpr.export": "Export the data we hold about you or your servers",
-	"help.gdpr.export.server": "Export the data we hold for a server you own",
-	"help.gdpr.export.personal": "Export the personal data we hold about you",
-	"open.success": "Otevřel nový ticket: %s",
+	"help.gdpr.export.server": "Exportovat data, která držíme pro server, který vlastníte",
+	"help.gdpr.export.personal": "Exportovat osobní data, která o vás držíme",
+	"open.success": "Byl vytvořen nový ticket: %s",
 	"open.outside_support_hours": {
 		"title": "Tento panel je momentálně uzavřen",
 		"message": "Prosím, zkuste to během doby naší podpory."
@@ -152,7 +152,7 @@
 	"generic.title.autoclose": "Automatický uzavření",
 	"generic.title.invite": "Pozvat",
 	"generic.title.close": "Zavřít",
-	"generic.title.claim": "Vyzvednout",
+	"generic.title.claim": "Převzít",
 	"generic.title.unclaim": "Uvolnit",
 	"generic.title.blacklisted": "Černá listina",
 	"generic.title.blacklist": "Černá listina",
@@ -432,7 +432,7 @@
 			"transcript": "### **Možnosti vymazání přepisu**\n-# _Vymažte přepis ze serverů, které vlastníte_",
 			"message": "### **Možnosti anonymizace zprávy**\n-# _Anonymizuje vaše zprávy z přepisů vybraných serverů_",
 			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
+			"export_user": "### **Export osobních dat**\n-# _Exportovat data, která o vás držíme (GDPR článek 15, právo na přístup)_"
 		},
 		"warning": "### **Důležité informace**\n* Smazání je **trvalé** a nemůže být vráceno\n* Můžeš odstranit pouze přepisy ze serverů, které **vlastníte**\n* Pouze **vaše** zprávy mohou být anonymizovány v přepisech\n* Požadavek může trvat až **30 dní**\n* Váš požadavek bude zpracován ve **frontě**",
 		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
@@ -453,13 +453,13 @@
 			"specific_messages": "Anonymizujte svoje zprávy ve specifických ticketech",
 			"export_guild": "Exportovat všechna data serveru",
 			"export_guild_specific": "Exportovat specifická data serveru",
-			"export_user_specific": "Export Specific Personal Data",
+			"export_user_specific": "Exportovat specifická osobní data",
 			"select_server": "Vyberte server",
 			"select_servers": "Vyberte jeden nebo více serverů",
 			"server_id": {
 				"label": "ID serveru",
 				"placeholder": "Zadejte ID serveru",
-				"export_description": "Optional. Pick a server only when you enter ticket IDs."
+				"export_description": "Volitelné. Vyberte server pouze, když zadáte ID tiketu."
 			},
 			"server_ids": {
 				"label": "ID serverů",
@@ -515,7 +515,7 @@
 				},
 				"integrations": {
 					"name": "Integrace",
-					"description": "Integrations enabled in the server (secret values are withheld)"
+					"description": "Integrace povolené na serveru (tajné hodnoty jsou skryty)"
 				},
 				"tickets": {
 					"name": "Tikety",
@@ -584,7 +584,7 @@
 					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
 				},
 				"audit_log": {
-					"name": "Audit log",
+					"name": "Záznam auditu",
 					"description": "Changes you made on the dashboard"
 				},
 				"gdpr_requests": {
@@ -641,7 +641,7 @@
 			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
 			"export_user": "**Typ požadavku:** Export osobních dat",
 			"export_ready": "\n\nVáš export je připraven. Můžete jej stáhnout z panelu po dobu 30 dní.",
-			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
+			"export_no_data": "\n\nŽádná data nebyla nalezena pro tento export, takže nebyl vytvořen soubor. Nezapočítává se to do limitu exportu 24 hodin.",
 			"download_button": "Stáhnout",
 			"error": "\n\n**⚠️ Chyba:** %s"
 		},
