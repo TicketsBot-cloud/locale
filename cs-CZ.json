@@ -97,7 +97,7 @@
 	"help.viewstaff": "Zobrazí seznam staff a rolí",
 	"help.vote": "Dá vám odkaz k hlasování pro prémium zdarma",
 	"help.gdpr": "Spravujte svůj požadavek na GDPR data",
-	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
+	"help.gdpr.delete": "Odstraňte přepisy z vašich serverů nebo anonymizujte vaše zprávy",
 	"help.gdpr.export": "Export the data we hold about you or your servers",
 	"help.gdpr.export.server": "Exportovat data, která držíme pro server, který vlastníte",
 	"help.gdpr.export.personal": "Exportovat osobní data, která o vás držíme",
@@ -523,7 +523,7 @@
 				},
 				"transcripts": {
 					"name": "Přepisy",
-					"description": "Transcripts of closed tickets"
+					"description": "Přepisy zavřených tiketů"
 				},
 				"audit_log": {
 					"name": "Záznam auditu",
@@ -597,7 +597,7 @@
 				},
 				"transcripts": {
 					"name": "Přepisy",
-					"description": "Your own messages in ticket transcripts"
+					"description": "Vaše vlastní zprávy v přepisech tiketů"
 				}
 			}
 		},
@@ -637,8 +637,8 @@
 			"all_messages": "**Typ požadavku:** Anonymizuje všechny vaše zprávy na serveru\n**Server:** %s\n**Anonymizované zprávy:** %d",
 			"all_messages_multi": "**Typ požadavku:** Anonymizujte všechny vaše zprávy na serverech\n**Server:**\n* %s\n**Anonymizované zprávy:** %d",
 			"specific_messages": "**Typ požadavku:** Anonymizujte své zprávy v konkrétních tiketech\n**Server:** %s\n**Anonymizované zprávy:** %d",
-			"export_guild": "**Request Type:** Server data export\n**Server:** %s",
-			"export_guild_multi": "**Request Type:** Server data export\n**Servers:**\n* %s",
+			"export_guild": "**Typ požadavku:** Export dat serveru\n**Server:** %s",
+			"export_guild_multi": "**Typ požadavku:** Export dat serverů\n**Servery:**\n* %s",
 			"export_user": "**Typ požadavku:** Export osobních dat",
 			"export_ready": "\n\nVáš export je připraven. Můžete jej stáhnout z panelu po dobu 30 dní.",
 			"export_no_data": "\n\nŽádná data nebyla nalezena pro tento export, takže nebyl vytvořen soubor. Nezapočítává se to do limitu exportu 24 hodin.",
