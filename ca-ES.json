@@ -231,7 +231,7 @@
 			"non_thread_to_thread": "No pots canviar a un panell que usi fils des d'un tiquet de tipus canal",
 			"claimer_no_access_title": "El Canvi de Panell ha estat Bloquejat",
 			"claimer_no_access": "La persona qui ha reclamat el tiquet (<@%d>) no té accés al panell seleccionat.",
-			"auto_unclaimed": "<@%[2]d> ha mogut el tiquet al panell `%[1]s`.\n\nEl tiquet ja no està reclamat, doncs <@%d> no té accés al nou panell."
+			"auto_unclaimed": "<@%[2]d> ha mogut el tiquet al panell `%[1]s`.\n\nEl tiquet ja no està reclamat, ja que <@%[3]d> no té accés al nou panell."
 		},
 		"blacklist": {
 			"staff": "Els membres de l'equip no es poden afegir a la llista negra",
@@ -519,14 +519,14 @@
 				},
 				"tickets": {
 					"name": "Tiquets",
-					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+					"description": "Registre de tiquets amb membres, reclams, etiquetes, tancaments, valoracions i enquestes"
 				},
 				"transcripts": {
 					"name": "Transcripcions",
 					"description": "Transcripcions de tiquets tancats"
 				},
 				"audit_log": {
-					"name": "Audit log",
+					"name": "Registre d'auditoria",
 					"description": "Registre d'auditoria del tauler del servidor"
 				},
 				"gallery": {
@@ -541,19 +541,19 @@
 				},
 				"account": {
 					"name": "Compte",
-					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
+					"description": "El teu compte del tauler, els teus servidors, rol gestor del bot i funcions en proves"
 				},
 				"notifications": {
 					"name": "Notificacions",
-					"description": "Notifications sent to you on the dashboard"
+					"description": "Notificacions que se t'han enviat al tauler"
 				},
 				"tickets": {
 					"name": "Tiquets",
-					"description": "Records of tickets you opened or took part in, with their close reasons"
+					"description": "Registre de tiquets que has obert o on has participat, amb motius de tancament"
 				},
 				"staff_activity": {
 					"name": "Activitat del personal",
-					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+					"description": "Els teus rols, equips, reclams, peticions de tancament, temps de resposta i tiquets tancats"
 				},
 				"premium": {
 					"name": "Prèmium",
@@ -561,7 +561,7 @@
 				},
 				"affiliate": {
 					"name": "Afiliació",
-					"description": "Your affiliate code and referrals"
+					"description": "El teu codi d'afiliat i les teves recomanacions"
 				},
 				"whitelabel": {
 					"name": "Marca blanca",
@@ -577,14 +577,14 @@
 				},
 				"feedback": {
 					"name": "Comentaris",
-					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+					"description": "Els teus comentaris a la base de coneixements, valoracions i respostes d'enquestes dels teus tiquets"
 				},
 				"blacklists": {
 					"name": "Llistes negres",
 					"description": "Entrades de llista negra sobre tu o servidors teus (motius ocults)"
 				},
 				"audit_log": {
-					"name": "Audit log",
+					"name": "Registre d'auditoria",
 					"description": "Canvis que has fet al tauler"
 				},
 				"gdpr_requests": {
@@ -593,7 +593,7 @@
 				},
 				"discord_data": {
 					"name": "Dades de Discord",
-					"description": "Your Discord profile and server member data from our cache"
+					"description": "El teu perfil de Discord i les teves dades com a membre de servidors, a la nostra memòria cau"
 				},
 				"transcripts": {
 					"name": "Transcripcions",
@@ -612,7 +612,7 @@
 			"export_guild": "**Tipus de petició:** Exportar dades d'un dels teus servidors\n**Servidor:** %s\n**Dades:**\n* %s",
 			"export_guild_multi": "**Tipus de petició:** Exportar dades dels teus servidors\n**Servidors:**\n* %s\n**Dades:**\n* %s",
 			"export_user": "**Tipus de petició:** Exportar les teves dades personals\n**Dades:**\n* %s",
-			"transcripts_all": "%s (all)",
+			"transcripts_all": "%s (totes)",
 			"transcripts_specific": "%s (només tiquets %s de %s)",
 			"export_download": "\n\nQuan la teva exportació estigui a punt, la podràs descarregar del teu tauler durant 30 dies.",
 			"export_button": "Exportar Dades",
@@ -641,7 +641,7 @@
 			"export_guild_multi": "**Tipus de petició:** Exportar dades dels servidors\n**Servidors:**\n* %s",
 			"export_user": "**Tipus de petició:** Exportar dades personals",
 			"export_ready": "\n\nLa teva exportació està a punt. La pots descarregar del teu tauler durant 30 dies.",
-			"export_no_data": "\n\nNo data was found for this export, so no file was created. It doesn't count towards your 24-hour export limit.",
+			"export_no_data": "\n\nNo s'han trobat dades en aquesta exportació, així que no s'ha creat cap fitxer. No es tindrà en compte per al teu límit d'exportació de 24 hores.",
 			"download_button": "Descarregar",
 			"error": "\n\n**⚠️ Error:** %s"
 		},
@@ -653,18 +653,18 @@
 		"error": {
 			"no_servers": "No s'han trobat servidors dels quals tinguis propietat i tingui transcripcions.",
 			"no_owned_servers": "No s'ha trobat cap servidor de la teva propietat.",
-			"no_message_servers": "No servers found where you have messages in ticket transcripts.",
+			"no_message_servers": "No s'han trobat servidors als quals tinguis missatges en transcripcions de tiquets.",
 			"invalid_server_id": "ID de servidor no vàlid.",
 			"invalid_ticket_ids": "ID de tiquet no vàlid. Si us plau, indiqueu els ID's numèrics dels tiquets separats per comes (p.ex., 123, 456, 789).",
-			"invalid_ticket_ids_list": "These ticket IDs can't be used: %s\n\nEnter the IDs of closed tickets that have a transcript in the selected server, separated by commas (e.g., 123, 456, 789). For a personal export, only tickets you opened or took part in can be used.",
+			"invalid_ticket_ids_list": "No es poden utilitzar aquests IDs de tiquet: %s\n\nIntrodueix els IDs de tiquets tancats que tinguin transcripció al servidor seleccionat, separats per comes (p. ex. 123, 456, 789). Per a una exportació personal, només pots indicar tiquets que has obert o on has participat.",
 			"ticket_ids_need_transcripts": "Només es poden utilitzar IDs de tiquets quan una de les categories seleccionades és **Transcripcions**.",
 			"server_and_ticket_ids": "Selecciona un servidor i entra els IDs dels tiquets de forma conjunta, o deixa tots dos en blanc per exportar totes les teves transcripcions.",
 			"not_owner_servers": "Has de tenir propietat de tots els servidors triats. No tens propietat de: %s",
 			"queue_failed": "No s'ha pogut posar la petició RGPD en cua. Si us plau, torna-ho a provar més tard.",
-			"confirmation_expired": "This confirmation has expired or has already been used. Please run the command again.",
-			"bot_not_in_server": "The bot is not in the following server(s), so ownership cannot be verified:\n* %s\n\nPlease add the bot to the server and try again.",
+			"confirmation_expired": "Aquesta confirmació ha expirat o ja ha estat utilitzada. Si us plau, torna a executar l'ordre.",
+			"bot_not_in_server": "El bot no està al(s) següent(s) servidor(s), així que no es pot verificar la propietat:\n* %s\n\nSi us plau, afegeix el bot al servidor i torna-ho a provar.",
 			"worker_offline": "El servei de processament RGPD no està disponible. Si us plau, torna-ho a provar més tard o, si continua donant problemes, contacta amb suport.",
-			"export_limited": "You can request one export of this type every 24 hours. You can request your next one %s (%s)."
+			"export_limited": "Pots demanar una exportació d'aquest tipus cada 24 hores. Pots demanar la següent %s (%s)."
 		}
 	},
 	"errors": {
