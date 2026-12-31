@@ -37,7 +37,7 @@
 	"commands.removeadmin.no_members": "관리자 권한을 취소하려면 사용자 또는 역할 이름을 지정해야 합니다.",
 	"commands.removeadmin.owner": "길드 소유자는 관리자여야 합니다.",
 	"commands.removeadmin.self": "자신의 권한을 취소할 수 없습니다.",
-	"commands.removesupport.no_members": "지원 담당자 권한을 부여하려면 사용자 또는 역할 이름을 지정해야 합니다.",
+	"commands.removesupport.no_members": "지원 담당자 권한을 취소하려면 사용자 또는 역할 이름을 지정해야 합니다.",
 	"commands.rename.missing_name": "이 티켓의 새 이름을 지정해야 합니다.",
 	"commands.rename.success": "이 티켓의 이름이 <#%d>로 변경되었습니다.",
 	"commands.tags.create.already_exists": "ID가 `%s`인 태그가 이미 있습니다. `%s` 을(를) 사용하여 태그를 삭제할 수 있습니다.",

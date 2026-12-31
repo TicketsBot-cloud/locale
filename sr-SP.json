@@ -1,5 +1,5 @@
 {
-	"commands.about": "\"Tickets\" је лако користити и врло конфигуративне карте и подршка бот. \\nПодршка серверу: %s\\n Команде: Тип `%s`\\n Започните писањем `%s`",
+	"commands.about": "Tickets је бот за тикете и подршку који се лако користи и може детаљно да се подеси.\\nСервер за подршку: %s\\nКоманде: укуцајте `%s`\\nЗа почетак покрените `%s`",
 	"commands.add.no_members": "Морате да поменете чланове које желите да додате у тикет",
 	"commands.add.no_permission": "Немате дозволу да додајете људе у овај тикет",
 	"commands.add.no_everyone": "You cannot add the `@everyone` role to a ticket",
@@ -30,7 +30,7 @@
 	"commands.open.ticket_limit": "Можеш да отвориш само %d %s истовремено",
 	"commands.open.too_many_tickets": "У категорији за тикете има превише тикета. Замолите администратора да затвори неке, премести их у другу категорију или подеси резервну категорију.\n\nОво је **ограничење које намеће Discord**: највише 50 канала по категорији.",
 	"commands.panel": "Visit <%s> to configure a panel",
-	"commands.premium": "Претплату можете купити на <%s>\\nПремија пружа многе предности, као што су:\\n```diff\\n+ Створите неограничене карте.\\n+ Име робота, аватар и статус (whitelabel)\\n+ Детаљна статистика о серверу, корисницима и помоћном особљу\\n+ Нема жигосања у подножју порука\\n+Подржи развој и помози ми да платим трошкове сервера\\n```\\n\\nКао алтернативу, можете гласати на <%s> Да добијемо премију бесплатно 24 сата",
+	"commands.premium": "Премијум претплату можете да купите на <%s>.\\nПремијум нуди многе предности, као што су:\\n```diff\\n+ Неограничен број панела за тикете\\n+ Прилагођавање имена, аватара и статуса бота (whitelabel)\\n+ Детаљна статистика о серверу, корисницима и особљу подршке\\n+ Без брендирања у подножју порука\\n+ Подржавате развој и помажете ми да платим трошкове сервера\\n```\\n\\nМожете и да гласате на <%s> и тако бесплатно добијете премијум на 24 сата",
 	"commands.premium.invalid_key": "Неважећи кључ. Увери се да си га добро ископирао.",
 	"commands.remove.no_permission": "Немате дозволу да уклањате људе из овог тикета",
 	"commands.remove.staff": "Не можете уклонити особље из тикета",
@@ -40,14 +40,14 @@
 	"commands.removesupport.no_members": "Да бисте одузели привилегије представника подршке, морате да поменете корисника или наведете улогу",
 	"commands.rename.missing_name": "Морате да наведете ново име за овај тикет",
 	"commands.rename.success": "Овај тикет је преименован у <#%d>",
-	"commands.tags.create.already_exists": "Етикета са идентификацијом `%s` bећ постоји. Можете избрисати етикету користећи `%s`",
+	"commands.tags.create.already_exists": "Ознака са ИД-ом `%s` већ постоји. Можете да је избришете помоћу `%s`",
 	"commands.tags.create.invalid_arguments": "Морате да наведете ИД и садржај ознаке",
 	"commands.tags.create.too_long": "ИД ознаке не може бити дужи од 16 знакова",
 	"commands.tags.delete.invalid_arguments": "Морате да наведете ИД ознаке коју желите да избришете",
 	"commands.tags.delete.not_exist": "Ознака са ИД-ом `%s` није пронађена",
-	"commands.tags.get.invalid_arguments": "Морате да ми дате идентификацију етикете. За више помоћи са ознаком, посетите <%s>.",
-	"commands.tags.get.invalid_tag": "Неважећа ознака. За више помоћи с ознакама, посјетите <%s>.",
-	"commands.tags.list": "Исправе за све ознаке:\\n%s\\nДа бисте видели садржај етикете, бежите. `%s`",
+	"commands.tags.get.invalid_arguments": "Морате да наведете ИД ознаке. За више помоћи са ознакама посетите <%s>.",
+	"commands.tags.get.invalid_tag": "Неважећа ознака. За више помоћи са ознакама посетите <%s>.",
+	"commands.tags.list": "ИД-ови свих ознака:\\n%s\\nДа бисте видели садржај ознаке, покрените `%s`",
 	"commands.unclaim.not_claimed": "Овај тикет није преузет",
 	"commands.unclaim.not_claimer": "Само администратори и корисник који је преузео тикет могу да откажу преузимање",
 	"commands.unclaim.success": "Сви представници подршке сада могу да одговоре на тикет",
@@ -114,9 +114,9 @@
 	"setup.auto.transcript.failure": "Недостаје ми дозвола `Manage Channels`",
 	"setup.auto.transcript.success": "Креиран је канал <#%d>",
 	"setup.ticket_limit.success": "Лимит тикета је ажуриран на `%d`",
-	"setup.transcript.invalid": "Morate spomenuti valjan kanal na serveru (e.g. <#%d>)\\n**Example:** `%s`",
+	"setup.transcript.invalid": "Морате да поменете важећи канал на серверу (нпр. <#%d>)\\n**Пример:** `%s`",
 	"setup.transcript.success": "Канал транскрипата је промењен на <#%d>",
-	"commands.language.help_wanted": "Govoriš li još jedan jezik? Придружите се нашем [подржавајућем серверу](%s) Ако сте заинтересовани да помогнете у преводу робота на више језика",
+	"commands.language.help_wanted": "Говорите ли још неки језик? Придружите се нашем [серверу за подршку](%s) ако желите да помогнете у превођењу бота на више језика",
 	"commands.rename.too_long": "Име канала не може бити дуже од 100 знакова",
 	"commands.autoclose.configure": "Visit the [dashboard](%s) to change autoclose settings",
 	"help.autoclose": "Команде за аутоматско затварање",
@@ -145,7 +145,7 @@
 	"generic.ticket": "Пријава",
 	"generic.title.premium_only": "Команда Само Премијера",
 	"generic.admin": "Админ",
-	"commands.tags.create.success": "Таг је створен - можете га користити трчањем `%s`",
+	"commands.tags.create.success": "Ознака је направљена - да бисте је употребили, покрените `%s`",
 	"generic.title.about": "У вези",
 	"generic.title.vote": "Гласајте",
 	"generic.title.tags": "Ознаке",
@@ -219,7 +219,7 @@
 	},
 	"commands": {
 		"open": {
-			"disabled": "Наредба '%s' је искључена на овом серверу: Молимо вас да користите таблу за улазнице за отварање улазница",
+			"disabled": "Команда `%s` је искључена на овом серверу: отворите тикет помоћу панела за тикете",
 			"threads": {
 				"cant_see_parent_channel": "Није могао да дода <@%d> на карту: Осигурајте да имају дозволу за гледање матичног канала нити (<#%d>)",
 				"cant_message_in_threads": "You don't have the `Send Messages in Threads` permission in <#%d>, which is required to open a ticket. Please ask a server administrator to grant this permission via your roles or the channel's permission settings, and try again."
@@ -271,7 +271,7 @@
 			"select": "Изабери језик (%c-%c)"
 		},
 		"on_call": {
-			"channel_mode": "`%s` се може користити само у начину. Посетите наше [docs](%s) да сазнате више о нити",
+			"channel_mode": "`%s` може да се користи само у режиму са нитима. Посетите нашу [документацију](%s) да бисте сазнали више о нитима",
 			"success": "Сада сте на дужности",
 			"remove_success": "Ниси више на дужности"
 		},
@@ -288,32 +288,32 @@
 			"key": "Ključ",
 			"check_again": "Провери поново",
 			"subscription_found": "Претплата пронађена!",
-			"subscription_found_content": "Да би применили претплату на овај сервер, власник сервера (<@%d>) мора да вас дода као администратора **корисника** (улоге се игноришу) преко команде %s.\\n\\nМожете да проверите да ли сте додани као администраторски корисник покренувши %s.",
+			"subscription_found_content": "Да би се ваша претплата применила на овај сервер, власник сервера (<@%d>) мора да вас дода као **корисника** са администраторским привилегијама (улоге се занемарују) помоћу команде %s.\\n\\nДа бисте проверили да ли сте додати као администратор, покрените %s.",
 			"activate_key": "Активирајте премијерни кључ",
 			"checking": "Проверавам премијерни статус...",
 			"please_wait": "Сачекајте...",
 			"success_after_check": "Премија је сада активна на овом серверу!",
 			"link_patreon_account": "Рачуни за повезивање Патреон",
-			"no_subscription": "Нисам могао да нађем активну претплату Патреон повезану са твојим рачуном. Побрини се да повежеш своје рачуне Патреон и Дисцорд.(%s), и даље чекао 10 минута.",
+			"no_subscription": "Није пронађена активна Patreon претплата повезана са вашим Discord налогом. Проверите да ли сте [повезали Patreon и Discord налог](%s) и након тога сачекали још 10 минута.",
 			"open_form": "Отвори образац",
 			"open_form_description": "Притисните дугме испод да поново отворите образац",
 			"use_key_anyway": "Употријеби Први кључ",
 			"already_purchased_title": "Већ имате премијум?",
-			"already_purchased_description": "Ако сте већ купили премију, изаберите начин плаћања од пада за почетак",
-			"giveaway_key": "Одај кључ",
+			"already_purchased_description": "Ако сте већ купили премијум, за почетак изаберите начин плаћања из падајућег менија",
+			"giveaway_key": "Кључ из наградне игре",
 			"selector": {
-				"description": "Изаберите који сте начин користили да добијете премију",
+				"description": "Изаберите на који начин сте добили премијум",
 				"key": {
 					"description": "Изабери ову опцију ако ти је дат кључ"
 				},
 				"patreon": {
-					"description": "Изаберите ову опцију ако сте купили Патреон"
+					"description": "Изаберите ову опцију ако сте куповину обавили на Patreon-у"
 				},
 				"discord": {
 					"description": "Select this option if you made your purchase within the Discord in-app store"
 				}
 			},
-			"about": "Премија ти даје приступ више панела, статистике, робот по наруџби и више! Посетите нас да сазнате више. [website](%s).",
+			"about": "Премијум вам даје приступ већем броју панела, статистици, прилагођеном боту и још много чему! Посетите наш [веб-сајт](%s) да бисте сазнали више.",
 			"already_activated": "Good news! Premium is already active in this server.",
 			"already_activated_whitelabel": "Good news! Premium is already active in this server.\n\nFor help getting started with whitelabel, read [our whitelabel setup guide](%s).",
 			"discord": {
@@ -377,40 +377,40 @@
 	},
 	"generic": {
 		"title": {
-			"panel_switched": "Плоча за карте замењена",
+			"panel_switched": "Панел тикета је промењен",
 			"jump_to_top": "Скочи на врх",
-			"reopened": "Карта је поново отворена",
-			"ticket_closed": "Карта је затворена"
+			"reopened": "Тикет је поново отворен",
+			"ticket_closed": "Тикет је затворен"
 		},
-		"click_here": "Kliknite ovde",
+		"click_here": "Кликните овде",
 		"confirm": "Потврди",
-		"website": "Naš websajt"
+		"website": "Наш веб-сајт"
 	},
 	"help": {
-		"switch_panel": "Пребацује карту на други панел, мења категорију канала, тимове за подршку, итд.",
-		"jump_to_top": "Пружа ти дугме да скочиш на врх карте",
-		"on_call": "Označava te kao dežurnog, da dodaš i upišeš sve nove karte",
-		"reopen": "Поново отвара карту која је раније била затворена",
+		"switch_panel": "Пребацује тикет на други панел и мења категорију канала, тимове за подршку итд.",
+		"jump_to_top": "Даје вам дугме којим можете да скочите на врх тикета",
+		"on_call": "Означава да сте на дужности, па вас бот додаје у све нове тикете и обавештава вас",
+		"reopen": "Поново отвара тикет који је раније био затворен",
 		"notes": "Creates a thread for private discussion between support representatives",
 		"edit": "Edits settings for the current ticket"
 	},
 	"setup": {
 		"auto": {
-			"docs": "Хоћеш да истражујемо? Наш [documentation](%s) Научићу те како да конфигуришеш сваки аспект робота!"
+			"docs": "Желите да истражите још? У нашој [документацији](%s) ћете научити како да подесите сваки део бота!"
 		},
 		"threads": {
-			"no_notification_channel": "Морате да обезбедите канал за обавештавање о картама",
-			"notification_channel_type": "Канал за пријављивање карата мора да је текстуални канал",
-			"success": "Режим је укључен",
-			"disabled": "Режим је искључен"
+			"no_notification_channel": "Морате да наведете канал за обавештења о тикетима",
+			"notification_channel_type": "Канал за обавештења о тикетима мора да буде текстуални канал",
+			"success": "Режим са нитима је укључен",
+			"disabled": "Режим са нитима је искључен"
 		}
 	},
 	"button": {
 		"join_thread": {
-			"closed_ticket": "Ова карта је већ затворена",
-			"no_permission": "Немате дозволу да видите ову страницу",
-			"already_joined": "Већ си се придружио овој карти (<#%d>)",
-			"success": "Додао сам те на карту: <#%d>"
+			"closed_ticket": "Овај тикет је већ затворен",
+			"no_permission": "Немате дозволу да видите ову врсту тикета",
+			"already_joined": "Већ сте се придружили овом тикету (<#%d>)",
+			"success": "Додати сте у тикет: <#%d>"
 		}
 	},
 	"open": {

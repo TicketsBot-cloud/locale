@@ -107,7 +107,7 @@
 		"message": "Please try again during our support hours."
 	},
 	"setup.auto.category.failure": "Îmi lipsește permisiunea `Manage Channels`",
-	"setup.auto.category.success": "Categoria de tichete a fost creată",
+	"setup.auto.category.success": "Categoria Tickets a fost creată",
 	"setup.auto.completed": "Configurare finalizată! Dă click [aici](%s) pentru a configura un panou de reacție și adaugă rolurile <@&%d> și <@&%d> membrilor staffului tău",
 	"setup.auto.roles.failure": "Îmi lipsește permisiunea `Manage Roles`",
 	"setup.auto.roles.success": "Rolurile `Tickets Admin` și `Tickets Support` au fost create",
