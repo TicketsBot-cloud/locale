@@ -459,7 +459,7 @@
 			"server_id": {
 				"label": "Identificador ID del servidor",
 				"placeholder": "Indica l'identificador del servidor",
-				"export_description": "Optional. Pick a server only when you enter ticket IDs."
+				"export_description": "Opcional. Selecciona un servidor únicament si has introduït IDs de tiquets."
 			},
 			"server_ids": {
 				"label": "Identificadors ID del servidor",
@@ -468,7 +468,7 @@
 			"ticket_ids": {
 				"label": "Identificadors ID de tiquet",
 				"placeholder": "Indica els identificadors de tiquet separats per comes (p. ex., 123, 456, 789)",
-				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+				"export_description": "Opcional. Requereix la categoria Transcripcions. Deixa-ho buit per a totes les transcripcions."
 			},
 			"categories": {
 				"label": "Dades a exportar",
@@ -479,7 +479,7 @@
 			"guild": {
 				"settings": {
 					"name": "Configuració",
-					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
+					"description": "Configuració de tiquets, reclam, color i idioma, accés de l'equip i guia inicial del tauler"
 				},
 				"panels": {
 					"name": "Panells",
@@ -495,7 +495,7 @@
 				},
 				"forms": {
 					"name": "Formularis",
-					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+					"description": "Formularis amb entrades i configuració API (els valors de les capçaleres secretes estan ocults)"
 				},
 				"tags": {
 					"name": "Etiquetes",
