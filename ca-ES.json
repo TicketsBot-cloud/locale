@@ -447,10 +447,10 @@
 		},
 		"language_option": "Idioma",
 		"modal": {
-			"all_transcripts": "Eliminar Totes les Transcripcions dels Servidors",
+			"all_transcripts": "Eliminar Totes les Transcripcions",
 			"specific_transcripts": "Eliminar Transcripcions Específiques",
 			"all_messages": "Fer Anònims els Teus Missatges als Servidors",
-			"specific_messages": "Fer Anònims els Teus Missatges a Servidors Específics",
+			"specific_messages": "Fer Anònims Missatges de Tiquets Específics",
 			"export_guild": "Exportar Totes les Dades del Servidor",
 			"export_guild_specific": "Exportar Dades Específiques del Servidor",
 			"export_user_specific": "Exportar Dades Personals Específiques",
