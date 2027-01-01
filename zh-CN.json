@@ -17,15 +17,15 @@
 	"commands.kb.feedback_helpful": "有帮助",
 	"commands.kb.feedback_thanks": "感谢反馈！",
 	"commands.kb.feedback_thanks_body": "已记录你的反馈。",
-	"commands.kb.more_articles": "%d more articles not shown",
-	"commands.kb.no_articles_found": "No articles found.",
-	"commands.kb.no_categories": "No knowledge base categories have been set up yet.",
-	"commands.kb.no_description": "No description",
-	"commands.kb.read": "Read",
-	"commands.kb.search_results": "Search Results",
-	"commands.kb.select_category": "Select a Category",
-	"commands.kb.suggest_footer": "These articles might help before you open a ticket.",
-	"commands.kb.suggest_title": "You Might Find This Helpful",
+	"commands.kb.more_articles": "还有 %d 篇文章未显示",
+	"commands.kb.no_articles_found": "未找到相关文章。",
+	"commands.kb.no_categories": "知识库尚未设置分类。",
+	"commands.kb.no_description": "暂无简介",
+	"commands.kb.read": "阅读",
+	"commands.kb.search_results": "搜索结果",
+	"commands.kb.select_category": "选择分类",
+	"commands.kb.suggest_footer": "创建工单前，可以先看看这些文章。",
+	"commands.kb.suggest_title": "这些文章或许能帮到你",
 	"commands.language.invalid": "您需要指定语言代码或标志。可用语言:\\n%s",
 	"commands.open.ticket_limit": "您一次只能打开 %d %s",
 	"commands.open.too_many_tickets": "工单类别中的工单过多。请联系管理员关闭部分工单、将其移至其他类别，或设置溢出类别。\n\n这是 Discord 强制限制的每个类别最多 50 个频道。",
@@ -72,10 +72,10 @@
 	"help.close": "关闭当前工单",
 	"help.help": "显示所有可以用的指令",
 	"help.invite": "为机器人提供一个邀请链接",
-	"help.kb": "Searches and browses the knowledge base",
-	"help.kb.browse": "Browses knowledge base articles by category",
-	"help.kb.search": "Searches the knowledge base for articles",
-	"help.kb.send": "Shares a knowledge base article in the channel",
+	"help.kb": "搜索和浏览知识库",
+	"help.kb.browse": "按分类浏览知识库文章",
+	"help.kb.search": "搜索知识库文章",
+	"help.kb.send": "在当前频道分享知识库文章",
 	"help.language": "更换语言",
 	"help.managetags": "添加、删除或显示所有标籤",
 	"help.open": "开启一个新的工单",
@@ -97,10 +97,10 @@
 	"help.viewstaff": "显示工单的管理人员与支持人员",
 	"help.vote": "给你一个投票连结让你获得免费高级版的资格",
 	"help.gdpr": "管理您的 GDPR 数据请求",
-	"help.gdpr.delete": "Delete transcripts from your servers or anonymize your messages",
-	"help.gdpr.export": "Export the data we hold about you or your servers",
-	"help.gdpr.export.server": "Export the data we hold for a server you own",
-	"help.gdpr.export.personal": "Export the personal data we hold about you",
+	"help.gdpr.delete": "删除你名下服务器的工单聊天记录，或将你的消息匿名化",
+	"help.gdpr.export": "导出你的个人数据或你名下服务器的数据",
+	"help.gdpr.export.server": "导出你名下某个服务器的数据",
+	"help.gdpr.export.personal": "导出你的个人数据",
 	"open.success": "已开启工单：%s",
 	"open.outside_support_hours": {
 		"title": "此面板目前已关闭",
@@ -204,10 +204,10 @@
 	"close": {
 		"reason": {
 			"placeholder": "关闭工单的原因，例如 “已解决”",
-			"not_predefined": "Please choose one of the predefined close reasons",
-			"missing": "Select a reason or enter your own",
-			"custom": "Custom Reason",
-			"custom_description": "Only used if no reason is selected above"
+			"not_predefined": "请从预设的关闭原因中选择一项。",
+			"missing": "请选择关闭原因，或自行填写。",
+			"custom": "自定义原因",
+			"custom_description": "仅在上方未选择原因时生效"
 		},
 		"success": "此工单已被 <@%d> 关闭",
 		"rate": {
@@ -431,19 +431,19 @@
 		"section": {
 			"transcript": "### **记录删除选项**\n-# _从您拥有的服务器中删除记录_",
 			"message": "### **消息匿名化选项**\n-# _将您在选定服务器记录中的消息匿名化_",
-			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
-			"export_user": "### **Personal Data Export**\n-# _Export the data we hold about you (GDPR Article 15, Right of Access)_"
+			"export_guild": "### **导出服务器数据**\n-# _导出我们为你名下的服务器保存的数据（GDPR 第 15 条，访问权）_",
+			"export_user": "### **导出个人数据**\n-# _导出我们保存的与你相关的数据（GDPR 第 15 条，访问权）_"
 		},
 		"warning": "### **重要信息**\n* 删除操作是**永久性**的，无法撤销\n* 您只能从**您**拥有的服务器中删除记录\n* 只有**您**的消息才会在记录中被匿名化\n* 请求最多可能需要 **30 天** 才能完成\n* 您的请求将在**队列**中处理",
-		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
+		"export_info": "### **导出须知**\n* 选择**全部数据**将导出所有类别的数据，包括全部工单聊天记录\n* 选择**指定数据**可自行选择数据类别，也可以指定工单\n* 导出个人数据时，工单聊天记录中只包含你自己发送的消息\n* 请求将**排队处理**\n* 每种类型的导出请求每 **24 小时**可提交一次\n* 导出完成后，你可以在 **30 天**内前往控制面板下载文件",
 		"resources": "### **资源**\n[什么是 GDPR？](%s)\n[删除权](%s)\n[访问权](%s)",
 		"button": {
 			"all_transcripts": "来自服务器的所有记录",
 			"specific_transcripts": "特定记录",
 			"all_messages": "您在服务器中的所有消息",
 			"specific_messages": "您在特定工单中的消息",
-			"export_all": "All data",
-			"export_specific": "Specific data"
+			"export_all": "全部数据",
+			"export_specific": "指定数据"
 		},
 		"language_option": "语言",
 		"modal": {
@@ -451,15 +451,15 @@
 			"specific_transcripts": "删除特定记录",
 			"all_messages": "匿名化您在服务器中的消息",
 			"specific_messages": "匿名化您在特定工单中的消息",
-			"export_guild": "Export All Server Data",
-			"export_guild_specific": "Export Specific Server Data",
-			"export_user_specific": "Export Specific Personal Data",
+			"export_guild": "导出全部服务器数据",
+			"export_guild_specific": "导出指定的服务器数据",
+			"export_user_specific": "导出指定的个人数据",
 			"select_server": "选择一个服务器",
 			"select_servers": "选择一个或多个服务器",
 			"server_id": {
 				"label": "服务器 ID",
 				"placeholder": "输入服务器 ID",
-				"export_description": "Optional. Pick a server only when you enter ticket IDs."
+				"export_description": "选填。只有填写工单 ID 时才需要选择服务器。"
 			},
 			"server_ids": {
 				"label": "服务器 IDs",
@@ -468,10 +468,10 @@
 			"ticket_ids": {
 				"label": "工单 IDs",
 				"placeholder": "输入用逗号分隔的工单 ID（例如：123, 456, 789）",
-				"export_description": "Optional. Requires the Transcripts category. Leave empty for all transcripts."
+				"export_description": "选填。需先勾选“工单聊天记录”。留空则导出全部工单聊天记录。"
 			},
 			"categories": {
-				"label": "Data to export",
+				"label": "要导出的数据",
 				"placeholder": "Select one or more categories"
 			}
 		},
