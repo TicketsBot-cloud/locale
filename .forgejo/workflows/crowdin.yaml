@@ -1,0 +1,98 @@
+name: Crowdin
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - en-GB.json
+      - crowdin.yml
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: crowdin
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: docker
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: https://code.forgejo.org/actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Install the Crowdin CLI
+        run: |
+          set -euo pipefail
+          version=5.6.1
+          case "$(uname -m)" in
+            x86_64) arch=x64 sum=b8829ab32527a94f28087ab4fbd1e9e868de533ecd70b54984d9e4106b7023c5 ;;
+            aarch64) arch=arm64 sum=986c32a7205eda0b49cc2f851468632a456d4ca108f7c74f6e16016bbac79d64 ;;
+            *) echo "::error::unsupported architecture $(uname -m)"; exit 1 ;;
+          esac
+          bin="$(mktemp -d)"
+          curl -fsSLo "$bin/crowdin" "https://github.com/crowdin/crowdin-cli/releases/download/${version}/crowdin-linux-${arch}"
+          echo "${sum}  $bin/crowdin" | sha256sum -c -
+          chmod +x "$bin/crowdin"
+          echo "$bin" >> "$GITHUB_PATH"
+
+      # Uploading to a branch Crowdin does not have creates it, with a second
+      # copy of every string and no translations.
+      - name: Check the Crowdin branch exists
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_BRANCH: ${{ vars.CROWDIN_BRANCH }}
+        run: |
+          node --input-type=module <<'EOF'
+          const { CROWDIN_PROJECT_ID: project, CROWDIN_PERSONAL_TOKEN: token, CROWDIN_BRANCH: branch } = process.env;
+          const res = await fetch(`https://api.crowdin.com/api/v2/projects/${project}/branches?limit=500`, {
+            headers: { Authorization: `Bearer ${token}` },
+          });
+          if (!res.ok) {
+            console.log(`::error::Crowdin returned ${res.status} when listing branches`);
+            process.exit(1);
+          }
+          const names = (await res.json()).data.map((b) => b.data.name);
+          if (!branch || !names.includes(branch)) {
+            console.log(`::error::Set the CROWDIN_BRANCH variable to one of: ${JSON.stringify(names)}`);
+            process.exit(1);
+          }
+          EOF
+
+      - name: Upload sources and download translations
+        env:
+          CROWDIN_PROJECT_ID: ${{ secrets.CROWDIN_PROJECT_ID }}
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_BRANCH: ${{ vars.CROWDIN_BRANCH }}
+        run: |
+          set -euo pipefail
+          crowdin upload sources --branch "$CROWDIN_BRANCH" --no-progress --no-colors
+          crowdin download translations --branch "$CROWDIN_BRANCH" --no-progress --no-colors
+
+      # The Actions job token cannot push to a protected branch. Protection on
+      # main limits LOCALE_PUSH_TOKEN to the translation files.
+      - name: Commit translations
+        env:
+          TOKEN: ${{ secrets.LOCALE_PUSH_TOKEN }}
+          REMOTE: ${{ github.server_url }}/${{ github.repository }}.git
+        run: |
+          set -euo pipefail
+          git add -- '*.json' ':!en-GB.json'
+          if git diff --cached --quiet; then
+            echo "No new translations."
+            exit 0
+          fi
+          git diff --cached --name-only -z | xargs -0 -n1 node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))'
+          git -c user.name=locale-bot -c user.email=locale-bot@noreply.git.bhcloudlabs.com \
+            commit -m "task(locale): update Crowdin translations"
+          auth="$(printf 'locale-bot:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.extraHeader GIT_CONFIG_VALUE_0="Authorization: Basic $auth" \
+            git push "$REMOTE" HEAD:main
