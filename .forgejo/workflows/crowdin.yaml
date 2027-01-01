@@ -7,7 +7,7 @@ on:
       - en-GB.json
       - crowdin.yml
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 concurrency:
