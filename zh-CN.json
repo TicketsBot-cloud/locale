@@ -544,60 +544,60 @@
 					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
 				},
 				"notifications": {
-					"name": "Notifications",
-					"description": "Notifications sent to you on the dashboard"
+					"name": "通知",
+					"description": "你在控制面板收到的通知"
 				},
 				"tickets": {
-					"name": "Tickets",
-					"description": "Records of tickets you opened or took part in, with their close reasons"
+					"name": "工单",
+					"description": "你创建或参与的工单记录及其关闭原因"
 				},
 				"staff_activity": {
-					"name": "Staff activity",
-					"description": "Your staff roles, teams, claims, close requests, response times and tickets you closed"
+					"name": "工作人员活动",
+					"description": "你的工作人员身份组、所属团队、工单认领记录、关闭请求、响应时间及你关闭的工单"
 				},
 				"premium": {
 					"name": "Premium",
-					"description": "Your premium purchases, keys, entitlements and votes"
+					"description": "你的 Premium 购买记录、密钥、权益和投票记录"
 				},
 				"affiliate": {
-					"name": "Affiliate",
-					"description": "Your affiliate code and referrals"
+					"name": "推广计划",
+					"description": "你的推广码和推荐记录"
 				},
 				"whitelabel": {
-					"name": "Whitelabel",
-					"description": "Your whitelabel bot, its servers, statuses and errors (the bot token is withheld)"
+					"name": "白标机器人",
+					"description": "你的白标机器人及其所在服务器、状态和错误记录（不含机器人令牌）"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Custom integrations you created (secret values are withheld)"
+					"name": "集成",
+					"description": "你创建的自定义集成（不含机密信息）"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings you submitted"
+					"name": "展示库",
+					"description": "你提交到展示库的条目"
 				},
 				"feedback": {
-					"name": "Feedback",
-					"description": "Your knowledge base feedback, plus ratings and survey answers on your tickets"
+					"name": "反馈",
+					"description": "你对知识库文章的反馈，以及你在工单中给出的评分和问卷答复"
 				},
 				"blacklists": {
-					"name": "Blacklists",
-					"description": "Blacklist entries about you or servers you own (reasons are withheld)"
+					"name": "黑名单",
+					"description": "与你或你名下的服务器有关的黑名单记录（不含原因）"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "Changes you made on the dashboard"
+					"name": "审计日志",
+					"description": "你在控制面板中做过的更改"
 				},
 				"gdpr_requests": {
-					"name": "GDPR requests",
-					"description": "Your previous GDPR requests and their status"
+					"name": "GDPR 请求",
+					"description": "你以往提交的 GDPR 请求及其处理状态"
 				},
 				"discord_data": {
-					"name": "Discord data",
-					"description": "Your Discord profile and server member data from our cache"
+					"name": "Discord 数据",
+					"description": "你的 Discord 个人资料和服务器成员信息（来自我们的缓存）"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Your own messages in ticket transcripts"
+					"name": "工单聊天记录",
+					"description": "工单聊天记录中由你发送的消息"
 				}
 			}
 		},
@@ -609,10 +609,10 @@
 			"all_messages": "**请求类型：** 匿名化您在选定服务器中的所有消息\n**服务器：** %s",
 			"all_messages_multi": "**请求类型：** 匿名化您在选定服务器中的所有消息\n**服务器：**\n* %s",
 			"specific_messages": "**请求类型：** 匿名化您在特定工单中的消息\n**服务器：** %s\n**工单 ID：** %s",
-			"export_guild": "**Request Type:** Export data from a server you own\n**Server:** %s\n**Data:**\n* %s",
-			"export_guild_multi": "**Request Type:** Export data from servers you own\n**Servers:**\n* %s\n**Data:**\n* %s",
-			"export_user": "**Request Type:** Export your personal data\n**Data:**\n* %s",
-			"transcripts_all": "%s (all)",
+			"export_guild": "**请求类型：** 导出你名下服务器的数据\n**服务器：** %s\n**导出内容：**\n* %s",
+			"export_guild_multi": "**请求类型：** 导出你名下服务器的数据\n**服务器：**\n* %s\n**导出内容：**\n* %s",
+			"export_user": "**请求类型：** 导出你的个人数据\n**导出内容：**\n* %s",
+			"transcripts_all": "%s（全部）",
 			"transcripts_specific": "%s (only tickets %s from %s)",
 			"export_download": "\n\nWhen your export is ready, you can download it from the dashboard for 30 days.",
 			"export_button": "Export Data",
