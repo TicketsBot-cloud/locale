@@ -466,8 +466,8 @@
 				"placeholder": "多个服务器 ID 请用英文逗号分隔，如 1071167333265047653, 1412752753348055111"
 			},
 			"ticket_ids": {
-				"label": "工单 IDs",
-				"placeholder": "输入用逗号分隔的工单 ID（例如：123, 456, 789）",
+				"label": "工单 ID",
+				"placeholder": "多个工单 ID 请用英文逗号分隔，如 123, 456, 789",
 				"export_description": "选填。需先勾选“工单聊天记录”。留空则导出全部工单聊天记录。"
 			},
 			"categories": {
@@ -603,9 +603,9 @@
 		},
 		"confirm": {
 			"title": "需要确认 GDPR 操作",
-			"all_transcripts": "**请求类型：** 从您拥有的服务器中删除所有记录\n**服务器：** %s",
-			"all_transcripts_multi": "**请求类型：** 从您拥有的服务器中删除所有记录\n**服务器：**\n* %s",
-			"specific_transcripts": "**请求类型：** 从服务器中删除特定记录\n**服务器：** %s\n**工单 ID：** %s",
+			"all_transcripts": "**请求类型：** 删除你名下服务器的全部工单聊天记录\n**服务器：** %s",
+			"all_transcripts_multi": "**请求类型：** 删除你名下服务器的全部工单聊天记录\n**服务器：**\n* %s",
+			"specific_transcripts": "**请求类型：** 删除指定工单的聊天记录\n**服务器：** %s\n**工单 ID：** %s",
 			"all_messages": "**请求类型：** 匿名化您在选定服务器中的所有消息\n**服务器：** %s",
 			"all_messages_multi": "**请求类型：** 匿名化您在选定服务器中的所有消息\n**服务器：**\n* %s",
 			"specific_messages": "**请求类型：** 匿名化您在特定工单中的消息\n**服务器：** %s\n**工单 ID：** %s",
@@ -621,19 +621,19 @@
 		},
 		"queued": {
 			"title": "GDPR 请求已排队",
-			"all_transcripts": "**请求类型：** 从服务器中删除所有记录\n**服务器：** %s",
-			"all_transcripts_multi": "**请求类型：** 从服务器中删除所有记录\n**服务器：**\n* %s",
-			"specific_transcripts": "**请求类型：** 删除特定记录\n**服务器：** %s\n**工单 ID：** %s",
+			"all_transcripts": "**请求类型：** 删除服务器的全部工单聊天记录\n**服务器：** %s",
+			"all_transcripts_multi": "**请求类型：** 删除服务器的全部工单聊天记录\n**服务器：**\n* %s",
+			"specific_transcripts": "**请求类型：** 删除指定工单的聊天记录\n**服务器：** %s\n**工单 ID：** %s",
 			"all_messages": "**请求类型：** 匿名化您在服务器中的所有消息\n**服务器：** %s",
 			"all_messages_multi": "**请求类型：** 匿名化您在服务器中的所有消息\n**服务器：**\n* %s",
 			"specific_messages": "**请求类型：** 匿名化您在特定工单中的消息\n**服务器：** %s\n**工单 ID：** %s",
-			"footer": "\n\n您的请求已排队等待处理。\n根据记录的数量，处理可能需要一些时间。"
+			"footer": "\n\n你的请求已排队等待处理。\n处理时间取决于工单聊天记录的数量。"
 		},
 		"completed": {
 			"title": "GDPR 请求已完成",
-			"all_transcripts": "**请求类型：** 从服务器中删除所有记录\n**服务器：** %s\n**已删除的记录：** %d",
-			"all_transcripts_multi": "**请求类型：** 从服务器中删除所有记录\n**服务器：**\n* %s\n**已删除的记录：** %d",
-			"specific_transcripts": "**请求类型：** 删除特定记录\n**服务器：** %s\n**已删除的记录：** %d",
+			"all_transcripts": "**请求类型：** 删除服务器的全部工单聊天记录\n**服务器：** %s\n**已删除的聊天记录数：** %d",
+			"all_transcripts_multi": "**请求类型：** 删除服务器的全部工单聊天记录\n**服务器：**\n* %s\n**已删除的聊天记录数：** %d",
+			"specific_transcripts": "**请求类型：** 删除指定工单的聊天记录\n**服务器：** %s\n**已删除的聊天记录数：** %d",
 			"all_messages": "**请求类型：** 匿名化您在服务器中的所有消息\n**服务器：** %s\n**已匿名化的消息：** %d",
 			"all_messages_multi": "**请求类型：** 匿名化您在服务器中的所有消息\n**服务器：**\n* %s\n**已匿名化的消息：** %d",
 			"specific_messages": "**请求类型：** 匿名化您在特定工单中的消息\n**服务器：** %s\n**已匿名化的消息：** %d",
@@ -651,16 +651,16 @@
 			"success": "✅ 您的 GDPR 请求已成功处理。"
 		},
 		"error": {
-			"no_servers": "未找到您作为所有者且包含记录的服务器。",
+			"no_servers": "你名下的服务器中没有可用的工单聊天记录。",
 			"no_owned_servers": "未找到你名下的服务器。",
 			"no_message_servers": "未在任何服务器的工单聊天记录中找到你发送的消息。",
 			"invalid_server_id": "提供的服务器 ID 无效。",
-			"invalid_ticket_ids": "提供的工单 ID 无效。请输入用逗号分隔的数字工单 ID（例如：123, 456, 789）。",
+			"invalid_ticket_ids": "工单 ID 无效。请输入数字，多个 ID 请用英文逗号分隔（如 123, 456, 789）。",
 			"invalid_ticket_ids_list": "以下工单 ID 不可用：%s\n\n请输入所选服务器中已关闭且有聊天记录的工单 ID，多个 ID 请用英文逗号分隔（如 123, 456, 789）。导出个人数据时，只能指定你创建或参与过的工单。",
 			"ticket_ids_need_transcripts": "只有勾选**工单聊天记录**后，才能填写工单 ID。",
 			"server_and_ticket_ids": "请选择服务器并填写工单 ID。要导出你的全部工单聊天记录，请将这两项都留空。",
 			"not_owner_servers": "你只能选择自己拥有的服务器。以下服务器不属于你：%s",
-			"queue_failed": "无法排队 GDPR 请求。请稍后重试。",
+			"queue_failed": "无法将 GDPR 请求加入队列，请稍后重试。",
 			"confirmation_expired": "确认请求已过期或已使用，请重新运行指令。",
 			"bot_not_in_server": "机器人尚未加入以下服务器，无法验证你是否为服务器所有者：\n* %s\n\n请先将机器人添加到这些服务器，然后重试。",
 			"worker_offline": "GDPR 处理服务目前不可用。请稍后重试，如果此问题持续存在，请联系支持人员。",
