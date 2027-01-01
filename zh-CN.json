@@ -472,75 +472,75 @@
 			},
 			"categories": {
 				"label": "要导出的数据",
-				"placeholder": "Select one or more categories"
+				"placeholder": "选择一个或多个数据类别"
 			}
 		},
 		"category": {
 			"guild": {
 				"settings": {
-					"name": "Settings",
+					"name": "设置",
 					"description": "Ticket, claim, colour and language settings, plus staff override and dashboard onboarding"
 				},
 				"panels": {
-					"name": "Panels",
-					"description": "Panels with their welcome messages, mentions, teams, access rules and close reasons"
+					"name": "工单面板",
+					"description": "工单面板及其欢迎消息、提及对象、团队、访问规则和关闭原因"
 				},
 				"support_hours": {
-					"name": "Support hours",
-					"description": "Support hours set on your panels"
+					"name": "服务时间",
+					"description": "各工单面板设置的服务时间"
 				},
 				"multi_panels": {
-					"name": "Multi-panels",
-					"description": "Multi-panels and the panels they contain"
+					"name": "组合面板",
+					"description": "组合面板及其包含的各个工单面板"
 				},
 				"forms": {
-					"name": "Forms",
-					"description": "Forms with their inputs and API settings (secret header values are withheld)"
+					"name": "表单",
+					"description": "表单及其输入项和 API 设置（不含请求头中的机密值）"
 				},
 				"tags": {
-					"name": "Tags",
-					"description": "Tags and their content"
+					"name": "快捷回复",
+					"description": "快捷回复及其内容"
 				},
 				"staff": {
-					"name": "Staff",
-					"description": "Support teams, staff permissions and on-call members"
+					"name": "工作人员",
+					"description": "支持团队、工作人员权限和值班成员"
 				},
 				"blacklist": {
-					"name": "Blacklist",
-					"description": "Users and roles blacklisted in the server"
+					"name": "黑名单",
+					"description": "服务器黑名单中的用户和身份组"
 				},
 				"knowledge_base": {
-					"name": "Knowledge base",
-					"description": "Knowledge base settings, categories, articles and article feedback"
+					"name": "知识库",
+					"description": "知识库设置、分类、文章和读者反馈"
 				},
 				"integrations": {
-					"name": "Integrations",
-					"description": "Integrations enabled in the server (secret values are withheld)"
+					"name": "集成",
+					"description": "服务器已启用的集成（不含机密信息）"
 				},
 				"tickets": {
-					"name": "Tickets",
-					"description": "Ticket records with members, claims, labels, close reasons, ratings and survey answers"
+					"name": "工单",
+					"description": "工单记录，包括参与成员、认领情况、标签、关闭原因、评分和问卷答复"
 				},
 				"transcripts": {
-					"name": "Transcripts",
-					"description": "Transcripts of closed tickets"
+					"name": "工单聊天记录",
+					"description": "已关闭工单的聊天记录"
 				},
 				"audit_log": {
-					"name": "Audit log",
-					"description": "The server's dashboard audit log"
+					"name": "审计日志",
+					"description": "服务器控制面板的审计日志"
 				},
 				"gallery": {
-					"name": "Gallery",
-					"description": "Gallery listings submitted from this server"
+					"name": "展示库",
+					"description": "此服务器提交到展示库的条目"
 				}
 			},
 			"user": {
 				"settings": {
-					"name": "Settings",
-					"description": "Your notification preferences and email address"
+					"name": "设置",
+					"description": "你的通知偏好和电子邮箱地址"
 				},
 				"account": {
-					"name": "Account",
+					"name": "账号",
 					"description": "Your dashboard account, its server list, any bot staff role and feature test exposures"
 				},
 				"notifications": {
