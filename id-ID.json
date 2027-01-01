@@ -1,5 +1,5 @@
 {
-	"commands.about": "Ticket adalah bot tiket dan dukugan yang mudah digunakan dan sangat dikonfigurasi.\\nServer dukungan: %s\\nPerintah: Ketik `%s`\\nMulai dengan menjalankan `%s`",
+	"commands.about": "Tickets adalah bot tiket dan dukungan yang mudah digunakan serta dapat dikonfigurasi secara luas.\\nServer dukungan: %s\\nPerintah: Ketik `%s`\\nMulai dengan menjalankan `%s`",
 	"commands.add.no_members": "Anda perlu menyebutkan anggota untuk ditambahkan ke tiket",
 	"commands.add.no_permission": "Anda tidak memiliki izin untuk menambahkan orang ke tiket ini",
 	"commands.add.no_everyone": "Anda tidak dapat menambahkan peran `@everyone` ke dalam tiket",
@@ -450,7 +450,7 @@
 			"all_transcripts": "Hapus semua transkrip dari servers",
 			"specific_transcripts": "Hapus transkrip tertentu",
 			"all_messages": "Sembunyikan Identitas Pesan Anda di Server",
-			"specific_messages": "Sembunyikan Identitas Pesan Anda pada Tiket Tertentu",
+			"specific_messages": "Anonimkan Pesan Anda dalam Tiket Tertentu",
 			"export_guild": "Export All Server Data",
 			"export_guild_specific": "Export Specific Server Data",
 			"export_user_specific": "Export Specific Personal Data",
