@@ -323,26 +323,26 @@
 			"open_server_selector": "打开服务器选择器"
 		},
 		"notes": {
-			"added_to_existing": "您已被添加到现有的备注主题中：<#%d>",
+			"added_to_existing": "你已加入现有的备注子区：<#%d>",
 			"thread_name": "备注",
-			"created": "已为此Ticket创建了一个备注主题：<#%d>",
+			"created": "已为此工单创建备注子区：<#%d>",
 			"channel_mode_only": "备注子区仅在频道模式下可用"
 		},
 		"rename": {
-			"ratelimited": "由于 Discord 限制，您仅可在 10 分钟内重命名工单两次"
+			"ratelimited": "受 Discord 限制，每个工单在 10 分钟内最多可重命名两次。"
 		},
 		"vote": {
 			"redeem_credits": "兑换积分",
 			"no_credits": "兑换失败：您没有任何投票积分！",
 			"redeem": {
 				"success": {
-					"plural": "已为您成功奖励 **%d** 天高级版期限！",
-					"singular": "已为您成功奖励 **%d** 天高级版期限！"
+					"plural": "已成功兑换 **%d** 天 Premium！",
+					"singular": "已成功兑换 **%d** 天 Premium！"
 				}
 			},
 			"with_credits": {
-				"plural": "您拥有 **%d** 投票积分。点击下方“兑换积分”按钮，在此服务器上换取 %d 天的高级版计划。",
-				"singular": "您拥有 **%d** 投票积分。点击下方“兑换积分”按钮，在此服务器上换取 %d 天的高级版计划。"
+				"plural": "你有 **%d** 点投票积分。点击下方的“兑换积分”，即可为此服务器兑换 %d 天 Premium。",
+				"singular": "你有 **%d** 点投票积分。点击下方的“兑换积分”，即可为此服务器兑换 %d 天 Premium。"
 			}
 		},
 		"viewstaff": {
@@ -377,7 +377,7 @@
 	},
 	"generic": {
 		"title": {
-			"panel_switched": "工单类型切换成功",
+			"panel_switched": "已切换工单面板",
 			"jump_to_top": "跳转到顶部",
 			"reopened": "工单已被重新开启",
 			"ticket_closed": "工单已关闭"
@@ -387,7 +387,7 @@
 		"website": "我们的官网"
 	},
 	"help": {
-		"switch_panel": "将工单切换到另一个类别，更改频道归属或支持团队等。",
+		"switch_panel": "切换工单面板，以更改工单所属的频道类别、支持团队等",
 		"jump_to_top": "点击下面的按钮跳到工单顶部",
 		"on_call": "将您标记为在线，将自动加入新的工单中并且你在这个线程里发的消息会被标记。",
 		"reopen": "重新打开之前关闭的工单",
@@ -410,19 +410,19 @@
 			"closed_ticket": "工单已经被关闭",
 			"no_permission": "你没有看这个工单的权限",
 			"already_joined": "您已经加入了工单 <#%d>",
-			"success": "将您添加到工单： <#%d>"
+			"success": "已将你添加到工单 <#%d>。"
 		}
 	},
 	"open": {
 		"thread_in_announcement_channel": "无法在公告频道中创建子区",
-		"panel_force_disabled": "此面板已被禁用。请询问服务器管理员以重新激活付费，并运行 %s 以重新启用此面板。",
+		"panel_force_disabled": "此面板已停用。请联系服务器管理员重新激活 Premium，然后运行 %s 重新启用面板。",
 		"panel_disabled": "服务器管理员已禁用此类型的工单",
 		"acl": {
-			"no_allow_rules": "已禁止所有身份组打开此Ticket的权限",
-			"deny_listed": "你无法打开此Ticket，因为你有身份组：<@&%d>",
+			"no_allow_rules": "目前没有任何身份组可以创建此类工单。",
+			"deny_listed": "你拥有 <@&%d> 身份组，无法创建此类工单。",
 			"not_allow_listed": {
-				"multiple": "您需要具备以下任意身份组才能开启此工单：%s",
-				"single": "您需要具备以下身份组才能开启此工单：%s"
+				"multiple": "你需要拥有以下任一身份组才能创建此类工单：%s",
+				"single": "你需要拥有以下身份组才能创建此类工单：%s"
 			}
 		}
 	},
