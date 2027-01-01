@@ -252,17 +252,17 @@
 		},
 		"addsupport": {
 			"confirm": "请确认您想要将 %s 添加到默认支持代表团队",
-			"everyone": "您不能将 `@everyone` 角色添加为工作人员"
+			"everyone": "不能将 `@everyone` 身份组设为工作人员。"
 		},
 		"addadmin": {
 			"confirm": "请确认您想要添加 %s 作为机器人管理员"
 		},
 		"tags": {
 			"create": {
-				"limit": "标签数量已达到上限 (%d)"
+				"limit": "快捷回复数量已达上限（%d 条）。"
 			},
 			"get": {
-				"requires_premium": "使用自定义命令 (标签别名) 需要高级版订阅"
+				"requires_premium": "自定义指令（快捷回复别名）需要订阅 Premium 才能使用。"
 			}
 		},
 		"language": {
@@ -272,8 +272,8 @@
 		},
 		"on_call": {
 			"channel_mode": "“%s” 只能在子区模式下使用。请访问我们的 [文档](%s) 了解更多子区信息",
-			"success": "您现在已进入在线状态",
-			"remove_success": "你不再是在线状态"
+			"success": "你已开始值班。",
+			"remove_success": "你已结束值班。"
 		},
 		"reopen": {
 			"not_found": "工单未找到",
@@ -282,7 +282,7 @@
 			"not_thread": "只有子区可以重新打开",
 			"thread_deleted": "这个工单已被永久删除",
 			"success": "工单 #%d 已在 <#%d> 中重新开启",
-			"in_ticket": "此工单已被 <@%d > 重新打开。"
+			"in_ticket": "<@%d> 已重新打开此工单。"
 		},
 		"premium": {
 			"key": "密钥",
@@ -295,8 +295,8 @@
 			"success_after_check": "已经在此服务器上激活高级订阅！",
 			"link_patreon_account": "绑定 **Patreon** 账号",
 			"no_subscription": "找不到到您的 Discord 账户关联的 Patreon 订阅。请确保您[已将您的 Patreon 和 Discord 账户关联好](%s)，并再等10分钟。",
-			"open_form": "打开表格",
-			"open_form_description": "按下面的按钮重新打开表格",
+			"open_form": "打开表单",
+			"open_form_description": "按下面的按钮重新打开表单",
 			"use_key_anyway": "仍然使用高级订阅密钥",
 			"already_purchased_title": "已经购买高级订阅？",
 			"already_purchased_description": "如果您已经购买了高级订阅，请从下拉菜单中选择付款方式开始使用",
