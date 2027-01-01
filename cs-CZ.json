@@ -98,7 +98,7 @@
 	"help.vote": "Dá vám odkaz k hlasování pro prémium zdarma",
 	"help.gdpr": "Spravujte svůj požadavek na GDPR data",
 	"help.gdpr.delete": "Odstraňte přepisy z vašich serverů nebo anonymizujte vaše zprávy",
-	"help.gdpr.export": "Export the data we hold about you or your servers",
+	"help.gdpr.export": "Exportovat data, která držíme o vás nebo vašich serverech",
 	"help.gdpr.export.server": "Exportovat data, která držíme pro server, který vlastníte",
 	"help.gdpr.export.personal": "Exportovat osobní data, která o vás držíme",
 	"open.success": "Byl vytvořen nový ticket: %s",
@@ -431,11 +431,11 @@
 		"section": {
 			"transcript": "### **Možnosti vymazání přepisu**\n-# _Vymažte přepis ze serverů, které vlastníte_",
 			"message": "### **Možnosti anonymizace zprávy**\n-# _Anonymizuje vaše zprávy z přepisů vybraných serverů_",
-			"export_guild": "### **Server Data Export**\n-# _Export the data we hold for servers you own (GDPR Article 15, Right of Access)_",
+			"export_guild": "### **Export dat serveru**\n-# _Exportovat data, která držíme o serverech, které vlastníte (GDPR článek 15, právo na přístup)_",
 			"export_user": "### **Export osobních dat**\n-# _Exportovat data, která o vás držíme (GDPR článek 15, právo na přístup)_"
 		},
 		"warning": "### **Důležité informace**\n* Smazání je **trvalé** a nemůže být vráceno\n* Můžeš odstranit pouze přepisy ze serverů, které **vlastníte**\n* Pouze **vaše** zprávy mohou být anonymizovány v přepisech\n* Požadavek může trvat až **30 dní**\n* Váš požadavek bude zpracován ve **frontě**",
-		"export_info": "### **Important Information**\n* **All data** covers every category, including all transcripts\n* **Specific data** lets you choose the categories, and optionally specific tickets\n* Transcripts in a personal export only contain your own messages\n* Your request will be processed in a **queue**\n* You can request one export of each type every **24 hours**\n* When it's ready, you can download it from the dashboard for **30 days**",
+		"export_info": "### **Důležité informace**\n* **Všechna data** pokrývají všechny kategorie, včetně všech přepisů\n* **Specifická data** vám umožňují vybrat kategorie, a volitelně specifické tikety\n* Přepisy při osobním exportu obsahují pouze vaše zprávy\n* Váš požadavek bude zpracován ve **frontě**\n* Můžete požádat o jeden export každého typu každých **24 hodin**\n* Až bude připraveno, můžete stahovat z panelu po dobu **30 dní**",
 		"resources": "### **Zdroje**\n[Co je GDPR?](%s)\n[Právo na výmaz](%s)\n[Právo na přístup](%s)",
 		"button": {
 			"all_transcripts": "Všechny přepisy ze serverů",
@@ -450,7 +450,7 @@
 			"all_transcripts": "Vymaže všechny přepisy ze serverů",
 			"specific_transcripts": "Odstranit konkrétní přepis",
 			"all_messages": "Anonymizujte svoje zprávy na serverech",
-			"specific_messages": "Anonymizujte svoje zprávy ve specifických ticketech",
+			"specific_messages": "Anonymizujte své zprávy v určitých tiketech",
 			"export_guild": "Exportovat všechna data serveru",
 			"export_guild_specific": "Exportovat specifická data serveru",
 			"export_user_specific": "Exportovat specifická osobní data",
@@ -585,7 +585,7 @@
 				},
 				"audit_log": {
 					"name": "Záznam auditu",
-					"description": "Changes you made on the dashboard"
+					"description": "Změny, které jste provedli v řídicím panelu"
 				},
 				"gdpr_requests": {
 					"name": "GDPR požadavky",
